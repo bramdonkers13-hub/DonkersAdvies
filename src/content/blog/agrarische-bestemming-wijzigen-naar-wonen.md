@@ -1,5 +1,5 @@
 ---
-metaTitle: "Agrarische bestemming wijzigen naar wonen"
+metaTitle: "Agrarische bestemming wijzigen naar wonen: functiewijziging"
 title: "Van agrarische bestemming naar wonen: de functiewijziging stap voor stap"
 description: "Uw agrarische bedrijf stopt en u wilt de boerderij als woning gebruiken? Lees welke route, welke sloopeis en welk Brabants beleid gelden, en hoe u begint."
 cardExcerpt: "Uw agrarische bedrijf stopt en u wilt in de boerderij blijven wonen? Welke route, sloopeis en Brabants beleid gelden."
@@ -33,7 +33,7 @@ ctaTitle: "Uw functiewijziging laten begeleiden"
 ctaDescription: "Donkers Advies begeleidt functiewijzigingen van agrarisch naar wonen in Noord-Brabant, Gelderland en Limburg, van de eerste haalbaarheidstoets tot de vergunning of planwijziging. Dankzij ervaring binnen de gemeentelijke praktijk weet u vroeg of uw plan kansrijk is, welke route past, en hoe u de sloopeis en de landschapsinvestering het beste invult."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Of laat ons een <a href="/blog/principeverzoek-indienen/">principeverzoek</a> voor u opstellen. Meer over de procedures en het Brabantse beleid: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/omgevingsplan-wijzigen/">het omgevingsplan wijzigen</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a> en <a href="/blog/maatwerkregeling-omgevingskwaliteit/">de maatwerkregeling omgevingskwaliteit</a>.'
+ctaExtra: 'Of laat ons een <a href="/blog/principeverzoek-indienen/">principeverzoek</a> voor u opstellen. Meer over de procedures en het Brabantse beleid: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/bestemmingsplan-wijzigen-omgevingswet/">het omgevingsplan wijzigen</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a> en <a href="/blog/maatwerkregeling-omgevingskwaliteit/">de maatwerkregeling omgevingskwaliteit</a>.'
 faq:
   - question: "Mag ik in mijn voormalige boerderij blijven wonen als ik stop met boeren?"
     answer: "Niet zonder meer. Uw woning is juridisch een agrarische bedrijfswoning, bedoeld voor iemand met een band met het bedrijf. Om er als burger te blijven wonen na beëindiging van het bedrijf, heeft u een functiewijziging naar een woonfunctie nodig, of u laat de woning aanmerken als plattelandswoning. Zonder een van beide is de bewoning in strijd met het omgevingsplan."
@@ -114,7 +114,7 @@ Voor een functiewijziging bestaan twee juridische routes. De keuze bepaalt de do
 
 Een [buitenplanse omgevingsplanactiviteit (BOPA)](/blog/wat-is-een-bopa/) is een omgevingsvergunning waarmee het college afwijking van het omgevingsplan toestaat voor een individueel initiatief. De grondslag voor de beoordeling is artikel 8.0a lid 2 van het Besluit kwaliteit leefomgeving: de vergunning wordt alleen verleend met het oog op een evenwichtige toedeling van functies aan locaties.
 
-Een [wijziging van het omgevingsplan](/blog/omgevingsplan-wijzigen/) verandert het plan zelf. De gemeenteraad stelt die vast. Deze route is zwaarder en trager, maar soms de enige die past.
+Een [wijziging van het omgevingsplan](/blog/bestemmingsplan-wijzigen-omgevingswet/) verandert het plan zelf. De gemeenteraad stelt die vast. Deze route is zwaarder en trager, maar soms de enige die past.
 
 Wanneer welke? De vuistregel:
 

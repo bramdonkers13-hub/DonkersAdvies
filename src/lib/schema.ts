@@ -147,7 +147,12 @@ export function blogPostingSchema(params: {
 		wordCount: params.wordCount,
 		timeRequired: params.timeRequired,
 		mainEntityOfPage: { '@type': 'WebPage', '@id': business.url + params.path },
-		author: { '@type': 'Organization', '@id': ORGANIZATION_ID, name: business.name, url: business.url },
+		author: {
+			'@type': 'Person',
+			name: business.ownerName,
+			jobTitle: business.ownerJobTitle,
+			worksFor: { '@id': ORGANIZATION_ID },
+		},
 		publisher: {
 			'@type': 'Organization',
 			'@id': ORGANIZATION_ID,

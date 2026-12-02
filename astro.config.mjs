@@ -23,8 +23,8 @@ export default defineConfig({
 	trailingSlash: 'always',
 	integrations: [
 		sitemap({
-			// Pagina's met noindex (bedankt-pagina) horen niet in de sitemap.
-			filter: (page) => !page.includes('/bedankt/'),
+			// Pagina's met noindex (bedankt, privacy, cookies) horen niet in de sitemap.
+			filter: (page) => !['/bedankt/', '/privacy/', '/cookies/'].some((p) => page.includes(p)),
 			serialize(item) {
 				const lastmod = blogLastmod[new URL(item.url).pathname];
 				return lastmod ? { ...item, lastmod } : item;

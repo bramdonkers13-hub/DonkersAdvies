@@ -8,6 +8,7 @@ import CTA from '../../components/CTA.astro';
 import { formatDateNL, isoDate } from '../../utils/formatDate';
 import { absoluteUrl } from '../../utils/seo';
 import { blogPostingSchema, faqSchema } from '../../lib/schema';
+import { business } from '../../data/business';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
@@ -75,7 +76,7 @@ const showUpdated = post.data.updatedDate.getTime() !== post.data.publishedDate.
 		title={post.data.title}
 	>
 		<div class="post-meta-row">
-			<span>Donkers Advies</span><span class="dot">&middot;</span>
+			<span>{business.ownerName}</span><span class="dot">&middot;</span>
 			<span>Gepubliceerd <time datetime={isoDate(post.data.publishedDate)}>{formatDateNL(post.data.publishedDate)}</time></span>
 			{
 				showUpdated && (
@@ -114,12 +115,13 @@ const showUpdated = post.data.updatedDate.getTime() !== post.data.publishedDate.
 			</div>
 
 			<div class="author-box">
-				<div class="author-avatar" aria-hidden="true">DA</div>
+				<div class="author-avatar" aria-hidden="true">BD</div>
 				<div class="author-info">
-					<div class="author-name">Donkers Advies</div>
+					<div class="author-name">{business.ownerName}</div>
 					<p>
-						Ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet. Begeleidt particulieren, ondernemers en
-						projectontwikkelaars bij principeverzoeken, OPA, BOPA en wijzigingen van het omgevingsplan.
+						{business.ownerJobTitle} en eigenaar van {business.name}, gespecialiseerd in de Omgevingswet. Ik begeleid
+						particulieren, ondernemers en projectontwikkelaars bij principeverzoeken, OPA, BOPA en wijzigingen van het
+						omgevingsplan.
 					</p>
 				</div>
 			</div>
