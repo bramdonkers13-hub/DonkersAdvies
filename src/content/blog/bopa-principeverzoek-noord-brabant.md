@@ -150,6 +150,7 @@ Het provinciale kader is voor heel Noord-Brabant gelijk, maar de gemeentelijke w
 - [Gemeente Bernheze](/blog/bopa-principeverzoek-bernheze/): geen klassiek principeverzoek maar een intaketafel en omgevingstafel met vaste leges per stap, en een sloopfonds voor het buitengebied
 - [Gemeente Maashorst](/blog/bopa-principeverzoek-maashorst/): een korte lijst met raadsadvies maar bijna altijd verplichte participatie, harde maten voor bedrijven op vrijkomende erven, een beleidsregel uit 2026 voor bijwoningen en woningsplitsing, en een landschapsregeling met vaste bedragen
 - [Gemeente Deurne](/blog/bopa-principeverzoek-deurne/): een betaalde voorfase met conceptverzoek of principeverzoek en verrekening van de leges, een uitgebreide lijst voor raadsadvies, eigen beleid voor vrijkomende agrarische erven en een Groenfonds voor de landschapsbijdrage
+- [Gemeente Oss](/blog/bopa-principeverzoek-oss/): een goedkope intaketafel en principeverzoek, raadsadvies alleen bij grote plannen, geen verplichte participatie maar een IMPACTmeter, en een eigen rekenmethode voor kwaliteitsverbetering met een Groenfonds
 
 Staat uw gemeente er niet bij? Ik begeleid initiatieven in de hele provincie. Neem gerust contact op voor uw situatie.
 

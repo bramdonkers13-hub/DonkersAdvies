@@ -26,6 +26,7 @@ export const werkgebied: WerkgebiedProvincie[] = [
 			{ name: 'Deurne', path: '/blog/bopa-principeverzoek-deurne/' },
 			{ name: 'Land van Cuijk', path: '/blog/bopa-principeverzoek-land-van-cuijk/' },
 			{ name: 'Maashorst', path: '/blog/bopa-principeverzoek-maashorst/' },
+			{ name: 'Oss', path: '/blog/bopa-principeverzoek-oss/' },
 		],
 	},
 	{
