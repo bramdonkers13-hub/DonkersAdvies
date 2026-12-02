@@ -17,6 +17,7 @@ export const footerNav: { label: string; href: string }[] = [
 	{ label: 'Over Donkers Advies', href: '/#about' },
 	{ label: 'Werkwijze', href: '/#werkwijze' },
 	{ label: 'Waarom Donkers', href: '/#waarom' },
+	{ label: 'Werkgebied', href: '/#werkgebied' },
 	{ label: 'Veelgestelde vragen', href: '/#faq' },
 	{ label: 'Contact', href: '/#contact' },
 ];

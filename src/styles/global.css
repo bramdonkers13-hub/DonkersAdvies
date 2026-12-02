@@ -596,6 +596,9 @@ footer .nav-wordmark .wm-sub { color: rgba(255,255,255,.7); }
 .voor-wie-card ul { list-style: none; padding: 0; margin: 0; }
 .voor-wie-card ul li { padding-left: 1.25rem; position: relative; margin-bottom: .4rem; font-size: .9rem; color: var(--text); line-height: 1.5; }
 .voor-wie-card ul li::before { content: '\2713'; position: absolute; left: 0; color: var(--sage); font-weight: 700; }
+#werkgebied.section { background: var(--white); }
+.werkgebied-card h3 a, .werkgebied-card li a { color: var(--forest); text-decoration: underline; text-underline-offset: 2px; }
+.werkgebied-card h3 a:hover, .werkgebied-card li a:hover { color: var(--sage); }
 
 /* ─── CONTACT ──────────────────────────────────────────────── */
 #contact { background: var(--white); }

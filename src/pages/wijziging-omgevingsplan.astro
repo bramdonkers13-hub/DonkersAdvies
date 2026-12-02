@@ -4,6 +4,7 @@ import PageHero from '../components/PageHero.astro';
 import CompareGrid from '../components/CompareGrid.astro';
 import FAQ from '../components/FAQ.astro';
 import CTA from '../components/CTA.astro';
+import Werkgebied from '../components/Werkgebied.astro';
 import { serviceSchema } from '../lib/schema';
 import { business } from '../data/business';
 
@@ -458,6 +459,8 @@ const faqItems = [
 			<FAQ items={faqItems} />
 		</div>
 	</section>
+
+	<Werkgebied />
 
 	<CTA
 		title="Bespreek uw plan"

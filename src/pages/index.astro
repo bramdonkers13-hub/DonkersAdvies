@@ -6,6 +6,7 @@ import ServiceTabs from '../components/ServiceTabs.astro';
 import StepList from '../components/StepList.astro';
 import FAQ from '../components/FAQ.astro';
 import ContactForm from '../components/ContactForm.astro';
+import Werkgebied from '../components/Werkgebied.astro';
 import { organizationSchema, websiteSchema } from '../lib/schema';
 import { business } from '../data/business';
 import heroImage from '../assets/images/hero-buitengebied.jpg';
@@ -183,6 +184,8 @@ const faqItems = [
 			</div>
 		</div>
 	</section>
+
+	<Werkgebied sectionClass="section" />
 
 	<section id="waarom" class="section">
 		<div class="container">
