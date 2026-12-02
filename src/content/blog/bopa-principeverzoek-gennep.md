@@ -23,7 +23,7 @@ publishedDate: 2026-08-13
 updatedDate: 2026-08-13
 readingTimeMinutes: 11
 wordCount: 2121
-relatedSlugs: ["bopa-principeverzoek-mook-en-middelaar", "agrarische-bestemming-wijzigen-naar-wonen", "principeverzoek-afgewezen"]
+relatedSlugs: ["bopa-principeverzoek-mook-en-middelaar", "bopa-principeverzoek-land-van-cuijk", "agrarische-bestemming-wijzigen-naar-wonen"]
 breadcrumbLabel: "Omgevingsvergunning en principeverzoek in gemeente Gennep"
 ctaTitle: "Uw plan in Gennep laten beoordelen"
 ctaDescription: "Donkers Advies berekent wat uw slooplocatie aan bouwrechten oplevert, beoordeelt of uw initiatief kansrijk is, stelt het principeverzoek op en begeleidt de procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg wat uw locatie waard is en hoe u de kwaliteitswinst overtuigend onderbouwt."
