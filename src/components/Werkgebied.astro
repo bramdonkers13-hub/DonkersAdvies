@@ -1,0 +1,48 @@
+---
+import { werkgebied } from '../data/werkgebied';
+
+interface Props {
+	/** Klassen van de section, afgestemd op de pagina (homepage: 'section', dienstpagina's: 'sp-section bg-paper'). */
+	sectionClass?: string;
+}
+
+const { sectionClass = 'sp-section bg-paper' } = Astro.props;
+---
+
+<section id="werkgebied" class={sectionClass}>
+	<div class="container">
+		<div class="section-header" data-fade>
+			<p class="label">Werkgebied</p>
+			<h2>Werkgebied: provincies en gemeenten</h2>
+			<p>
+				Elke provincie heeft eigen instructieregels en elke gemeente een eigen werkwijze. Voor deze provincies en
+				gemeenten heb ik de regels die uw plan bepalen op een rij gezet. Staat uw gemeente er niet bij? Ook dan help
+				ik u graag.
+			</p>
+		</div>
+
+		<div class="voor-wie-grid werkgebied-grid">
+			{
+				werkgebied.map((provincie) => (
+					<div class="voor-wie-card werkgebied-card" data-fade>
+						<div class="vw-label">{provincie.name}</div>
+						{provincie.hub ? (
+							<h3>
+								<a href={provincie.hub.path}>{provincie.hub.label}</a>
+							</h3>
+						) : (
+							<h3>Gemeenten in {provincie.name}</h3>
+						)}
+						<ul>
+							{provincie.gemeenten.map((gemeente) => (
+								<li>
+									<a href={gemeente.path}>Gemeente {gemeente.name}</a>
+								</li>
+							))}
+						</ul>
+					</div>
+				))
+			}
+		</div>
+	</div>
+</section>

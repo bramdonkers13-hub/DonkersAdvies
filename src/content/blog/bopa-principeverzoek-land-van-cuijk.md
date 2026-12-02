@@ -27,7 +27,7 @@ publishedDate: 2026-12-02
 updatedDate: 2026-12-02
 readingTimeMinutes: 13
 wordCount: 2930
-relatedSlugs: ["etfal-onderbouwing", "bopa-principeverzoek-bernheze", "agrarische-bestemming-wijzigen-naar-wonen"]
+relatedSlugs: ["bopa-principeverzoek-noord-brabant", "bopa-principeverzoek-bernheze", "etfal-onderbouwing"]
 breadcrumbLabel: "Omgevingsvergunning en principeverzoek in gemeente Land van Cuijk"
 ctaTitle: "Uw plan in Land van Cuijk laten beoordelen"
 ctaDescription: "Ik toets uw plan aan het omgevingsplan, het geurbeleid, de regeling kwaliteitsverbetering landschap en de provinciale regels, begeleid de omgevingsdialoog en stel het principeverzoek of de BOPA-aanvraag op. Zo weet u vooraf of uw plan kansrijk is en wat het kost."
@@ -182,7 +182,7 @@ De gemeente beslaat ongeveer 35.000 hectare, waarvan het overgrote deel landelij
 
 Die ligging werkt door in wat er kan. Rond de Maasheggen en in het Natuur Netwerk Brabant gelden extra provinciale beschermingsregels. In het noordoosten ligt het Natura 2000-gebied Oeffelter Meent, waarvoor stikstofdepositie een aandachtspunt is. Langs de Maas spelen waterveiligheid en rivierbeheer, met het waterschap Aa en Maas en waar het om de rivier zelf gaat Rijkswaterstaat.
 
-Voor nieuwe functies zijn de kernrandzones het meest kansrijk: de randen rond de dorpen, waar de gemeente ruimte ziet voor wonen, recreatie, zorg en kleinschalige bedrijvigheid. Ook daar gelden wel de provinciale regels van de Omgevingsverordening Noord-Brabant, die via het Besluit kwaliteit leefomgeving doorwerken in elke BOPA.
+Voor nieuwe functies zijn de kernrandzones het meest kansrijk: de randen rond de dorpen, waar de gemeente ruimte ziet voor wonen, recreatie, zorg en kleinschalige bedrijvigheid. Ook daar gelden wel de provinciale regels van de Omgevingsverordening Noord-Brabant, die via het Besluit kwaliteit leefomgeving doorwerken in elke BOPA. Welke regels dat zijn, leest u in het overzicht [BOPA en principeverzoek in Noord-Brabant](/blog/bopa-principeverzoek-noord-brabant/).
 
 <h2 id="veelvoorkomende-plannen">Veelvoorkomende plannen</h2>
 

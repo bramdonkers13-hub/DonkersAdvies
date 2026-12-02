@@ -26,7 +26,7 @@ publishedDate: 2026-12-02
 updatedDate: 2026-12-02
 readingTimeMinutes: 12
 wordCount: 2570
-relatedSlugs: ["bopa-principeverzoek-land-van-cuijk", "etfal-onderbouwing", "principeverzoek-indienen"]
+relatedSlugs: ["bopa-principeverzoek-noord-brabant", "bopa-principeverzoek-land-van-cuijk", "etfal-onderbouwing"]
 breadcrumbLabel: "Omgevingsvergunning en intaketafel in gemeente Bernheze"
 ctaTitle: "Uw plan in Bernheze laten beoordelen"
 ctaDescription: "Ik bereid uw plan voor op de intaketafel, begeleid de omgevingstafel en de omgevingsdialoog, en stel de onderbouwing en de aanvraag op. Zo komt u met een plan aan tafel dat in één keer beoordeeld kan worden, en betaalt u geen leges voor een ronde die vermeden had kunnen worden."
@@ -152,7 +152,7 @@ Met de Subsidieregeling kwaliteitsfonds buitengebied Bernheze 2025 stimuleert de
 
 De regeling is gekoppeld aan een tweede spoor: extra uitbreidingsruimte op bestaande niet-agrarische bouwpercelen, uitsluitend in combinatie met evenredige sloop van overtollige bebouwing. De ruimtelijke afweging daarvoor maakt de gemeente aan de intaketafel. Wie een vrijkomende locatie heeft, doet er dus goed aan om sloop, subsidie en een eventuele nieuwe functie in één plan te bekijken.
 
-Daarnaast geldt in het hele Brabantse landelijk gebied de verplichte kwaliteitsverbetering van het landschap (artikel 5.11 Omgevingsverordening Noord-Brabant). Sloop, landschappelijke inpassing en herstel van landschapselementen zijn daarvoor de gebruikelijke invullingen.
+Daarnaast geldt in het hele Brabantse landelijk gebied de verplichte kwaliteitsverbetering van het landschap (artikel 5.11 Omgevingsverordening Noord-Brabant). Sloop, landschappelijke inpassing en herstel van landschapselementen zijn daarvoor de gebruikelijke invullingen. Welke provinciale regels verder gelden, leest u in het overzicht [BOPA en principeverzoek in Noord-Brabant](/blog/bopa-principeverzoek-noord-brabant/).
 
 <h2 id="welke-route">Welke route past bij uw plan?</h2>
 
