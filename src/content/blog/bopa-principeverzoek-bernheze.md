@@ -173,7 +173,7 @@ Ook een BOPA maakt een blijvende ontwikkeling mogelijk. Het verschil met een wij
 
 <h2 id="gebied">Het gebied: Aa-dal, Peelhorst en vijf kernen</h2>
 
-Bernheze bestaat uit vijf kernen: Heesch, Heeswijk-Dinther, Nistelrode, Vorstenbosch en Loosbroek. Het gemeentehuis staat in Heesch. Aan de westkant loopt het dal van de Aa, met Kasteel Heeswijk en een landschap van beekdal en oude akkers. In het oosten ligt de Peelhorst, met gebieden als de Hooge Vorssel en de overgang naar de natuur rond De Maashorst. Bij Heesch ligt het regionale bedrijventerrein Heesch West.
+Bernheze bestaat uit vijf kernen: Heesch, Heeswijk-Dinther, Nistelrode, Vorstenbosch en Loosbroek. Het gemeentehuis staat in Heesch. Aan de westkant loopt het dal van de Aa, met Kasteel Heeswijk en een landschap van beekdal en oude akkers. In het oosten ligt de Peelhorst, met gebieden als de Hooge Vorssel en de overgang naar de natuur rond De Maashorst. Bij Heesch ligt het regionale bedrijventerrein Heesch West. Ligt uw plan verder richting Uden, Zeeland of Schaijk, dan valt het onder de buurgemeente; lees dan de pagina over [gemeente Maashorst](/blog/bopa-principeverzoek-maashorst/).
 
 Die verschillen werken door in wat er kan. In het beekdal speelt water en de bescherming van landschap en natuur een grotere rol. Rond de natuurgebieden gelden de provinciale regels voor het Natuur Netwerk Brabant. En in het agrarische buitengebied bepalen geur en de omgekeerde werking vaak of een nieuwe woning of gevoelige functie mogelijk is: uw plan mag een naburig agrarisch bedrijf niet onevenredig beperken.
 

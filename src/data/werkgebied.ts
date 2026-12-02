@@ -24,6 +24,7 @@ export const werkgebied: WerkgebiedProvincie[] = [
 		gemeenten: [
 			{ name: 'Bernheze', path: '/blog/bopa-principeverzoek-bernheze/' },
 			{ name: 'Land van Cuijk', path: '/blog/bopa-principeverzoek-land-van-cuijk/' },
+			{ name: 'Maashorst', path: '/blog/bopa-principeverzoek-maashorst/' },
 		],
 	},
 	{

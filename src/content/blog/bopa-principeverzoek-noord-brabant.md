@@ -148,6 +148,7 @@ Het provinciale kader is voor heel Noord-Brabant gelijk, maar de gemeentelijke w
 
 - [Gemeente Land van Cuijk](/blog/bopa-principeverzoek-land-van-cuijk/): een lange lijst gevallen met bindend raadsadvies, verplichte participatie bij vrijwel elke BOPA, geurbeleid met toetswaarden per deelgebied en een vernieuwde landschapsregeling
 - [Gemeente Bernheze](/blog/bopa-principeverzoek-bernheze/): geen klassiek principeverzoek maar een intaketafel en omgevingstafel met vaste leges per stap, en een sloopfonds voor het buitengebied
+- [Gemeente Maashorst](/blog/bopa-principeverzoek-maashorst/): een korte lijst met raadsadvies maar bijna altijd verplichte participatie, harde maten voor bedrijven op vrijkomende erven, een beleidsregel uit 2026 voor bijwoningen en woningsplitsing, en een landschapsregeling met vaste bedragen
 
 Staat uw gemeente er niet bij? Ik begeleid initiatieven in de hele provincie. Neem gerust contact op voor uw situatie.
 
