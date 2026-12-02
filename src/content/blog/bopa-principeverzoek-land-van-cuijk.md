@@ -27,7 +27,7 @@ publishedDate: 2026-12-02
 updatedDate: 2026-12-02
 readingTimeMinutes: 13
 wordCount: 2930
-relatedSlugs: ["etfal-onderbouwing", "agrarische-bestemming-wijzigen-naar-wonen", "principeverzoek-indienen"]
+relatedSlugs: ["etfal-onderbouwing", "bopa-principeverzoek-bernheze", "agrarische-bestemming-wijzigen-naar-wonen"]
 breadcrumbLabel: "Omgevingsvergunning en principeverzoek in gemeente Land van Cuijk"
 ctaTitle: "Uw plan in Land van Cuijk laten beoordelen"
 ctaDescription: "Ik toets uw plan aan het omgevingsplan, het geurbeleid, de regeling kwaliteitsverbetering landschap en de provinciale regels, begeleid de omgevingsdialoog en stel het principeverzoek of de BOPA-aanvraag op. Zo weet u vooraf of uw plan kansrijk is en wat het kost."
