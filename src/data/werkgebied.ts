@@ -23,6 +23,7 @@ export const werkgebied: WerkgebiedProvincie[] = [
 		hub: { label: 'BOPA en principeverzoek in Noord-Brabant', path: '/blog/bopa-principeverzoek-noord-brabant/' },
 		gemeenten: [
 			{ name: 'Bernheze', path: '/blog/bopa-principeverzoek-bernheze/' },
+			{ name: 'Deurne', path: '/blog/bopa-principeverzoek-deurne/' },
 			{ name: 'Land van Cuijk', path: '/blog/bopa-principeverzoek-land-van-cuijk/' },
 			{ name: 'Maashorst', path: '/blog/bopa-principeverzoek-maashorst/' },
 		],
