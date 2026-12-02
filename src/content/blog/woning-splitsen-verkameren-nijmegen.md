@@ -30,7 +30,7 @@ ctaTitle: "Uw plan in Nijmegen laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, voert de pand- en gebiedsanalyse uit, stelt het conceptverzoek op en begeleidt de formele procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg of splitsing of verkamering haalbaar is en welke vergunningen u werkelijk nodig heeft."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
 faq:
   - question: "Mag ik mijn woning in Nijmegen splitsen of verkameren?"
     answer: "Dat hangt af van uw pand en de omgeving. Nijmegen heeft beleidsregels voor kamerbewoning en woningsplitsing waarin onder meer met een 30-metercirkel rond het zwaartepunt van bestaande verkamerde of gesplitste panden wordt gewerkt. Ligt uw pand binnen zo'n cirkel, dan is dat een belemmering. Er gelden uitzonderingen, onder meer voor het centrumgebied en voor bepaalde bovenwoningen boven een niet-wonen functie."

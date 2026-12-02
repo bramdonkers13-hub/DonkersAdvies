@@ -29,7 +29,7 @@ ctaTitle: "Uw plan in Gelderland laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, toetst het aan het gemeentelijke én het provinciale spoor, stelt het principeverzoek en de ruimtelijke onderbouwing op en begeleidt de procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg waar uw plan sterk staat en waar het risico zit."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
 faq:
   - question: "Kan de provincie mijn bouwplan tegenhouden?"
     answer: "Indirect wel. De Omgevingsverordening Gelderland bevat instructieregels die op grond van de beoordelingsregels in de artikelen 8.0b tot en met 8.0e van het Besluit kwaliteit leefomgeving doorwerken in de beoordeling van uw aanvraag. Uw gemeente is daaraan gebonden. Een gemeentelijk ja is dus niet altijd voldoende: als een provinciale regel uw plan uitsluit, kan de gemeente geen vergunning verlenen."

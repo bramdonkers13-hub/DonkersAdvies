@@ -30,7 +30,7 @@ ctaTitle: "Uw plan in Overbetuwe laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, bepaalt welke onderzoeken werkelijk nodig zijn, stelt het conceptverzoek op en begeleidt de procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg wat uw plan gaat kosten en waar u onnodige uitgaven kunt voorkomen."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
 faq:
   - question: "Waar dien ik een conceptverzoek in?"
     answer: "Via het Omgevingsloket, hetzelfde loket als voor de definitieve aanvraag. U doorloopt de aanvraag en kiest aan het eind voor een conceptverzoek in plaats van een definitieve indiening."

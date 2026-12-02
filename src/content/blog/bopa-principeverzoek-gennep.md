@@ -29,7 +29,7 @@ ctaTitle: "Uw plan in Gennep laten beoordelen"
 ctaDescription: "Donkers Advies berekent wat uw slooplocatie aan bouwrechten oplevert, beoordeelt of uw initiatief kansrijk is, stelt het principeverzoek op en begeleidt de procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg wat uw locatie waard is en hoe u de kwaliteitswinst overtuigend onderbouwt."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
 faq:
   - question: "Hoeveel woningen kan ik bouwen als ik agrarische bebouwing sloop?"
     answer: "Per duizend vierkante meter gesloopte agrarische bebouwing mag onder voorwaarden één woning worden gebouwd, met een maximum van twee woningen per slooplocatie. Het aantal hangt dus af van de oppervlakte die u sloopt. Bij tweeduizend vierkante meter of meer komen twee woningen in beeld."

@@ -33,7 +33,7 @@
 		{ "source": "/bedankt.html", "destination": "/bedankt/", "permanent": true },
 		{ "source": "/blog/index.html", "destination": "/blog/", "permanent": true },
 		{ "source": "/blog/principeverzoek-indienen.html", "destination": "/blog/principeverzoek-indienen/", "permanent": true },
-		{ "source": "/blog/omgevingsplan-wijzigen.html", "destination": "/blog/omgevingsplan-wijzigen/", "permanent": true },
+		{ "source": "/blog/omgevingsplan-wijzigen.html", "destination": "/blog/bestemmingsplan-wijzigen-omgevingswet/", "permanent": true },
 		{ "source": "/blog/opa-aanvragen.html", "destination": "/blog/opa-aanvragen/", "permanent": true },
 		{ "source": "/blog/wat-is-een-bopa.html", "destination": "/blog/wat-is-een-bopa/", "permanent": true },
 		{
@@ -53,7 +53,7 @@
 		},
 		{
 			"source": "/blog/omgevingsplan-wijzigen-stappenplan.html",
-			"destination": "/blog/omgevingsplan-wijzigen/",
+			"destination": "/blog/bestemmingsplan-wijzigen-omgevingswet/",
 			"permanent": true
 		},
 		{
@@ -66,6 +66,7 @@
 			"destination": "/blog/opa-aanvragen/",
 			"permanent": true
 		},
+		{ "source": "/blog/omgevingsplan-wijzigen/", "destination": "/blog/bestemmingsplan-wijzigen-omgevingswet/", "permanent": true },
 		{ "source": "/blog/wat-is-egy-bopa/", "destination": "/blog/wat-is-een-bopa/", "permanent": true },
 		{ "source": "/blog/wat-is-en-bopa/", "destination": "/blog/wat-is-een-bopa/", "permanent": true },
 		{ "source": "/blog/wat-is-ena-bopa/", "destination": "/blog/wat-is-een-bopa/", "permanent": true },

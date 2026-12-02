@@ -38,7 +38,7 @@ ctaTitle: "Uw plan laten toetsen"
 ctaDescription: "Donkers Advies stelt principeverzoeken op voor initiatiefnemers in Noord-Brabant, Gelderland en Limburg, en begeleidt het traject van eerste haalbaarheidstoets tot de formele aanvraag. Dankzij ervaring binnen de gemeentelijke praktijk weet u vroeg waar uw plan sterk staat, waar het risico zit, en welke vraag u aan het college moet stellen om een bruikbaar antwoord te krijgen."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de vervolgstappen: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">een ruimtelijke onderbouwing opstellen</a>, <a href="/blog/opa-aanvragen/">een OPA aanvragen</a> en <a href="/blog/omgevingsplan-wijzigen/">het omgevingsplan wijzigen</a>.'
+ctaExtra: 'Meer over de vervolgstappen: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">een ruimtelijke onderbouwing opstellen</a>, <a href="/blog/opa-aanvragen/">een OPA aanvragen</a> en <a href="/blog/bestemmingsplan-wijzigen-omgevingswet/">het omgevingsplan wijzigen</a>.'
 faq:
   - question: "Is een principeverzoek verplicht?"
     answer: "Nee. U mag direct een formele aanvraag indienen. Bij plannen die afwijken van het omgevingsplan is een principeverzoek in vrijwel alle gevallen wel verstandig, omdat het de onderzoekskosten beperkt en de randvoorwaarden vroeg zichtbaar maakt."

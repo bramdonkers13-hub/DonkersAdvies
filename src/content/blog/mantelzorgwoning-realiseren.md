@@ -28,7 +28,7 @@ ctaTitle: "Uw mantelzorgwoning laten toetsen"
 ctaDescription: "Donkers Advies beoordeelt of uw mantelzorgwoning vergunningvrij kan of dat een vergunning nodig is, en begeleidt zo nodig de aanvraag, in Noord-Brabant, Gelderland en Limburg. Dankzij ervaring binnen de gemeentelijke praktijk weet u snel welke route past, zeker bij een pré-mantelzorgwoning of een locatie in het buitengebied."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de aangrenzende procedures: <a href="/blog/opa-aanvragen/">een OPA aanvragen</a>, <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a> en <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>.'
+ctaExtra: 'Meer over de aangrenzende procedures: <a href="/blog/opa-aanvragen/">een OPA aanvragen</a>, <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a> en <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>.'
 faq:
   - question: "Mag ik zonder vergunning een mantelzorgwoning plaatsen?"
     answer: "Vaak wel, als er een aantoonbare zorgrelatie is, de woning in het achtererfgebied staat en zij binnen de oppervlakte- en hoogteregels voor bijbehorende bouwwerken past. U moet de zorgbehoefte kunnen aantonen met een verklaring van bijvoorbeeld een huisarts of het CIZ. Veel gemeenten vragen daarnaast om een melding."

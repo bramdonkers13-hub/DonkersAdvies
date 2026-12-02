@@ -29,7 +29,7 @@ ctaTitle: "Uw plan in Mook en Middelaar laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, stelt het principeverzoek op en begeleidt de formele procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg hoe uw plan zich verhoudt tot de natuur- en landschapswaarden en welke stappen u kunt overslaan."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
 faq:
   - question: "Hoe dien ik een principeverzoek in bij Mook en Middelaar?"
     answer: "Via het omgevingsloket van de gemeente, per e-mail, met tekeningen en informatie die uw initiatief verduidelijken. De maatvoering mag indicatief zijn, bijvoorbeeld goothoogte, nokhoogte en afstand tot de perceelgrenzen. Voor een plattegrond geldt schaal 1:100 als uitgangspunt. Foto's en aanvullend materiaal zijn welkom."

@@ -23,7 +23,7 @@ publishedDate: 2026-07-19
 updatedDate: 2026-07-19
 readingTimeMinutes: 10
 wordCount: 2030
-relatedSlugs: ["wat-is-een-bopa", "ruimtelijke-onderbouwing-bopa", "omgevingsplan-wijzigen"]
+relatedSlugs: ["wat-is-een-bopa", "ruimtelijke-onderbouwing-bopa", "bestemmingsplan-wijzigen-omgevingswet"]
 breadcrumbLabel: "Maatwerkregeling omgevingskwaliteit"
 ctaTitle: "Vrijblijvend haalbaarheidsgesprek"
 ctaDescription: "Overweegt u een maatwerkwoning in het buitengebied van Noord-Brabant? De eerste vraag is altijd of uw locatie en uw tegenprestatie kansrijk zijn. Die vraag beantwoordt Donkers Advies graag voordat u kosten maakt. U ontvangt een heldere eerste inschatting van de kansen, de benodigde tegenprestatie en het te verwachten traject."
@@ -45,7 +45,7 @@ faq:
     answer: "Dat hangt af van de omvang en complexiteit. Advieskosten en leges tellen niet mee als fysieke tegenprestatie, dus reken ze apart in uw businesscase. In een haalbaarheidsgesprek geven wij een realistische indicatie."
 ---
 
-Die route is kansrijk, maar ook technisch. U krijgt te maken met artikel 5.14 van de Omgevingsverordening, met paragraaf 7.1 van de Beleidsregel omgevingsrecht, met een provinciale rekenmodule en met een gemeentelijke procedure die meestal via <a href="/buitenplanse-omgevingsplanactiviteit/">een BOPA-aanvraag</a> (buitenplanse omgevingsplanactiviteit) of een [wijziging van het omgevingsplan](/blog/omgevingsplan-wijzigen/) loopt. In dit artikel leest u precies hoe de regeling in elkaar zit, welke bedragen gelden en waar plannen in de praktijk op stuklopen.
+Die route is kansrijk, maar ook technisch. U krijgt te maken met artikel 5.14 van de Omgevingsverordening, met paragraaf 7.1 van de Beleidsregel omgevingsrecht, met een provinciale rekenmodule en met een gemeentelijke procedure die meestal via <a href="/buitenplanse-omgevingsplanactiviteit/">een BOPA-aanvraag</a> (buitenplanse omgevingsplanactiviteit) of een [wijziging van het omgevingsplan](/blog/bestemmingsplan-wijzigen-omgevingswet/) loopt. In dit artikel leest u precies hoe de regeling in elkaar zit, welke bedragen gelden en waar plannen in de praktijk op stuklopen.
 
 Donkers Advies begeleidt initiatiefnemers, agrariërs en ontwikkelaars in heel Noord-Brabant bij deze aanvragen. [Vraag een vrijblijvend haalbaarheidsgesprek aan](/#contact) en u weet binnen een week of uw locatie kansrijk is.
 

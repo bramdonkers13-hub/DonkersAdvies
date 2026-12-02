@@ -8,6 +8,8 @@ export const business = {
 	phoneHref: 'tel:0644848772',
 	phoneIntl: '+31644848772',
 	kvk: '42100373',
+	ownerName: 'Bram Donkers',
+	ownerJobTitle: 'Ruimtelijk adviseur',
 	addressLocality: 'Nijmegen',
 	addressRegion: 'Gelderland',
 	areaServed: ['Noord-Brabant', 'Gelderland', 'Limburg'],

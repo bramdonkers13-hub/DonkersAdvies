@@ -31,7 +31,7 @@ ctaTitle: "Uw aanvraag laten opstellen"
 ctaDescription: "Donkers Advies stelt aanvragen voor omgevingsplanactiviteiten compleet op en begeleidt de vergunningprocedure van begin tot eind, in Noord-Brabant, Gelderland en Limburg. Wij toetsen eerst welke route op uw plan van toepassing is, zodat u niet de zware procedure inslaat waar de lichte volstaat, en zodat uw aanvraag in één keer compleet de deur uit gaat."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de aangrenzende procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">een ruimtelijke onderbouwing opstellen</a> en <a href="/blog/omgevingsplan-wijzigen/">het omgevingsplan wijzigen</a>.'
+ctaExtra: 'Meer over de aangrenzende procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">een ruimtelijke onderbouwing opstellen</a> en <a href="/blog/bestemmingsplan-wijzigen-omgevingswet/">het omgevingsplan wijzigen</a>.'
 faq:
   - question: "Wat is het verschil tussen een OPA en een BOPA?"
     answer: "\"OPA\" (omgevingsplanactiviteit) is het overkoepelende begrip; de BOPA is daarvan de buitenplanse variant. In de praktijk staat \"OPA\" meestal voor de binnenplanse variant: uw plan past binnen de regels van het omgevingsplan, maar er is een vergunning nodig. Bij een BOPA wijkt uw plan af van het plan en is een volledige ruimtelijke onderbouwing vereist. Kort gezegd: binnen de regels is het een binnenplanse OPA, erbuiten een BOPA."
