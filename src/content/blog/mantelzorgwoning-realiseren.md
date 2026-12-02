@@ -19,10 +19,10 @@ searchTags: ["mantelzorgwoning", "mantelzorgwoning vergunningvrij", "pré-mantel
 image: "../../assets/images/blog/mantelzorgwoning-realiseren-header.jpg"
 imageAlt: "Vrijstaand houten bijgebouw met rode luiken in een bosrijke tuin, als voorbeeld van een losse wooneenheid"
 publishedDate: 2026-07-26
-updatedDate: 2026-07-26
+updatedDate: 2026-12-02
 readingTimeMinutes: 11
 wordCount: 2383
-relatedSlugs: ["opa-aanvragen", "wat-is-een-bopa", "principeverzoek-indienen"]
+relatedSlugs: ["familiewoning-mantelzorgwoning-vergunningvrij-2027", "opa-aanvragen", "wat-is-een-bopa"]
 breadcrumbLabel: "Mantelzorgwoning realiseren"
 ctaTitle: "Uw mantelzorgwoning laten toetsen"
 ctaDescription: "Donkers Advies beoordeelt of uw mantelzorgwoning vergunningvrij kan of dat een vergunning nodig is, en begeleidt zo nodig de aanvraag, in Noord-Brabant, Gelderland en Limburg. Dankzij ervaring binnen de gemeentelijke praktijk weet u snel welke route past, zeker bij een pré-mantelzorgwoning of een locatie in het buitengebied."
@@ -67,6 +67,8 @@ Twee dingen vallen daaraan op. De woning is er voor maximaal twee personen, en e
 Er zijn verschillende manieren om er een te realiseren: een losse, verplaatsbare unit in de tuin, een aanbouw aan de woning, een verbouwing van een bestaand bijgebouw zoals een garage, of het afsplitsen van een deel van de bestaande woning. Welke vorm u kiest, bepaalt mede welke regels gelden.
 
 <h2 id="vergunningvrij">Wanneer mag u vergunningvrij bouwen?</h2>
+
+Deze regels gelden tot de inwerkingtreding van het Besluit versterking regie volkshuisvesting, naar verwachting op 1 januari 2027. Daarna wordt de mantelzorgwoning landelijk geregeld, vervalt de mantelzorgverklaring en komt er een vergunningvrije familiewoning voor eerstegraads familie, ook zonder zorgvraag. Wat er precies verandert, leest u in het artikel over [de familiewoning en mantelzorgwoning vanaf 2027](/blog/familiewoning-mantelzorgwoning-vergunningvrij-2027/).
 
 Voor een bestaande mantelzorgsituatie is een mantelzorgwoning in veel gevallen vergunningvrij. Zij wordt dan behandeld als een bijbehorend bouwwerk, met een aantal soepeler regels omdat het om mantelzorg gaat. De kernvoorwaarden:
 
