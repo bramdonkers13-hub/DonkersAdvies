@@ -26,7 +26,7 @@ imageAlt: "Luchtfoto van een agrarisch landschap met velden, erven en beplanting
 publishedDate: 2026-12-02
 updatedDate: 2026-12-02
 readingTimeMinutes: 13
-wordCount: 2930
+wordCount: 2950
 relatedSlugs: ["etfal-onderbouwing", "bopa-principeverzoek-bernheze", "agrarische-bestemming-wijzigen-naar-wonen"]
 breadcrumbLabel: "Omgevingsvergunning en principeverzoek in gemeente Land van Cuijk"
 ctaTitle: "Uw plan in Land van Cuijk laten beoordelen"
@@ -70,7 +70,7 @@ Vier dingen bepalen in deze gemeente vaker dan elders de uitkomst van een plan.
 - Voor nieuwe woningen nabij veehouderijen geldt een eigen geurbeleid met harde toetswaarden per deelgebied.
 - In het landelijk gebied geldt sinds 2026 een vernieuwde regeling voor kwaliteitsverbetering van het landschap.
 
-Daarbovenop werkt de gemeente aan haar eerste omgevingsvisie, Land van Pionieren. De gemeenteraad behandelt de vaststelling ervan in de raadsvergadering van 10 december 2026. Tot die tijd vormen de thematische visies, zoals de Visie vitaal landelijk gebied Land van Cuijk 2040, het belangrijkste gemeentelijke beleidskader.
+Daarbovenop heeft de gemeente haar eerste omgevingsvisie opgesteld, Land van Pionieren, die eind 2026 ter vaststelling aan de gemeenteraad is voorgelegd. De omgevingsvisie bundelt de thematische visies die de raad eerder vaststelde, waaronder de Visie vitaal landelijk gebied Land van Cuijk 2040. Die thematische visies vormen in de praktijk het concrete toetsingskader voor plannen in het buitengebied.
 
 <h2 id="adviesrecht">Wanneer beslist de gemeenteraad mee?</h2>
 
