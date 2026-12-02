@@ -30,7 +30,7 @@ publishedDate: 2026-07-14
 updatedDate: 2026-08-23
 readingTimeMinutes: 20
 wordCount: 4400
-relatedSlugs: ["wat-is-een-bopa", "bestemmingsplan-wijzigen-omgevingswet", "opa-aanvragen"]
+relatedSlugs: ["etfal-onderbouwing", "wat-is-een-bopa", "bestemmingsplan-wijzigen-omgevingswet"]
 breadcrumbLabel: "Ruimtelijke onderbouwing"
 ctaTitle: "Uw ruimtelijke onderbouwing laten opstellen"
 ctaDescription: "Heeft u van de gemeente gehoord dat u een ruimtelijke onderbouwing nodig heeft, of wilt u weten of het bij uw plan lichter kan? Donkers Advies stelt het document op, coördineert de onderzoeken en begeleidt uw aanvraag tot het besluit, met kennis van de kant waar die stukken worden beoordeeld."
@@ -98,7 +98,7 @@ Vier termen die door elkaar lopen, en die niet hetzelfde zijn.
 </table>
 </div>
 
-Vraagt uw gemeente om een GoFLO-format, gebruik het dan gerust. Maar laat u niet wijsmaken dat het verplicht is, en laat u er zeker niet toe verleiden hokjes af te vinken zonder dat er een afweging in staat. Het criterium blijft de evenwichtige toedeling van functies aan locaties.
+Vraagt uw gemeente om een GoFLO-format, gebruik het dan gerust. Maar laat u niet wijsmaken dat het verplicht is, en laat u er zeker niet toe verleiden hokjes af te vinken zonder dat er een afweging in staat. Het criterium blijft de evenwichtige toedeling van functies aan locaties. Hoe u die afweging opbouwt, met een voorbeeldtekst, leest u in het artikel over [de ETFAL-onderbouwing](/blog/etfal-onderbouwing/).
 
 Nog een misverstand dat hardnekkig is: de kruimelgevallenregeling bestaat niet meer. Onder de Omgevingswet is er één instrument voor afwijken van het omgevingsplan, de buitenplanse omgevingsplanactiviteit, en dat volgt standaard de reguliere procedure. Een gemeente die haar oude kruimelbeleid nog toepast, doet dat zonder wettelijke grondslag.
 

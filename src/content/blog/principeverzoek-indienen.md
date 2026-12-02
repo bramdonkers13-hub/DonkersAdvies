@@ -224,7 +224,7 @@ Gemeentelijke omgevingsvisie, programma's en eventuele BOPA-beleidsregels. Voor 
 
 ### 6. Eerste motivering op de evenwichtige toedeling van functies aan locaties
 
-Ook in deze fase toetsen gemeenten al aan het criterium dat later beslissend is: leidt het toestaan van deze activiteit op deze locatie tot een evenwichtige toedeling van functies aan locaties? Voor de latere BOPA is dat vastgelegd in artikel 8.0a lid 2 van het Besluit kwaliteit leefomgeving. U hoeft in het principeverzoek geen volledige [ruimtelijke onderbouwing](/blog/ruimtelijke-onderbouwing-bopa/) te leveren, maar wel per relevant omgevingsaspect aan te geven dat u het heeft doordacht en waarom u verwacht dat het geen belemmering vormt.
+Ook in deze fase toetsen gemeenten al aan het criterium dat later beslissend is: leidt het toestaan van deze activiteit op deze locatie tot een evenwichtige toedeling van functies aan locaties? Voor de latere BOPA is dat vastgelegd in artikel 8.0a lid 2 van het Besluit kwaliteit leefomgeving. Wat dat criterium inhoudt, leest u in het artikel over [de ETFAL-onderbouwing](/blog/etfal-onderbouwing/). U hoeft in het principeverzoek geen volledige [ruimtelijke onderbouwing](/blog/ruimtelijke-onderbouwing-bopa/) te leveren, maar wel per relevant omgevingsaspect aan te geven dat u het heeft doordacht en waarom u verwacht dat het geen belemmering vormt.
 
 ### 7. Tekeningen en beeldmateriaal
 
