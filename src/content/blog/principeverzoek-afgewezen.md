@@ -30,7 +30,7 @@ ctaTitle: "Uw afgewezen plan laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt afgewezen principeverzoeken en bepaalt of uw plan alsnog haalbaar is, in Noord-Brabant, Gelderland en Limburg. Dankzij ervaring binnen de gemeentelijke praktijk herkent u snel of de belemmering hard of onderhandelbaar is, welk alternatief spoor kans maakt, en hoe u de gemeente tot een echte heroverweging brengt zonder de verhoudingen te verharden."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over het traject en de vervolgstappen: <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>, <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a> en <a href="/blog/omgevingsplan-wijzigen/">het omgevingsplan wijzigen</a>.'
+ctaExtra: 'Meer over het traject en de vervolgstappen: <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>, <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a> en <a href="/blog/bestemmingsplan-wijzigen-omgevingswet/">het omgevingsplan wijzigen</a>.'
 faq:
   - question: "Kan ik bezwaar maken tegen een afgewezen principeverzoek?"
     answer: "Nee. Een principe-uitspraak is geen besluit in de zin van de Algemene wet bestuursrecht, dus bezwaar en beroep staan niet open. U kunt wel het plan aanpassen, in gesprek gaan, een ander beleidsspoor zoeken, of alsnog een formele aanvraag indienen. Tegen het besluit op die formele aanvraag staat wél bezwaar en beroep open."

@@ -30,7 +30,7 @@ ctaTitle: "Uw plan in Beuningen laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, adviseert of indienen nu zinvol is gelet op de tijdelijke beperking, stelt het principeverzoek op en begeleidt de procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg waar uw plan sterk staat en hoeveel overlegrondes u kunt besparen."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
 faq:
   - question: "Klopt het dat ik nu geen woningbouwplan kan indienen in Beuningen?"
     answer: "Voor de nieuwbouw van één of meer woningen is er tot en met 31 december 2026 geen vooroverleg mogelijk. De gemeente geeft prioriteit aan enkele grote woningbouwlocaties en neemt nieuwe principeverzoeken voorlopig niet meteen in behandeling. Zij meldt via haar website wanneer dat verandert. Voor andere plannen dan woningbouw kunt u wel een vooroverleg aanvragen. Controleer de actuele stand voordat u indient."

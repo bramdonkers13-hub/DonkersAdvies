@@ -25,13 +25,13 @@ publishedDate: 2026-06-02
 updatedDate: 2026-07-24
 readingTimeMinutes: 13
 wordCount: 2875
-relatedSlugs: ["ruimtelijke-onderbouwing-bopa", "principeverzoek-indienen", "omgevingsplan-wijzigen"]
+relatedSlugs: ["ruimtelijke-onderbouwing-bopa", "principeverzoek-indienen", "bestemmingsplan-wijzigen-omgevingswet"]
 breadcrumbLabel: "Wat is een BOPA?"
 ctaTitle: "Uw BOPA laten voorbereiden"
 ctaDescription: "Donkers Advies beoordeelt uw initiatief, stelt de ruimtelijke onderbouwing op en begeleidt de volledige procedure, van principeverzoek tot vergunning, in Noord-Brabant, Gelderland en Limburg. Dankzij ervaring binnen de gemeentelijke praktijk weet u vroeg waar uw plan sterk staat, of het onder het adviesrecht van de raad valt, en welke route het snelst tot een vergunning leidt."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de afzonderlijke onderdelen: <a href="/blog/ruimtelijke-onderbouwing-bopa/">een ruimtelijke onderbouwing opstellen</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>, <a href="/blog/opa-aanvragen/">een OPA aanvragen</a> en <a href="/blog/omgevingsplan-wijzigen/">het omgevingsplan wijzigen</a>.'
+ctaExtra: 'Meer over de afzonderlijke onderdelen: <a href="/blog/ruimtelijke-onderbouwing-bopa/">een ruimtelijke onderbouwing opstellen</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>, <a href="/blog/opa-aanvragen/">een OPA aanvragen</a> en <a href="/blog/bestemmingsplan-wijzigen-omgevingswet/">het omgevingsplan wijzigen</a>.'
 faq:
   - question: "Wat is het verschil tussen een BOPA en een OPA?"
     answer: "\"OPA\" (omgevingsplanactiviteit) is het overkoepelende begrip en omvat twee varianten. Bij een binnenplanse omgevingsplanactiviteit past uw plan binnen de regels van het omgevingsplan, maar is er een vergunning nodig. Bij een buitenplanse omgevingsplanactiviteit, de BOPA, wijkt uw plan af van het omgevingsplan. Een BOPA is dus een specifieke, zwaardere vorm van een OPA."
@@ -100,7 +100,7 @@ Voordat u van een BOPA uitgaat, is het de moeite waard om de route te toetsen. E
 <tbody>
 <tr><td>Plan past binnen het omgevingsplan, vergunning vereist</td><td><a href="/blog/opa-aanvragen/">Binnenplanse OPA</a></td><td>Lichte toets, alleen aan de planregels</td></tr>
 <tr><td>Plan wijkt af, individueel initiatief</td><td><strong>BOPA</strong></td><td>Volledige onderbouwing, beleidsruimte college</td></tr>
-<tr><td>Plan is grootschalig, gebiedsgericht of structureel</td><td><a href="/blog/omgevingsplan-wijzigen/">Wijziging omgevingsplan</a></td><td>Vaststelling door de gemeenteraad</td></tr>
+<tr><td>Plan is grootschalig, gebiedsgericht of structureel</td><td><a href="/blog/bestemmingsplan-wijzigen-omgevingswet/">Wijziging omgevingsplan</a></td><td>Vaststelling door de gemeenteraad</td></tr>
 </tbody>
 </table>
 </div>

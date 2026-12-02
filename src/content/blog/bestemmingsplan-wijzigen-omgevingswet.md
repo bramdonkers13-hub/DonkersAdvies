@@ -1,7 +1,7 @@
 ---
-metaTitle: "Bestemmingsplan wijzigen: procedure en kosten (Omgevingswet)"
-title: "Bestemmingsplan wijzigen: wat er sinds de Omgevingswet werkelijk geldt"
-description: "Het bestemmingsplan bestaat niet meer. Lees wat er met uw regels is gebeurd, welke procedure de herziening vervangt en welke route bij uw plan past."
+metaTitle: "Bestemmingsplan of omgevingsplan wijzigen: procedure, kosten"
+title: "Bestemmingsplan of omgevingsplan wijzigen: wat er sinds de Omgevingswet geldt"
+description: "Het bestemmingsplan is opgegaan in het omgevingsplan. Lees welke procedure de herziening vervangt, hoe een wijziging verloopt en wat die kost."
 cardExcerpt: "Wat er met uw bestemmingsplan is gebeurd sinds de Omgevingswet, en welke procedure de herziening of wijziging ervan heeft vervangen."
 lead: "U wilt een schuur ombouwen tot woning, een tweede woning op uw kavel, of een bedrijf beginnen op een perceel waar dat volgens de gemeente niet mag. U zoekt uit hoe u het bestemmingsplan laat wijzigen, en u loopt vast: de gemeente heeft het opeens over een omgevingsplan, over een binnenplanse en een buitenplanse activiteit, en over een procedure die anders heet dan wat u op internet leest."
 toc:
@@ -20,20 +20,20 @@ toc:
   - { label: "Bronnen", anchor: "bronnen" }
 category: "omgevingsplan"
 categoryLabel: "Omgevingsplan"
-searchTags: ["bestemmingsplan wijzigen", "verschil omgevingsplan bestemmingsplan", "bruidsschat", "tijdelijk deel omgevingsplan", "omgevingsloket", "noord-brabant", "wijzigingsplan"]
+searchTags: ["bestemmingsplan wijzigen", "omgevingsplan wijzigen", "wijziging omgevingsplan", "herziening bestemmingsplan", "zienswijze", "verschil omgevingsplan bestemmingsplan", "bruidsschat", "tijdelijk deel omgevingsplan", "omgevingsloket", "noord-brabant", "wijzigingsplan"]
 image: "../../assets/images/blog/omgevingsplan-wijzigen-laptop.jpg"
 imageAlt: "Laptop met het blogoverzicht van Donkers Advies op het scherm"
 publishedDate: 2026-09-02
-updatedDate: 2026-09-02
-readingTimeMinutes: 15
-wordCount: 3317
-relatedSlugs: ["omgevingsplan-wijzigen", "wat-is-een-bopa", "opa-aanvragen"]
-breadcrumbLabel: "Bestemmingsplan wijzigen"
+updatedDate: 2026-12-02
+readingTimeMinutes: 17
+wordCount: 3650
+relatedSlugs: ["wat-is-een-bopa", "opa-aanvragen", "principeverzoek-indienen"]
+breadcrumbLabel: "Bestemmingsplan of omgevingsplan wijzigen"
 ctaTitle: "Uw plan laten toetsen"
 ctaDescription: "Weet u niet welke route bij uw initiatief past, of loopt u vast op regels waarvan u niet kunt herleiden waar ze vandaan komen? Donkers Advies beoordeelt uw plan aan het actuele omgevingsplan, inclusief het tijdelijke deel, de bruidsschat en de provinciale instructieregels, en adviseert over de route die het snelst tot een besluit leidt."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer lezen: <a href="/blog/wat-is-een-bopa/">wat een BOPA precies is</a>, <a href="/blog/omgevingsplan-wijzigen/">het omgevingsplan wijzigen</a> en <a href="/blog/opa-aanvragen/">een OPA aanvragen</a>.'
+ctaExtra: 'Meer lezen: <a href="/blog/wat-is-een-bopa/">wat een BOPA precies is</a>, <a href="/blog/opa-aanvragen/">een OPA aanvragen</a>.'
 faq:
   - question: "Bestaat mijn bestemmingsplan nog?"
     answer: "De regels wel, het plan als zelfstandig instrument niet. Sinds 1 januari 2024 vormen alle bestemmingsplannen samen het tijdelijke deel van het omgevingsplan van uw gemeente. De inhoud is ongewijzigd overgezet en geldt onverkort door, totdat de gemeente die regels vervangt door nieuwe."
@@ -49,6 +49,8 @@ faq:
     answer: "Die bestaat niet meer. De Omgevingswet kent geen vaste lijst van lichte afwijkingen. In plaats daarvan is er één instrument, de buitenplanse omgevingsplanactiviteit, dat standaard de reguliere procedure volgt. Voor kleinere plannen pakt dat vaak sneller uit dan vroeger."
   - question: "Hoe lang duurt het wijzigen van het omgevingsplan?"
     answer: "Gemiddeld één tot twee jaar. Het ontwerpbesluit ligt zes weken ter inzage, de gemeenteraad stelt het besluit vast, en daarna geldt een beroepstermijn van zes weken bij de Afdeling bestuursrechtspraak van de Raad van State. Een BOPA is met acht tot veertien weken beslistermijn aanzienlijk sneller, maar niet voor elk plan geschikt."
+  - question: "Kan ik bezwaar maken tegen een gewijzigd omgevingsplan?"
+    answer: "Nee, tegen een gewijzigd omgevingsplan staat geen bezwaar open. Belanghebbenden kunnen binnen zes weken na de bekendmaking rechtstreeks beroep instellen bij de Afdeling bestuursrechtspraak van de Raad van State, die in eerste en enige aanleg oordeelt. Dien daarom al tijdens de terinzagelegging een zienswijze in, zodat uw punten vroeg op tafel liggen."
   - question: "Wat kost het wijzigen van het omgevingsplan?"
     answer: "De kosten bestaan uit advieskosten, onderzoekskosten, in het Brabantse buitengebied een landschapsinvestering, en gemeentelijke kosten in de vorm van leges en eventueel kostenverhaal. De bandbreedte hangt sterk af van de omvang van het plan en van welke onderzoeken nodig zijn. Een principeverzoek vooraf geeft daar een realistische indicatie van."
   - question: "Heb ik een principeverzoek nodig?"
@@ -135,7 +137,15 @@ Anders dan bij de binnenplanse variant heeft het college hier beleidsruimte. Ver
 
 Is uw plan grootschalig, structureel of gebiedsgericht, dan is een vergunning niet het passende instrument en moet het omgevingsplan zelf worden aangepast. Dit is de directe opvolger van de herziening van het bestemmingsplan.
 
-De gemeenteraad stelt de wijziging vast, niet het college. Er ligt een ontwerpbesluit zes weken ter inzage waarop iedereen een zienswijze kan indienen. Tegen het vastgestelde besluit staat geen bezwaar open: belanghebbenden kunnen binnen zes weken na bekendmaking rechtstreeks beroep instellen bij de Afdeling bestuursrechtspraak van de Raad van State, die in eerste en enige aanleg oordeelt. Reken op gemiddeld één tot twee jaar. De volledige procedure staat beschreven op de pagina over [het omgevingsplan wijzigen](/blog/omgevingsplan-wijzigen/).
+De gemeenteraad stelt de wijziging vast, niet het college. Er ligt een ontwerpbesluit zes weken ter inzage waarop iedereen een zienswijze kan indienen. Tegen het vastgestelde besluit staat geen bezwaar open: belanghebbenden kunnen binnen zes weken na bekendmaking rechtstreeks beroep instellen bij de Afdeling bestuursrechtspraak van de Raad van State, die in eerste en enige aanleg oordeelt. Reken op gemiddeld één tot twee jaar. Het traject verloopt in de praktijk in vijf stappen:
+
+1. Haalbaarheid en draagvlak. Eerst wordt beoordeeld of het plan planologisch haalbaar is en of er bestuurlijk draagvlak is. Omdat de gemeenteraad beslist, strandt een wijziging zonder draagvlak alsnog, hoe goed de onderbouwing ook is.
+2. Onderbouwing. Net als bij een BOPA motiveert [de ruimtelijke onderbouwing](/blog/ruimtelijke-onderbouwing-bopa/) waarom de wijziging leidt tot een evenwichtige toedeling van functies aan locaties. Daarnaast worden de nieuwe planregels en de begrenzing opgesteld.
+3. Ontwerp ter inzage. De gemeente geeft kennis van het voornemen en legt het ontwerp zes weken ter inzage. Iedereen kan in die periode een zienswijze indienen, niet alleen belanghebbenden.
+4. Zienswijzen en vaststelling. De gemeente beantwoordt de zienswijzen inhoudelijk, meestal in een zienswijzennota, en past het plan zo nodig aan. Daarna stelt de gemeenteraad de wijziging vast.
+5. Bekendmaking en beroep. Na de bekendmaking geldt de beroepstermijn van zes weken bij de Afdeling bestuursrechtspraak van de Raad van State.
+
+De terinzagelegging is geen formaliteit. Zienswijzen die hout snijden kunnen tot aanpassing van het plan leiden, en een zorgvuldige afhandeling maakt het besluit beter bestand tegen beroep. Wilt u dit traject laten begeleiden, dan leest u op de pagina over [de wijziging van het omgevingsplan](/wijziging-omgevingsplan/) hoe ik dat aanpak.
 
 Er is nog een reden om voor deze route te kiezen die weinig wordt genoemd. Een BOPA kan geen bestaande rechten van derden wegnemen. Kan het evenwicht op de locatie alleen worden bereikt door elders een activiteit te beëindigen of te beperken, dan is de wijziging van het omgevingsplan het enige instrument dat dat kan.
 
@@ -228,7 +238,9 @@ Een eigenaar van een voormalig agrarisch perceel wil twee schuren slopen en op d
 
 Uit het principeverzoek blijkt dat de gemeente positief staat tegenover de sloop, maar dat de provinciale regels over het landelijk gebied een nieuwe burgerwoning in beginsel niet toestaan. De oplossing wordt gezocht in de sloop-voor-bouw-systematiek, gekoppeld aan een investering in landschappelijke inpassing. Na aanpassing van het plan volgt een BOPA met de reguliere procedure. Het traject van eerste gesprek tot vergunning duurt ruim een jaar, waarvan het grootste deel voorbereiding is.
 
-*Dit voorbeeld is geanonimiseerd en dient ter illustratie van de aanpak.*
+Een tweede voorbeeld laat de andere route zien. Een projectontwikkelaar wil een voormalig bedrijventerrein herontwikkelen tot een kleinschalig woongebied. Dat leent zich niet voor een individuele BOPA, omdat het om een structurele wijziging van een heel gebied gaat. Na een haalbaarheidsanalyse, een uitgebreide ruimtelijke onderbouwing en een terinzagelegging zonder zienswijzen stelt de gemeenteraad het gewijzigde omgevingsplan binnen circa veertien maanden vast. Doordat het draagvlak vooraf is gepeild en de onderbouwing volledig is, verloopt het traject zonder vertraging.
+
+*Deze voorbeelden zijn geanonimiseerd en dienen ter illustratie van de aanpak.*
 
 <h2 id="faq">Veelgestelde vragen</h2>
 
@@ -259,6 +271,10 @@ Die bestaat niet meer. De Omgevingswet kent geen vaste lijst van lichte afwijkin
 ### Hoe lang duurt het wijzigen van het omgevingsplan?
 
 Gemiddeld één tot twee jaar. Het ontwerpbesluit ligt zes weken ter inzage, de gemeenteraad stelt het besluit vast, en daarna geldt een beroepstermijn van zes weken bij de Afdeling bestuursrechtspraak van de Raad van State. Een BOPA is met acht tot veertien weken beslistermijn aanzienlijk sneller, maar niet voor elk plan geschikt.
+
+### Kan ik bezwaar maken tegen een gewijzigd omgevingsplan?
+
+Nee, tegen een gewijzigd omgevingsplan staat geen bezwaar open. Belanghebbenden kunnen binnen zes weken na de bekendmaking rechtstreeks beroep instellen bij de Afdeling bestuursrechtspraak van de Raad van State, die in eerste en enige aanleg oordeelt. Dien daarom al tijdens de terinzagelegging een zienswijze in, zodat uw punten vroeg op tafel liggen.
 
 ### Wat kost het wijzigen van het omgevingsplan?
 

@@ -30,7 +30,7 @@ ctaTitle: "Uw plan in Berg en Dal laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, stelt het conceptverzoek op en begeleidt de formele procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg of de sloopopgave haalbaar is, hoe uw plan zich tot de beschermde vergezichten verhoudt en welke stappen u kunt overslaan."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
 faq:
   - question: "Waar dien ik mijn conceptverzoek in Berg en Dal in?"
     answer: "Bij de Omgevingsdienst Groene Metropool (ODGM), niet rechtstreeks bij de gemeente. De ODGM toetst eerst of uw verzoek duidelijk en compleet is en of het plan binnen de regels past. Past het niet, dan vraagt de ODGM namens u advies aan de gemeente. Dat hoeft u dus niet zelf te doen."

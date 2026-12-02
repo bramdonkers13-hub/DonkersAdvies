@@ -30,7 +30,7 @@ publishedDate: 2026-07-14
 updatedDate: 2026-08-23
 readingTimeMinutes: 20
 wordCount: 4400
-relatedSlugs: ["wat-is-een-bopa", "omgevingsplan-wijzigen", "opa-aanvragen"]
+relatedSlugs: ["wat-is-een-bopa", "bestemmingsplan-wijzigen-omgevingswet", "opa-aanvragen"]
 breadcrumbLabel: "Ruimtelijke onderbouwing"
 ctaTitle: "Uw ruimtelijke onderbouwing laten opstellen"
 ctaDescription: "Heeft u van de gemeente gehoord dat u een ruimtelijke onderbouwing nodig heeft, of wilt u weten of het bij uw plan lichter kan? Donkers Advies stelt het document op, coördineert de onderzoeken en begeleidt uw aanvraag tot het besluit, met kennis van de kant waar die stukken worden beoordeeld."
