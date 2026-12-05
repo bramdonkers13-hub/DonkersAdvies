@@ -1,5 +1,5 @@
 ---
-metaTitle: "Omgevingsvergunning en conceptverzoek gemeente Overbetuwe"
+metaTitle: "Omgevingsvergunning Overbetuwe: conceptverzoek en kosten"
 title: "Omgevingsvergunning en conceptverzoek in gemeente Overbetuwe"
 description: "Voor een bouwplan in Elst, Zetten of Heteren dat afwijkt van het omgevingsplan is een conceptverzoek de eerste, verstandige stap. Dit legt de kosten uit."
 cardExcerpt: "Waarom in Overbetuwe elk onderzoeksrapport apart geld kost, en welke route bij uw bouwplan past."

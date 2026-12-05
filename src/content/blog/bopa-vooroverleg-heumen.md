@@ -1,5 +1,5 @@
 ---
-metaTitle: "Omgevingsvergunning en vooroverleg gemeente Heumen"
+metaTitle: "Omgevingsvergunning Heumen: zo werkt het gratis vooroverleg"
 title: "Omgevingsvergunning en vooroverleg in gemeente Heumen"
 description: "Voor een bouwplan in Malden, Overasselt of Nederasselt dat afwijkt van het omgevingsplan is gratis vooroverleg mogelijk bij de gemeente Heumen zelf."
 cardExcerpt: "Hoe de gratis verkenning bij het loket Bouwen en het vooroverleg in Heumen werken, en waar u op moet letten."

@@ -1,5 +1,5 @@
 ---
-metaTitle: "BOPA en principeverzoek gemeente Land van Cuijk"
+metaTitle: "Omgevingsvergunning Land van Cuijk: principeverzoek en BOPA"
 title: "Omgevingsvergunning en principeverzoek in gemeente Land van Cuijk"
 description: "Bouwplan of functiewijziging in Land van Cuijk? Lees wanneer de raad meebeslist, waarom participatie bijna altijd verplicht is en wat het geurbeleid betekent."
 cardExcerpt: "Adviesrecht van de raad, verplichte omgevingsdialoog, geurbeleid en kwaliteitsverbetering landschap: wat u moet weten voor een plan in Land van Cuijk."

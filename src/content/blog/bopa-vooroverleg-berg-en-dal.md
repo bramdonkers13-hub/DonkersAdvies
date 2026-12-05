@@ -1,5 +1,5 @@
 ---
-metaTitle: "Omgevingsvergunning en vooroverleg gemeente Berg en Dal"
+metaTitle: "Omgevingsvergunning Berg en Dal: vooroverleg via de ODGM"
 title: "Omgevingsvergunning en vooroverleg in gemeente Berg en Dal"
 description: "Voor een bouwplan in Groesbeek, Ooij of Millingen dat afwijkt van het omgevingsplan verloopt vooroverleg via de ODGM. Dit legt de sloopverplichting uit."
 cardExcerpt: "Hoe het vooroverleg via de ODGM werkt in Berg en Dal, en wat de sloopverplichting van 750 m² voor uw bouwplan betekent."

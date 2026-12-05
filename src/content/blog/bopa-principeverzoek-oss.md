@@ -1,5 +1,5 @@
 ---
-metaTitle: "BOPA, intaketafel en principeverzoek gemeente Oss"
+metaTitle: "Omgevingsvergunning Oss: intaketafel, leges en BOPA"
 title: "Omgevingsvergunning, intaketafel en principeverzoek in gemeente Oss"
 description: "Bouwplan of functiewijziging in Oss? Lees hoe de intaketafel en het principeverzoek werken, wat ze kosten en welke regels gelden in het buitengebied."
 cardExcerpt: "Intaketafel en principeverzoek met lage leges, de drempels voor raadsadvies, de IMPACTmeter voor de omgevingsdialoog en de Osse regels voor VAB, wonen en landschap."

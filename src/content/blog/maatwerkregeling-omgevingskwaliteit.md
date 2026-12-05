@@ -1,7 +1,7 @@
 ---
-metaTitle: "Maatwerkregeling omgevingskwaliteit Noord-Brabant"
+metaTitle: "Maatwerkregeling omgevingskwaliteit (Ruimte voor Ruimte)"
 title: "Maatwerkwoning bouwen in het Brabantse buitengebied: zo werkt de Maatwerkregeling omgevingskwaliteit"
-description: "Een maatwerkwoning bouwen in het Brabantse buitengebied? Zo werkt de Maatwerkregeling omgevingskwaliteit: voorwaarden, bedragen en de BOPA-procedure."
+description: "De opvolger van Ruimte voor Ruimte: een maatwerkwoning in het Brabantse buitengebied. Lees de voorwaarden, de rekenmodule, de bedragen en de BOPA-procedure."
 cardExcerpt: "Voorwaarden, bedragen en de BOPA-procedure van de Maatwerkregeling omgevingskwaliteit, uitgelegd door Donkers Advies."
 lead: "Wilt u een woning toevoegen in het buitengebied van Noord-Brabant? Dan loopt u vrijwel altijd aan tegen het uitgangspunt dat er geen nieuwe burgerwoningen in het landelijk gebied bij mogen komen. Toch is er een route die dit wél mogelijk maakt: de Maatwerkregeling omgevingskwaliteit van de provincie Noord-Brabant. In ruil voor een stevige investering in de kwaliteit van het landschap, bijvoorbeeld sloop van leegstaande stallen, mag u een woning bouwen."
 toc:

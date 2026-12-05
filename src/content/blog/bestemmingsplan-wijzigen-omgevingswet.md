@@ -1,7 +1,7 @@
 ---
-metaTitle: "Bestemmingsplan of omgevingsplan wijzigen: procedure, kosten"
+metaTitle: "Bestemmingsplan wijzigen: procedure, kosten en doorlooptijd"
 title: "Bestemmingsplan of omgevingsplan wijzigen: wat er sinds de Omgevingswet geldt"
-description: "Het bestemmingsplan is opgegaan in het omgevingsplan. Lees welke procedure de herziening vervangt, hoe een wijziging verloopt en wat die kost."
+description: "Het bestemmingsplan heet sinds 2024 omgevingsplan. Lees welke procedure de herziening vervangt, wat een wijziging kost en hoe lang die duurt."
 cardExcerpt: "Wat er met uw bestemmingsplan is gebeurd sinds de Omgevingswet, en welke procedure de herziening of wijziging ervan heeft vervangen."
 lead: "U wilt een schuur ombouwen tot woning, een tweede woning op uw kavel, of een bedrijf beginnen op een perceel waar dat volgens de gemeente niet mag. U zoekt uit hoe u het bestemmingsplan laat wijzigen, en u loopt vast: de gemeente heeft het opeens over een omgevingsplan, over een binnenplanse en een buitenplanse activiteit, en over een procedure die anders heet dan wat u op internet leest."
 toc:

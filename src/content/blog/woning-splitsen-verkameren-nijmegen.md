@@ -1,5 +1,5 @@
 ---
-metaTitle: "Omgevingsvergunning en conceptverzoek in Nijmegen"
+metaTitle: "Omgevingsvergunning Nijmegen: woning splitsen en verkameren"
 title: "Omgevingsvergunning en conceptverzoek in gemeente Nijmegen"
 description: "Bouwplan of functiewijziging in Nijmegen dat niet in het omgevingsplan past? Lees hoe het conceptverzoek werkt en welke route bij uw plan hoort."
 cardExcerpt: "Hoe het conceptverzoek in Nijmegen werkt, en wat de regels voor splitsing en verkamering voor uw plan betekenen."

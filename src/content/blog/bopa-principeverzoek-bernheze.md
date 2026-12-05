@@ -1,5 +1,5 @@
 ---
-metaTitle: "BOPA, intaketafel en principeverzoek Bernheze"
+metaTitle: "Omgevingsvergunning Bernheze: intaketafel, leges en BOPA"
 title: "Omgevingsvergunning en intaketafel in gemeente Bernheze"
 description: "Bouwplan of functiewijziging in Bernheze? Lees hoe de intaketafel en omgevingstafel werken, wat ze kosten en wanneer de raad en de omgeving meepraten."
 cardExcerpt: "Intaketafel, omgevingstafel, leges, adviesrecht van de raad en het sloopfonds voor het buitengebied: zo werkt een plan in Bernheze."

@@ -1,5 +1,5 @@
 ---
-metaTitle: "Principeverzoek en omgevingsvergunning Mook en Middelaar"
+metaTitle: "Omgevingsvergunning Mook en Middelaar: principeverzoek"
 title: "Omgevingsvergunning en principeverzoek in gemeente Mook en Middelaar"
 description: "Bouwplan in Mook, Molenhoek of Plasmolen dat niet past in het omgevingsplan? Lees hoe het principeverzoek hier werkt, wat het kost en waar u op moet letten."
 cardExcerpt: "Hoe het principeverzoek in Mook en Middelaar werkt, wat het kost en waarom de provinciegrens door Molenhoek van belang is."

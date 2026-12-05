@@ -1,7 +1,7 @@
 ---
-metaTitle: "Ruimtelijke onderbouwing: wat erin moet en wat het kost"
+metaTitle: "Ruimtelijke onderbouwing: inhoud, kosten en voorbeeld"
 title: "Ruimtelijke onderbouwing voor een BOPA: wat erin moet, wat het kost en hoe de gemeente hem leest"
-description: "Wat moet er in een ruimtelijke onderbouwing, welke onderzoeken heeft u nodig en wat kost het? Uitgelegd vanuit de kant waar die stukken worden beoordeeld."
+description: "Wat moet er in een ruimtelijke onderbouwing, welke onderzoeken heeft u nodig en wat kost het? Met een praktijkvoorbeeld en de blik van de gemeente."
 cardExcerpt: "Wat moet er in een ruimtelijke onderbouwing, welke onderzoeken heeft u nodig en wat kost het? Uitgelegd vanuit de kant waar die stukken worden beoordeeld."
 lead: "De gemeente heeft laten weten dat u een ruimtelijke onderbouwing nodig heeft. Waarschijnlijk zonder erbij te vertellen wat dat precies is, hoe dik het moet worden, welke onderzoeken erbij horen en wat u eraan kwijt bent."
 toc:

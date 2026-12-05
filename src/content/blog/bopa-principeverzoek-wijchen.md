@@ -1,5 +1,5 @@
 ---
-metaTitle: "Omgevingsvergunning en principeverzoek gemeente Wijchen"
+metaTitle: "Omgevingsvergunning Wijchen: principeverzoek en kosten"
 title: "Omgevingsvergunning en principeverzoek in gemeente Wijchen"
 description: "Bouwplan in Wijchen dat niet past in het omgevingsplan? Lees hoe het puntensysteem voor kleinschalige woningbouw werkt en wat een plan hier kost."
 cardExcerpt: "Hoe het puntensysteem voor kleinschalige woningbouw in Wijchen werkt, en wat een bouwplan hier kost."

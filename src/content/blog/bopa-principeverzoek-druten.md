@@ -1,5 +1,5 @@
 ---
-metaTitle: "Omgevingsvergunning en principeverzoek gemeente Druten"
+metaTitle: "Omgevingsvergunning Druten: principeverzoek en kosten"
 title: "Omgevingsvergunning en principeverzoek in gemeente Druten"
 description: "Voor een bouwplan in Druten of Afferden dat afwijkt van het omgevingsplan stelt de gemeente drie vragen. Dit legt de kosten en de doorlooptijd uit."
 cardExcerpt: "Welke drie vragen de gemeente Druten stelt bij een principeverzoek, en hoe u ze overtuigend beantwoordt."

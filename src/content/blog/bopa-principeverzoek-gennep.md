@@ -1,5 +1,5 @@
 ---
-metaTitle: "Omgevingsvergunning en principeverzoek gemeente Gennep"
+metaTitle: "Omgevingsvergunning Gennep: VAB-beleid en principeverzoek"
 title: "Omgevingsvergunning en principeverzoek in gemeente Gennep"
 description: "Leegstaande stallen in Gennep? Per 1.000 m2 sloop kunt u een woning bouwen. Lees hoe het VAB-beleid werkt en hoe u een principeverzoek indient."
 cardExcerpt: "Hoe het VAB-beleid in Gennep sloop van leegstaande stallen omzet in bouwrechten voor woningen."

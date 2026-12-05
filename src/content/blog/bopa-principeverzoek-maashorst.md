@@ -1,5 +1,5 @@
 ---
-metaTitle: "BOPA en principeverzoek gemeente Maashorst"
+metaTitle: "Omgevingsvergunning Maashorst: principeverzoek en BOPA"
 title: "Omgevingsvergunning en principeverzoek in gemeente Maashorst"
 description: "Bouwplan of functiewijziging in Maashorst? Lees welke regels gelden voor bedrijven op vrijkomende erven, bijwoningen, woningsplitsing en het landschap."
 cardExcerpt: "Adviesrecht van de raad, verplichte participatie, het interim-beleid voor het buitengebied, de landschapsregeling en de beleidsregel uit 2026 voor bijwoningen en splitsing."

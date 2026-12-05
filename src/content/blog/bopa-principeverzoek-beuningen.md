@@ -1,5 +1,5 @@
 ---
-metaTitle: "Omgevingsvergunning en principeverzoek gemeente Beuningen"
+metaTitle: "Omgevingsvergunning Beuningen: principeverzoek en kosten"
 title: "Omgevingsvergunning en principeverzoek in gemeente Beuningen"
 description: "Bouwplan in Beuningen, Ewijk, Weurt of Winssen? Let op de tijdelijke beperking voor woningbouw. Lees wat een principeverzoek kost en hoe het traject verloopt."
 cardExcerpt: "Let op: tijdelijk geen vooroverleg voor nieuwbouw van woningen in Beuningen. Lees wat een principeverzoek kost en hoe het traject werkt."

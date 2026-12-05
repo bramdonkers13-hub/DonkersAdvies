@@ -1,5 +1,5 @@
 ---
-metaTitle: "Omgevingsvergunning en vooroverleg gemeente Lingewaard"
+metaTitle: "Omgevingsvergunning Lingewaard: intaketafel en kosten"
 title: "Omgevingsvergunning en vooroverleg in gemeente Lingewaard"
 description: "Bouwplan in Bemmel, Huissen of Gendt dat niet past in het omgevingsplan? Lees hoe de intaketafel werkt, wat die kost en welke route bij uw plan past."
 cardExcerpt: "Hoe de intaketafel in Lingewaard werkt, wat een behandeling kost en welke route bij uw bouwplan past."

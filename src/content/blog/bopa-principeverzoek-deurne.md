@@ -1,5 +1,5 @@
 ---
-metaTitle: "BOPA, conceptverzoek en principeverzoek Deurne"
+metaTitle: "Omgevingsvergunning Deurne: conceptverzoek, leges en BOPA"
 title: "Omgevingsvergunning, conceptverzoek en principeverzoek in gemeente Deurne"
 description: "Bouwplan of functiewijziging in Deurne? Lees hoe het conceptverzoek en principeverzoek werken, wat ze kosten en welke regels gelden in het buitengebied."
 cardExcerpt: "Conceptverzoek of principeverzoek, de leges per stap, de lijst voor raadsadvies en participatie, het beleid voor vrijkomende erven en de landschapsbijdrage in Deurne."

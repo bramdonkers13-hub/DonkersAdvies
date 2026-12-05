@@ -1,7 +1,7 @@
 ---
-metaTitle: "Principeverzoek indienen: stappenplan en voorbeeld"
+metaTitle: "Principeverzoek indienen: voorbeeld, stappenplan en kosten"
 title: "Principeverzoek indienen bij de gemeente: stappenplan en voorbeeld"
-description: "Hoe dient u een principeverzoek in, wat moet erin en wat kost het? Stappenplan met een uitgewerkt voorbeeld, opgesteld door een Omgevingswet-adviseur."
+description: "Hoe dient u een principeverzoek in en wat moet erin? Met een uitgewerkt voorbeeld en stappenplan. De leges liggen grofweg tussen 150 en ruim 400 euro."
 cardExcerpt: "Hoe dient u een principeverzoek in, wat moet erin en wat kost het? Het complete stappenplan, met een uitgewerkt voorbeeld."
 lead: "Voordat u geld uitgeeft aan onderzoeken, tekeningen en een formele aanvraag, wilt u één ding weten: wil de gemeente hier eigenlijk aan meewerken? Het principeverzoek is het instrument waarmee u dat vroeg uitzoekt, tegen een fractie van de kosten van een volledig traject."
 toc:
