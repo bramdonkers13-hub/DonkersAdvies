@@ -1,7 +1,6 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import ContactSection from '../components/site/ContactSection.astro';
-import WerkgebiedSection from '../components/site/WerkgebiedSection.astro';
 import ServiceHero from '../components/site/service/ServiceHero.astro';
 import ServiceBlock from '../components/site/service/ServiceBlock.astro';
 import ServiceSituations from '../components/site/service/ServiceSituations.astro';
@@ -25,9 +24,9 @@ import imgDorp from '../assets/images/blog/principeverzoek-afgewezen-header.jpg'
 import landscape from '../assets/images/site/landscape-buitengebied.jpg';
 
 const path = '/ruimtelijke-onderbouwing/';
-const title = 'Ruimtelijke onderbouwing laten opstellen';
+const title = 'Ruimtelijke onderbouwing laten opstellen | Donkers Advies';
 const description =
-	'Heeft de gemeente gezegd dat u een ruimtelijke onderbouwing nodig heeft? Ik stel het document op, regel de onderzoeken en begeleid uw aanvraag tot besluit.';
+	'Vraagt de gemeente om een ruimtelijke onderbouwing? Donkers Advies stelt het document op, regelt de onderzoeken en begeleidt uw aanvraag tot het besluit.';
 
 const facts = [
 	{ label: 'Nodig bij', value: 'Een BOPA of een wijziging van het omgevingsplan' },
@@ -294,8 +293,6 @@ const legal: [string, string][] = [
 	<ServiceBlock id="grondslagen" title="De juridische grondslagen" intro="Voor wie het wil nazoeken.">
 		<LegalBasis rows={legal} />
 	</ServiceBlock>
-
-	<WerkgebiedSection />
 
 	<ContactSection image={landscape} position="50% 55%" />
 </SiteLayout>

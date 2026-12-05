@@ -2,7 +2,6 @@
 import { Image } from 'astro:assets';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import ContactSection from '../components/site/ContactSection.astro';
-import WerkgebiedSection from '../components/site/WerkgebiedSection.astro';
 import { organizationSchema, websiteSchema, faqSchema } from '../lib/schema';
 import '../styles/home.css';
 
@@ -168,7 +167,7 @@ const faq = [
 		<div class="op-about">
 			<div class="op-bg" aria-hidden="true"><Image src={hero} alt="" widths={[640, 1280, 1920]} sizes="100vw" loading="eager" fetchpriority="high" /></div>
 			<div class="op-about__inner">
-				<h1 class="m-text-4 op-statement" id="opening-title">Donkers Advies is uw adviesbureau voor ruimtelijke ordening en de Omgevingswet <span class="op-quiet">en begeleidt uw plan van initiatief tot vergunning.</span></h1>
+				<h1 class="m-text-4 op-statement" id="opening-title">Donkers Advies begeleidt ruimtelijke ontwikkelingen van initiatief tot vergunning <span class="op-quiet">en maakt het complexe overzichtelijk.</span></h1>
 				<p class="m-text-2 op-note">Past uw plan niet binnen het omgevingsplan? Vaak is er toch een weg naar een vergunning. Donkers Advies zoekt die weg uit, onderbouwt hem goed en neemt u het contact met de gemeente uit handen.</p>
 				<div class="op-actions">
 					<a class="m-btn" href="#contact"><span class="m-btn__label">Bespreek uw plan</span><svg class="m-btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path></svg></a>
@@ -328,8 +327,6 @@ const faq = [
 	</section>
 
 	<!-- Veelgestelde vragen: acht vragen als native details. -->
-	<WerkgebiedSection />
-
 	<section id="faq" aria-labelledby="faq-title">
 		<div class="wrap fq-grid">
 			<div class="fq-head">

@@ -29,7 +29,6 @@ export const siteFooterNav: NavLink[] = [
 	{ label: 'Diensten', href: '/#diensten' },
 	{ label: 'Werkwijze', href: '/#werkwijze' },
 	{ label: 'Over ons', href: '/over-ons/' },
-	{ label: 'Werkgebied', href: '/#werkgebied' },
 	{ label: 'Veelgestelde vragen', href: '/#faq' },
 	{ label: 'Contact', href: '/#contact' },
 ];

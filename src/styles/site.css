@@ -250,22 +250,6 @@ select.m-field__input { appearance: none; cursor: pointer; padding-right: 28px; 
   }
 }
 
-/* ─── section:werkgebied ─── */
-@layer sections {
-  .wg { padding: var(--space-2) var(--space-1) 0; }
-  .wg__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(32px, 6vw, 96px); align-items: end; margin-bottom: clamp(32px, 4vw, 56px); }
-  .wg__head .m-text { max-width: 52ch; color: var(--color-4); }
-  .wg__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 32px); }
-  .wg__col { display: grid; align-content: start; gap: 12px; padding-top: 18px; border-top: 1px solid var(--color-3); }
-  .wg__province { color: var(--color-5); }
-  .wg__col h3 { font-size: 20px; line-height: 1.25; max-width: 26ch; }
-  .wg__col h3 a { text-decoration: none; }
-  @media (hover: hover) { .wg__col h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; } }
-  .wg__list { display: grid; gap: 8px; margin: 4px 0 0; padding: 0; list-style: none; font-size: 15px; }
-  @media (max-width: 900px) { .wg__head { grid-template-columns: 1fr; } .wg__grid { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 600px) { .wg__grid { grid-template-columns: 1fr; } }
-}
-
 /* ─── section:consent ─── */
 @layer sections {
   #consent { position: fixed; left: var(--space-1); bottom: 20px; z-index: 55; width: min(440px, calc(100vw - 2 * var(--space-1))); padding: 22px 22px 20px; border: 1px solid color-mix(in srgb, var(--color-3) 18%, transparent); border-radius: var(--radius-2); background: var(--color-1); color: var(--color-3); box-shadow: 0 18px 40px -24px color-mix(in srgb, var(--color-3) 45%, transparent); }

@@ -182,8 +182,8 @@ Edit these instead of hard-coding values in pages:
   `siteServices` (the five service pages: dropdown, mobile menu, 404 page and the OfferCatalog in
   `organizationSchema`), `siteFooterNav` and `siteFooterMore` (the two footer columns).
   Adding a service means adding it to `siteServices` and creating its page in `src/pages/`.
-- **`src/data/werkgebied.ts`** — provinces and municipalities with their blog pages, rendered by
-  `WerkgebiedSection` on the homepage and the five service pages.
+- **`src/data/werkgebied.ts`** — provinces and municipalities with their blog pages (from main);
+  not rendered on the site at the moment.
 
 ## Component catalogue
 
@@ -197,7 +197,6 @@ Edit these instead of hard-coding values in pages:
 | `service/ServiceBlock`, `ServiceSteps`, `ServiceInsight`, `LegalBasis` | Content blocks on service pages |
 | `service/RouteCompare` | OPA / BOPA / omgevingsplan wijzigen side by side; one source of this text, `current` marks the page's own route |
 | `service/ServiceFaq` | FAQ as native `<details>` + `FAQPage` JSON-LD |
-| `WerkgebiedSection` | Werkgebied block (`id="werkgebied"`): per province the hub article and the municipality articles from `data/werkgebied.ts` |
 | `service/RelatedPosts` | "Verder lezen": text cards for the given blog slugs (service pages and blog posts) |
 
 Components take typed props via an `interface Props`; rich text is passed as HTML strings and

@@ -1,7 +1,6 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import ContactSection from '../components/site/ContactSection.astro';
-import WerkgebiedSection from '../components/site/WerkgebiedSection.astro';
 import ServiceHero from '../components/site/service/ServiceHero.astro';
 import ServiceBlock from '../components/site/service/ServiceBlock.astro';
 import ServiceSituations from '../components/site/service/ServiceSituations.astro';
@@ -24,9 +23,9 @@ import imgLeegstand from '../assets/images/site/leegstaand-vastgoed.jpg';
 import landscape from '../assets/images/site/landscape-buitengebied.jpg';
 
 const path = '/wijziging-omgevingsplan/';
-const title = 'Bestemmingsplan of omgevingsplan wijzigen laten regelen';
+const title = 'Bestemmingsplan of omgevingsplan wijzigen | Donkers Advies';
 const description =
-	'Moet het bestemmingsplan, nu het omgevingsplan, worden gewijzigd voor uw plan? Ik verzorg de motivering, de planregels en de afstemming tot de vaststelling.';
+	'Moet het omgevingsplan (voorheen bestemmingsplan) worden gewijzigd? Donkers Advies verzorgt onderbouwing, planregels en afstemming tot de vaststelling.';
 
 const facts = [
 	{ label: 'Doorlooptijd', value: 'Reken op 1 tot 2 jaar' },
@@ -272,11 +271,7 @@ const legal: [string, string][] = [
 		ctaLabel="Vraag een indicatie van kosten en doorlooptijd"
 	/>
 
-	<RouteCompare
-		current="wop"
-		title="Bestemmingsplan wijzigen: welke route past?"
-		intro="Wie zoekt naar het wijzigen van een bestemmingsplan, bedoelt onder de Omgevingswet meestal een van drie routes. Een OPA als uw plan binnen de regels past maar een vergunning vereist, een BOPA als uw plan afwijkt maar het omgevingsplan zelf niet hoeft te veranderen, of een wijziging van het omgevingsplan als de regels zelf structureel moeten worden aangepast."
-	/>
+	<RouteCompare current="wop" title="Of past een andere route beter?" />
 
 	<ServiceFaq title="Veelgestelde vragen over het wijzigen van het omgevingsplan" intro="Staat uw vraag er niet bij? Neem gerust contact op." items={faq} />
 
@@ -285,8 +280,6 @@ const legal: [string, string][] = [
 	<ServiceBlock id="grondslagen" title="De juridische grondslagen" intro="Voor wie het wil nazoeken.">
 		<LegalBasis rows={legal} />
 	</ServiceBlock>
-
-	<WerkgebiedSection />
 
 	<ContactSection image={landscape} position="50% 55%" />
 </SiteLayout>

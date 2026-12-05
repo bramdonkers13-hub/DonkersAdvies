@@ -1,7 +1,6 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import ContactSection from '../components/site/ContactSection.astro';
-import WerkgebiedSection from '../components/site/WerkgebiedSection.astro';
 import ServiceHero from '../components/site/service/ServiceHero.astro';
 import ServiceBlock from '../components/site/service/ServiceBlock.astro';
 import ServiceSituations from '../components/site/service/ServiceSituations.astro';
@@ -25,9 +24,9 @@ import imgBedrijf from '../assets/images/site/bedrijf-kassen.jpg';
 import landscape from '../assets/images/site/landscape-buitengebied.jpg';
 
 const path = '/buitenplanse-omgevingsplanactiviteit/';
-const title = 'BOPA aanvragen: onderbouwing, procedure en kosten';
+const title = 'BOPA aanvragen: procedure en kosten | Donkers Advies';
 const description =
-	'Wijkt uw plan af van het omgevingsplan? Ik stel de ruimtelijke onderbouwing op en begeleid uw BOPA-aanvraag tot het besluit, met kennis van de beoordeling.';
+	'Wijkt uw plan af van het omgevingsplan? Donkers Advies stelt de onderbouwing op en begeleidt uw BOPA-aanvraag tot het besluit. Met procedure en kosten.';
 
 const facts = [
 	{ label: 'Besluit van de gemeente', value: 'Binnen 8 weken, soms 14' },
@@ -275,8 +274,6 @@ const legal: [string, string][] = [
 	<ServiceBlock id="grondslagen" title="De juridische grondslagen" intro="Voor wie het wil nazoeken.">
 		<LegalBasis rows={legal} />
 	</ServiceBlock>
-
-	<WerkgebiedSection />
 
 	<ContactSection image={landscape} position="50% 55%" />
 </SiteLayout>

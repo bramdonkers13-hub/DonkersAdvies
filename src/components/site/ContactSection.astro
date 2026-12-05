@@ -11,15 +11,6 @@ interface Props {
 }
 
 const { image, position = '50% 50%' } = Astro.props;
-
-/** Dienstkeuze; wordt voorgeselecteerd als de bezoeker van die dienstpagina komt (data-path). */
-const services = [
-	{ label: 'Principeverzoek', path: '/principeverzoek/' },
-	{ label: 'OPA (omgevingsplanactiviteit)', path: '/omgevingsplanactiviteit/' },
-	{ label: 'BOPA (buitenplanse omgevingsplanactiviteit)', path: '/buitenplanse-omgevingsplanactiviteit/' },
-	{ label: 'Ruimtelijke onderbouwing', path: '/ruimtelijke-onderbouwing/' },
-	{ label: 'Wijziging omgevingsplan', path: '/wijziging-omgevingsplan/' },
-];
 ---
 
 <!-- Contact: foto met uitnodiging, e-mail en telefoon links, het aanvraagformulier rechts (scene: contact-streak). -->
@@ -28,25 +19,17 @@ const services = [
 		<div class="ct-photo" style={`--pos: ${position}`}>
 			<Image class="ct-photo__img" src={image} alt="" widths={[640, 1200, 1800]} sizes="(max-width: 960px) 92vw, 46vw" />
 			<h2 id="contact-title" class="m-text-3 ct-title">Benieuwd of uw plan kan?</h2>
-			<p class="m-text ct-lead">Neem vrijblijvend contact op. U ontvangt binnen één werkdag een reactie. Aan een eerste gesprek over de kansen van uw plan zijn geen kosten verbonden.</p>
+			<p class="m-text ct-lead">Neem vrijblijvend contact op. U ontvangt binnen één werkdag een reactie.</p>
 			<div class="ct-direct"><a class="m-link ct-mail" href={`mailto:${business.email}`}>{business.email}</a><a class="m-link ct-phone" href={`tel:${business.phoneIntl}`}>{business.phoneDisplay}</a></div>
-			<p class="m-text-2 ct-area">Gevestigd in {business.addressLocality}. Werkgebied: {business.areaServed.join(', ')}.</p>
+			<p class="m-text-2 ct-area">Werkgebied: Noord-Brabant, Gelderland en Limburg</p>
 		</div>
-		<!-- action/method staan bewust ingevuld: valt het script uit, dan post de browser rechtstreeks naar Formspree, dat daarna naar /bedankt/ stuurt. -->
 		<form class="ct-form" action={business.formspreeEndpoint} method="post">
 			<input type="hidden" name="_subject" value="Nieuwe aanvraag via donkersadvies.nl" />
-			<input type="hidden" name="_next" value={`${business.url}/bedankt/`} />
-			<!-- Bron van de aanvraag voor de eigenaar: deze pagina en de pagina ervoor op deze site. Gevuld door het script. -->
-			<input type="hidden" name="pagina" />
-			<input type="hidden" name="vorige_pagina" />
-			<!-- Spamval van Formspree: bots vullen dit veld, mensen zien het niet. -->
-			<p style="display: none" aria-hidden="true"><label>Laat dit veld leeg <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></p>
 			<div class="ct-form-head"><h3 class="m-text-5">Stuur een bericht</h3><p class="m-text-2">Beschrijf kort uw plan. Ik laat u weten wat de mogelijkheden zijn en welke procedure past.</p></div>
 			<div class="ct-pair">
 				<label class="m-field"><span class="m-field__label">Naam</span><input class="m-field__input" name="naam" type="text" autocomplete="name" required /></label>
 				<label class="m-field"><span class="m-field__label">E-mailadres</span><input class="m-field__input" name="email" type="email" autocomplete="email" required /></label>
 			</div>
-			<label class="m-field"><span class="m-field__label">Waar gaat het over?</span><select class="m-field__input" name="dienst"><option value="">Kies een dienst (optioneel)</option>{services.map((s) => <option data-path={s.path}>{s.label}</option>)}<option>Overig of algemeen advies</option></select></label>
 			<label class="m-field"><span class="m-field__label">Uw initiatief: de locatie, de gewenste ontwikkeling en waar u tegenaan loopt</span><textarea class="m-field__input" name="bericht" rows="3" required></textarea></label>
 			<div class="ct-send">
 				<button class="m-btn" type="submit"><span class="m-btn__label">Vraag een <span class="ct-opt">vrijblijvend </span>adviesgesprek aan</span><svg class="m-btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path></svg></button>
@@ -57,7 +40,7 @@ const services = [
 	</div>
 </section>
 
-<script is:inline define:vars={{ email: business.email, phone: business.phoneDisplay }}>
+<script is:inline define:vars={{ email: business.email }}>
 	(() => {
 		const form = document.querySelector('#contact .ct-form');
 		const status = form.querySelector('.ct-status');
@@ -65,19 +48,7 @@ const services = [
 		const label = button.querySelector('.m-btn__label');
 		const idle = label.innerHTML;
 		const done = 'Bedankt voor uw bericht. U ontvangt binnen één werkdag een reactie.';
-		const failed = 'Het verzenden is niet gelukt. Probeer het opnieuw, mail naar ' + email + ' of bel ' + phone + '.';
-		// Bron van de aanvraag: de huidige pagina en, als de bezoeker van een andere pagina op deze site kwam, die pagina.
-		// Er wordt niets opgeslagen; de referrer wordt alleen op dit moment uitgelezen.
-		let previous = '';
-		try {
-			const ref = document.referrer ? new URL(document.referrer) : null;
-			if (ref && ref.origin === location.origin) previous = ref.pathname;
-			form.elements.vorige_pagina.value = ref ? (previous || ref.hostname) : 'direct';
-		} catch (error) {}
-		form.elements.pagina.value = location.pathname;
-		const select = form.elements.dienst;
-		const match = [...select.options].find((o) => o.dataset.path && (o.dataset.path === location.pathname || o.dataset.path === previous));
-		if (match) match.selected = true;
+		const failed = 'Er ging iets mis bij het verzenden. Probeer het opnieuw of mail naar ' + email + '.';
 		form.addEventListener('submit', async (event) => {
 			event.preventDefault();
 			if (!form.reportValidity()) return;
