@@ -1,0 +1,58 @@
+---
+/**
+ * "Herkent u uw plan?": herkenbare situaties als fotokaarten, met een slotkaart voor wie zijn plan er niet tussen ziet.
+ * Een kaart met href linkt naar een blogartikel; de hele kaart is dan klikbaar.
+ */
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import { business } from '../../../data/business';
+import '../../../styles/service.css';
+
+interface Props {
+	id: string;
+	title: string;
+	intro: string;
+	items: { image: ImageMetadata; alt: string; title: string; text: string; href?: string; position?: string }[];
+	/** Slotkaart: kleine regel en kop. */
+	askKicker?: string;
+	askTitle?: string;
+}
+
+const {
+	id,
+	title,
+	intro,
+	items,
+	askKicker = 'Staat uw plan er niet tussen?',
+	askTitle = 'Vertel mij wat u wilt. Ik zeg u eerlijk of en hoe het kan.',
+} = Astro.props;
+---
+
+<section class="sv-sit" aria-labelledby={id}>
+	<div class="wrap">
+		<div class="sv-sit__head">
+			<h2 id={id} class="m-text-3" data-8b-motion="brake">{title}</h2>
+			<p class="m-text">{intro}</p>
+		</div>
+		<ul class="sv-sit__grid">
+			{items.map((item) => (
+				<li class="sv-sit__card">
+					<div class="sv-sit__shot" style={item.position ? `--pos: ${item.position}` : undefined}>
+						<Image src={item.image} alt={item.alt} width={720} widths={[360, 560, 720]} sizes="(max-width: 600px) 84vw, (max-width: 1024px) 46vw, 30vw" />
+					</div>
+					<h3 class="m-text-5">{item.href ? <a href={item.href}>{item.title}</a> : item.title}</h3>
+					<p>{item.text}</p>
+					{item.href && <span class="sv-sit__more" aria-hidden="true">Lees meer</span>}
+				</li>
+			))}
+			<li class="sv-sit__card sv-sit__card--ask">
+				<p class="m-text-2">{askKicker}</p>
+				<h3 class="m-text-5">{askTitle}</h3>
+				<div class="sv-sit__ask">
+					<a class="m-btn-2" href="#contact"><span class="m-btn-2__streak"></span><span class="m-btn-2__label">Leg uw plan voor</span></a>
+					<a class="m-link" href={business.phoneHref}>{business.phoneDisplay}</a>
+				</div>
+			</li>
+		</ul>
+	</div>
+</section>

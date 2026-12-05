@@ -1,385 +1,255 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import PageHero from '../components/PageHero.astro';
-import FeatureGrid from '../components/FeatureGrid.astro';
-import StepList from '../components/StepList.astro';
-import FAQ from '../components/FAQ.astro';
-import CTA from '../components/CTA.astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import ContactSection from '../components/site/ContactSection.astro';
+import ServiceHero from '../components/site/service/ServiceHero.astro';
+import ServiceSituations from '../components/site/service/ServiceSituations.astro';
+import ServiceExplainer from '../components/site/service/ServiceExplainer.astro';
+import PrincipeDrawing from '../components/site/service/drawings/PrincipeDrawing.astro';
+import ServiceSteps from '../components/site/service/ServiceSteps.astro';
+import ServiceInsight from '../components/site/service/ServiceInsight.astro';
+import ServicePlanning from '../components/site/service/ServicePlanning.astro';
+import RouteCompare from '../components/site/service/RouteCompare.astro';
+import ServiceFaq from '../components/site/service/ServiceFaq.astro';
+import RelatedPosts from '../components/site/service/RelatedPosts.astro';
 import { serviceSchema } from '../lib/schema';
-import { business } from '../data/business';
 
-const title = 'Principeverzoek opstellen en indienen bij de gemeente';
+import heroImage from '../assets/images/site/principeverzoek-laptop.jpg';
+import imgWoning from '../assets/images/site/extra-woning.jpg';
+import imgKoop from '../assets/images/site/leegstaand-vastgoed.jpg';
+import imgBuitengebied from '../assets/images/site/hero-buitengebied.jpg';
+import imgBouw from '../assets/images/site/verbouw.jpg';
+import imgDorp from '../assets/images/blog/principeverzoek-afgewezen-header.jpg';
+import landscape from '../assets/images/site/landscape-buitengebied.jpg';
+
+const path = '/principeverzoek/';
+const title = 'Principeverzoek laten opstellen en indienen | Donkers Advies';
 const description =
-	'Toets of de gemeente meewerkt voordat u investeert in onderzoeken. Ik stel uw principeverzoek op, dien het in en begeleid het tot de reactie van de gemeente.';
+	'Weet vooraf of de gemeente meewerkt aan uw plan. Donkers Advies stelt uw principeverzoek op, dient het in en begeleidt het tot de reactie van de gemeente.';
 
-const service = serviceSchema({
-	name: 'Principeverzoek opstellen en indienen',
-	description:
-		'Opstellen en indienen van een principeverzoek bij de gemeente om de haalbaarheid van een ruimtelijk initiatief vooraf te toetsen, met volledige begeleiding.',
-	path: '/principeverzoek/',
-});
-
-const watIkDoeItems = [
-	'Een haalbaarheidstoets vooraf: past uw plan binnen het omgevingsplan, het gemeentelijk beleid en de provinciale regels, en is een principeverzoek überhaupt nodig?',
-	'Het verzoek zelf, met een concrete vraag aan het college in plaats van een open beschrijving, zodat u een antwoord krijgt waar u iets mee kunt.',
-	'De ruimtelijke motivering en de beleidstoets, geschreven zodat ze later dienstdoen als eerste hoofdstuk van uw <a href="/ruimtelijke-onderbouwing/">onderbouwing</a>.',
-	'De provinciale toets, meteen meegenomen in het verzoek. Een gemeentelijk ja is niet altijd genoeg.',
-	'Indiening, contact met de gemeente en een analyse van de reactie, met advies over de vervolgstap.',
+const facts = [
+	{ label: 'Reactie van de gemeente', value: 'Gemiddeld 4 tot 12 weken' },
+	{ label: 'Wettelijke termijn', value: 'Geen' },
+	{ label: 'Wat u krijgt', value: 'Het standpunt van de gemeente' },
+	{ label: 'Uw aanspreekpunt', value: 'Eén vaste adviseur' },
 ];
 
-const situatiesItems = [
-	'Uw plan past niet volledig binnen het omgevingsplan en u heeft medewerking van de gemeente nodig.',
-	'Het is onduidelijk welk gemeentelijk of provinciaal beleid op uw locatie van toepassing is.',
-	'U wilt de bereidheid van de gemeente kennen voordat u kosten maakt voor onderzoeken of tekeningen.',
-	'Uw plan heeft impact op de omgeving en u wilt vroeg weten hoe daarnaar wordt gekeken.',
-	'U bereidt een formele procedure voor en wilt daar met een sterk vertrekpunt aan beginnen.',
-	'U overweegt een pand of perceel te kopen en wilt weten wat er mag voordat u tekent.',
-];
-
-const reactiesItems = [
+const situations = [
 	{
-		title: 'Een positieve grondhouding.',
-		descriptionHtml:
-			'De gemeente staat open voor uw plan, vrijwel altijd onder voorwaarden. Dat is goed nieuws, maar het werk zit in die voorwaarden: ik toets of ze uitvoerbaar en betaalbaar zijn voordat u eraan begint.',
+		image: imgWoning,
+		alt: 'Houten woning met een zadeldak in een groene tuin',
+		title: 'Uw plan past niet in de regels',
+		text: 'Een extra woning, een bedrijfsuitbreiding of wonen in een boerderij. Dan heeft u de medewerking van de gemeente nodig.',
+		href: '/blog/principeverzoek-indienen/',
 	},
 	{
-		title: 'Medewerking onder aanpassing.',
-		descriptionHtml:
-			'De gemeente wil wel, maar uw plan moet op punten anders, of er is aanvullend onderzoek nodig. De vraag is dan welke voorwaarden hard zijn en welke onderhandelbaar. Dat verschil zien is grotendeels een kwestie van weten hoe zo\'n reactie tot stand komt.',
+		image: imgKoop,
+		alt: 'Leegstaand bedrijfsgebouw met een bord te koop',
+		title: 'U wilt een pand of perceel kopen',
+		text: 'Weet wat er mag voordat u tekent. U hoeft nog geen eigenaar te zijn om een verzoek in te dienen.',
 	},
 	{
-		title: 'Een negatieve grondhouding.',
-		descriptionHtml:
-			'De gemeente ziet binnen het huidige beleid geen mogelijkheden. Dat is vervelend, maar het is ook duidelijkheid die u voor een fractie van de kosten heeft gekregen. En het is niet altijd definitief: soms zit de ruimte in een aanpassing van het plan, soms in een ander beleidsspoor, soms in de vraag of de gemeente wel alle belangen heeft afgewogen. Wat er nog mogelijk is, hangt af van de motivering, en die lees ik voor u.',
-	},
-];
-
-const werkwijzeSteps = [
-	{
-		number: '01',
-		title: 'Haalbaarheidstoets',
-		descriptionHtml:
-			"Ik beoordeel uw plan aan het omgevingsplan, het gemeentelijk beleid en de provinciale regels, en breng kansen en risico's in beeld.",
+		image: imgBuitengebied,
+		alt: 'Luchtfoto van boerderijen en weilanden in het buitengebied',
+		title: 'Het is onduidelijk welke regels gelden',
+		text: 'Gemeentelijk en provinciaal beleid lopen door elkaar, zeker in het buitengebied.',
 	},
 	{
-		number: '02',
-		title: 'Strategie',
-		descriptionHtml:
-			'Op basis daarvan bepalen we de sterkste insteek richting de gemeente: wat vragen we, in welke volgorde, en wat laten we bewust open.',
+		image: imgBouw,
+		alt: 'Nieuwe woning in aanbouw met een graafmachine op het terrein',
+		title: 'Eerst zekerheid, dan investeren',
+		text: 'U wilt weten of de gemeente meewerkt voordat u kosten maakt voor onderzoeken of tekeningen.',
 	},
 	{
-		number: '03',
-		title: 'Opstellen',
-		descriptionHtml: 'Een volledig onderbouwd verzoek met een concrete vraag aan het college, de ruimtelijke motivering en de beleidstoets.',
-	},
-	{
-		number: '04',
-		title: 'Indienen en afstemmen',
-		descriptionHtml:
-			'Ik dien het verzoek in en houd contact met de behandelend ambtenaar, zodat vragen worden opgelost in plaats van dat ze tot een afwijzing leiden.',
-	},
-	{
-		number: '05',
-		title: 'De reactie lezen',
-		descriptionHtml: 'Ik analyseer het antwoord, leg uit wat er werkelijk staat, en adviseer over de vervolgstap.',
+		image: imgDorp,
+		alt: 'Straat met huizen langs een gracht met bomen en bloemen',
+		title: 'Uw plan raakt de omgeving',
+		text: 'U wilt vroeg weten hoe de gemeente kijkt naar de gevolgen voor de buren en de omgeving.',
 	},
 ];
 
-const faqItems = [
+const explainer = [
+	{
+		title: 'U heeft een idee',
+		html: 'Bijvoorbeeld een extra woning op uw erf. Het past niet zomaar in de regels, en u weet niet of de gemeente wil meewerken.',
+	},
+	{
+		title: 'Ik leg het voor aan de gemeente',
+		html: 'Met een principeverzoek vraagt u de gemeente om een standpunt, nog vóór de formele aanvraag. Ik stel een concrete vraag aan het college, met de motivering erbij. Een vaag verzoek levert namelijk een vaag antwoord op.',
+	},
+	{
+		title: 'De gemeente kijkt mee',
+		html: 'Ze toetst uw plan aan het omgevingsplan, haar eigen beleid en de regels van de provincie. Dat duurt gemiddeld vier tot twaalf weken. Een wettelijke termijn is er niet.',
+	},
+	{
+		title: 'U weet waar u staat',
+		html: 'Het antwoord is positief (vrijwel altijd onder voorwaarden), positief als u het plan aanpast, of negatief. Pas daarna investeert u in onderzoeken en een volledige aanvraag. Ik lees het antwoord met u door en adviseer over de volgende stap.',
+	},
+];
+
+const steps = [
+	{ title: 'Haalbaarheid', html: 'Ik toets uw plan aan het omgevingsplan, het gemeentelijk beleid en de provinciale regels. En of een principeverzoek wel nodig is.' },
+	{ title: 'De juiste vraag', html: 'Ik bepaal de sterkste insteek: wat vragen we de gemeente, in welke volgorde, en wat laten we bewust open.' },
+	{ title: 'Het verzoek', html: 'Een onderbouwd verzoek met een concrete vraag aan het college, inclusief de toets aan de provinciale regels.' },
+	{ title: 'Indienen', html: 'Ik dien het verzoek in en houd contact met de ambtenaar, zodat vragen worden opgelost in plaats van dat ze tot een afwijzing leiden.' },
+	{ title: 'Het antwoord', html: 'Ik leg uit wat er werkelijk in het antwoord staat en adviseer over de vervolgstap.' },
+];
+
+const waarom = [
+	{
+		title: 'Een scherpe vraag, een bruikbaar antwoord',
+		html: 'De waarde van een positief antwoord hangt bijna volledig af van hoe de vraag is gesteld. Ik stel een concrete vraag in plaats van een open beschrijving.',
+	},
+	{
+		title: 'Ik ken de andere kant van de tafel',
+		html: 'Ik heb vanuit de gemeentelijke praktijk principeverzoeken beoordeeld. Ik weet welke formulering het college tot een concreet antwoord brengt.',
+	},
+	{
+		title: 'De provincie zit er meteen in',
+		html: 'Een ja van de gemeente is niet altijd genoeg. Ik neem de toets aan de provinciale regels daarom op in het verzoek zelf.',
+	},
+	{
+		title: 'Een antwoord waar u op kunt bouwen',
+		html: 'Ik stuur aan op een schriftelijke uitspraak van het college en beschrijf ook de lastige kanten van uw plan. Alleen dan kunt u zich later op het antwoord beroepen.',
+	},
+];
+
+const costs = [
+	{ title: 'Leges', tag: 'gemeente', text: 'Wat de gemeente rekent voor de behandeling. Verschilt per gemeente en betaalt u ook als het antwoord nee is.' },
+	{ title: 'Mijn advies', text: 'Het opstellen van het verzoek, het contact met de gemeente en de uitleg van het antwoord.' },
+];
+
+const tips = [
+	{
+		title: 'Het goedkoopste moment voor een nee',
+		html: 'Zet de kosten af tegen een volledige onderbouwing met onderzoeken. Een negatief antwoord nu bespaart u die kosten.',
+	},
+	{
+		title: 'Leges soms terug te verdienen',
+		html: 'Veel gemeenten verrekenen de leges met die van de latere vergunningaanvraag, als u die binnen een bepaalde termijn indient. Ik zoek uit hoe dat in uw gemeente zit.',
+	},
+];
+
+const faq = [
 	{
 		question: 'Wat is het verschil tussen een principeverzoek en een vooroverleg?',
-		answerHtml:
-			'<p>Een principeverzoek is een schriftelijk verzoek aan het gemeentebestuur om een standpunt in te nemen. Een vooroverleg is een informeel ambtelijk gesprek over uw initiatief. In de praktijk lopen ze door elkaar en gebruiken gemeenten de termen niet consistent; sommige gemeenten noemen het een conceptverzoek of een intaketafel. Voor de waarde van het antwoord maakt het wél verschil van wie de reactie komt. Ik zoek daarom eerst uit hoe uw gemeente het heeft ingericht.</p>',
-		answerText:
-			'Een principeverzoek is een schriftelijk verzoek aan het gemeentebestuur om een standpunt in te nemen. Een vooroverleg is een informeel ambtelijk gesprek over uw initiatief. In de praktijk lopen ze door elkaar en gebruiken gemeenten de termen niet consistent; sommige noemen het een conceptverzoek of een intaketafel.',
+		answer: '<p>Een principeverzoek is een schriftelijk verzoek aan het gemeentebestuur om een standpunt in te nemen. Een vooroverleg is een informeel gesprek met ambtenaren over uw plan. Gemeenten gebruiken de termen niet consequent; sommige spreken van een conceptverzoek of een intaketafel. Voor de waarde van het antwoord maakt het wel uit van wie de reactie komt. Daarom zoek ik eerst uit hoe uw gemeente het heeft ingericht.</p>',
+	},
+	{
+		question: 'Hoe hard is een positief antwoord?',
+		answer: '<p>Een positief antwoord geeft geen recht op een vergunning. Maar komt de gemeente terug op een concrete toezegging waarop u redelijkerwijs mocht vertrouwen, dan kunt u zich beroepen op het vertrouwensbeginsel. De rechter kijkt dan of er werkelijk een toezegging is gedaan, of die komt van het bevoegde bestuursorgaan, en of uw belang zwaarder weegt dan de belangen die tegen medewerking pleiten. Een schriftelijke uitspraak van het college op een concrete vraag is daarom meer waard dan een reactie op een ambtelijk gesprek.</p>',
+	},
+	{
+		question: 'Hoe lang duurt een principeverzoek?',
+		answer: '<p>Gemiddeld vier tot twaalf weken, afhankelijk van de complexiteit en de interne afstemming binnen de gemeente. Er is geen wettelijke beslistermijn. Moet het college of de gemeenteraad zich er formeel over uitspreken, dan duurt het langer.</p>',
 	},
 	{
 		question: 'Krijg ik mijn leges terug bij een negatief antwoord?',
-		answerHtml:
-			'<p>Doorgaans niet. De leges zijn verschuldigd voor het in behandeling nemen van het verzoek, niet voor een positieve uitkomst. Veel gemeenten verrekenen de leges van een principeverzoek wel later met die van de vergunningaanvraag, mits u die binnen een bepaalde termijn indient. Die termijn verschilt per gemeente en is het navragen waard.</p>',
-		answerText:
-			'Doorgaans niet. De leges zijn verschuldigd voor het in behandeling nemen van het verzoek, niet voor een positieve uitkomst. Veel gemeenten verrekenen de leges wel later met die van de vergunningaanvraag, mits u die binnen een bepaalde termijn indient.',
+		answer: '<p>Doorgaans niet. De leges betaalt u voor de behandeling van het verzoek, niet voor een positieve uitkomst. Veel gemeenten verrekenen de leges wel met die van de latere vergunningaanvraag, als u die binnen een bepaalde termijn indient. Die termijn verschilt per gemeente.</p>',
 	},
 	{
 		question: 'Kan ik een principeverzoek indienen voor een pand dat ik nog niet heb gekocht?',
-		answerHtml:
-			'<p>Ja, en dat is vaak juist verstandig. U heeft geen eigendom nodig om een verzoek in te dienen. Neem in de koopovereenkomst een ontbindende voorwaarde op die is gekoppeld aan de uitkomst, zodat u niet vastzit aan een pand waarmee u niet kunt doen wat u van plan was.</p>',
-		answerText:
-			'Ja, en dat is vaak juist verstandig. U heeft geen eigendom nodig om een verzoek in te dienen. Neem in de koopovereenkomst een ontbindende voorwaarde op die is gekoppeld aan de uitkomst.',
+		answer: '<p>Ja, en dat is vaak juist verstandig. U heeft geen eigendom nodig om een verzoek in te dienen. Neem in de koopovereenkomst een ontbindende voorwaarde op die aan de uitkomst is gekoppeld, zodat u niet vastzit aan een pand waarmee u niet kunt doen wat u van plan was.</p>',
 	},
 	{
-		question: 'Wat als de gemeente een negatieve grondhouding heeft?',
-		answerHtml:
-			'<p>Dan geeft dat in elk geval duidelijkheid, en die heeft waarde. Wat er daarna nog mogelijk is, hangt af van de motivering: soms zit de ruimte in een aanpassing van het plan, soms in een ander beleidsspoor, soms in de vraag of alle belangen wel zijn afgewogen. Een negatieve reactie is niet altijd definitief. Meer daarover leest u in <a href="/blog/principeverzoek-afgewezen/">wat u kunt doen als uw principeverzoek is afgewezen</a>.</p>',
-		answerText:
-			'Dan geeft dat in elk geval duidelijkheid, en die heeft waarde. Wat er daarna nog mogelijk is, hangt af van de motivering: soms zit de ruimte in een aanpassing van het plan, soms in een ander beleidsspoor. Een negatieve reactie is niet altijd definitief.',
+		question: 'Kan ik bezwaar maken tegen het antwoord?',
+		answer: '<p>In beginsel niet. Het principeverzoek staat niet in de Omgevingswet en het antwoord is in beginsel geen besluit waartegen u bezwaar kunt maken. Een negatief antwoord is ook niet altijd definitief: lees <a href="/blog/principeverzoek-afgewezen/">wat u kunt doen na een afwijzing</a>.</p>',
 	},
 	{
-		question: 'Speelt provinciaal beleid ook een rol?',
-		answerHtml:
-			'<p>Ja, en dat wordt vaak onderschat. Een positief antwoord van de gemeente betekent niet automatisch dat uw plan doorgaat. Provinciale regels werken door in de beoordeling, en in het buitengebied kunnen die doorslaggevend zijn. Ik neem de provinciale toets daarom op in het verzoek zelf, in plaats van er later tegenaan te lopen.</p>',
-		answerText:
-			'Ja, en dat wordt vaak onderschat. Een positief antwoord van de gemeente betekent niet automatisch dat uw plan doorgaat. Provinciale regels werken door in de beoordeling, en in het buitengebied kunnen die doorslaggevend zijn.',
-	},
-	{
-		question: 'Moet ik participatie organiseren bij een principeverzoek?',
-		answerHtml:
-			'<p>Niet verplicht. Bij de latere vergunningaanvraag moet u melden of en hoe u de omgeving heeft betrokken, en de gemeenteraad kan gevallen aanwijzen waarin participatie vooraf verplicht is. Los daarvan is vroeg contact strategisch verstandig: omwonenden die zich overvallen voelen, worden sneller bezwaarmakers.</p>',
-		answerText:
-			'Niet verplicht. Bij de latere vergunningaanvraag moet u melden of en hoe u de omgeving heeft betrokken, en de gemeenteraad kan gevallen aanwijzen waarin participatie vooraf verplicht is. Los daarvan is vroeg contact strategisch verstandig.',
+		question: 'Moet ik mijn buren betrekken bij een principeverzoek?',
+		answer: '<p>Dat is niet verplicht. Bij de latere vergunningaanvraag geeft u aan of en hoe u de omgeving heeft betrokken, en de gemeenteraad kan gevallen aanwijzen waarin dat vooraf verplicht is. Los daarvan is vroeg contact met de buren verstandig: omwonenden die zich overvallen voelen, maken sneller bezwaar.</p>',
 	},
 	{
 		question: 'Wat is het verschil met een BOPA-aanvraag?',
-		answerHtml:
-			'<p>Een principeverzoek is informeel en niet bindend; u toetst er de bereidheid van de gemeente mee. Een BOPA is de formele vergunningaanvraag, met een volledige ruimtelijke onderbouwing en formele besluitvorming. In de meeste trajecten gaat het principeverzoek eraan vooraf: eerst toetsen, dan uitwerken. Zie <a href="/buitenplanse-omgevingsplanactiviteit/">zo verloopt een BOPA-aanvraag</a>.</p>',
-		answerText:
-			'Een principeverzoek is informeel en niet bindend; u toetst er de bereidheid van de gemeente mee. Een BOPA is de formele vergunningaanvraag, met een volledige ruimtelijke onderbouwing en formele besluitvorming. In de meeste trajecten gaat het principeverzoek eraan vooraf.',
+		answer: '<p>Een principeverzoek is informeel en niet bindend; u toetst er de bereidheid van de gemeente mee. Een BOPA is de formele vergunningaanvraag, met een volledige ruimtelijke onderbouwing en een besluit. In de meeste trajecten gaat het principeverzoek eraan vooraf. Zie <a href="/buitenplanse-omgevingsplanactiviteit/">zo verloopt een BOPA-aanvraag</a>.</p>',
 	},
 ];
 ---
 
-<BaseLayout title={title} description={description} path="/principeverzoek/" jsonLd={[service]}>
-	<PageHero
-		breadcrumbs={[
-			{ name: 'Home', path: '/' },
-			{ name: 'Diensten', path: '/#diensten' },
-			{ name: 'Principeverzoek', path: '/principeverzoek/' },
+<SiteLayout
+	title={title}
+	description={description}
+	path={path}
+	contactHref="#contact"
+	jsonLd={[
+		serviceSchema({
+			name: 'Principeverzoek opstellen en indienen',
+			description: 'Opstellen en indienen van een principeverzoek bij de gemeente om de haalbaarheid van een ruimtelijk plan vooraf te toetsen, met begeleiding tot de reactie van de gemeente.',
+			path,
+		}),
+	]}
+>
+	<ServiceHero
+		name="Principeverzoek"
+		path={path}
+		kind="Principeverzoek: eerste verkenning"
+		title="Eerst weten of het kan? Dien een principeverzoek in."
+		lead="Met een principeverzoek vraagt u de gemeente of ze aan uw plan wil meewerken, voordat u geld uitgeeft aan onderzoeken, tekeningen en een volledige aanvraag. Ik stel het verzoek op, dien het in en lees het antwoord met u door."
+		ctaLabel="Bespreek uw plan vrijblijvend"
+		image={heroImage}
+		imageAlt="Tablet met de pagina over het principeverzoek, naast schetsen van een erfinrichting"
+		facts={facts}
+	/>
+
+	<ServiceSituations
+		id="wanneer"
+		title="Wanneer is het verstandig?"
+		intro="In deze situaties is een principeverzoek vaak de verstandigste eerste stap."
+		items={situations}
+		askKicker="En wanneer niet?"
+		askTitle="Is uw plan vergunningvrij of past het al in de regels? Dan heeft u geen principeverzoek nodig."
+	/>
+
+	<ServiceExplainer
+		id="wat-is-een-principeverzoek"
+		title="Wat is een principeverzoek?"
+		intro="Een verzoek aan de gemeente om vóór de formele procedure te zeggen of ze aan uw plan wil meewerken, en onder welke voorwaarden. Het staat niet in de wet en is geen vergunning, maar wel vaak de belangrijkste stap van uw traject. In vier stappen uitgelegd:"
+		steps={explainer}
+		note='Zelf aan de slag? Lees <a href="/blog/principeverzoek-indienen/">het stappenplan voor het indienen van een principeverzoek</a>.'
+	>
+		<PrincipeDrawing />
+	</ServiceExplainer>
+
+	<ServiceSteps
+		title="Wat ik voor u doe"
+		intro="Van de eerste toets tot het antwoord van de gemeente. U weet steeds waar u staat en wat de volgende stap is."
+		steps={steps}
+		note='Geen verloren investering: de motivering uit uw principeverzoek vormt later het eerste hoofdstuk van uw <a href="/ruimtelijke-onderbouwing/">ruimtelijke onderbouwing</a>.'
+	/>
+
+	<ServiceInsight
+		id="waarom"
+		title="Waarom Donkers Advies?"
+		intro="Een vaag verzoek levert een vaag antwoord op. Het verschil zit in hoe de vraag wordt gesteld."
+		points={waarom}
+	/>
+
+	<ServicePlanning
+		id="kosten"
+		title="Wat kost het en hoe lang duurt het?"
+		intro="Een principeverzoek kost een fractie van een volledige aanvraag. Een indicatie voor uw plan krijgt u vooraf."
+		timeTitle="Hoe lang duurt de reactie?"
+		bars={[
+			{ label: 'Reactie van de gemeente', weeks: 4, extra: 8, value: 'Gemiddeld 4 tot 12 weken', caption: 'Afhankelijk van de complexiteit en de afstemming binnen de gemeente (gestreept: de spreiding). Moet het college of de raad zich er formeel over uitspreken, dan duurt het langer.' },
 		]}
-		title="Principeverzoek opstellen en indienen"
-		subtitle="Wilt u weten of de gemeente meewerkt, voordat u geld uitgeeft aan onderzoeken, tekeningen en een volledige aanvraag? Dat is waar een principeverzoek voor is. Ik stel het op, dien het in en begeleid het tot de reactie van de gemeente er ligt."
-		showBreadcrumbs={false}
-	>
-		<p class="page-sub" style="margin-top:1rem;">
-			Een vaag verzoek levert een vaag antwoord op. Dat is geen detail, want de waarde van een positief antwoord hangt
-			bijna volledig af van hoe scherp de vraag is gesteld. Ik heb vanuit de gemeentelijke praktijk principeverzoeken
-			beoordeeld, dus ik weet welke formulering het college tot een concreet antwoord brengt en welke tot een antwoord
-			waar u niets aan heeft.
-		</p>
-		<a href="/#contact" class="btn btn-primary" style="margin-top:1.5rem;">Laat uw principeverzoek opstellen</a>
-		<p style="margin-top: .85rem;"><a href={business.phoneHref} style="color: rgba(255,255,255,.75); text-decoration: underline; text-underline-offset: 2px;">Of bel direct: {business.phoneDisplay}</a></p>
-	</PageHero>
+		scale={12}
+		ticks={[
+			{ at: 0, label: 'Indienen' },
+			{ at: 4, label: '4 wkn' },
+			{ at: 12, label: '12 wkn' },
+		]}
+		durationNote="Er is geen wettelijke termijn, en het antwoord is in beginsel geen besluit waartegen u bezwaar kunt maken."
+		costs={costs}
+		tips={tips}
+		ctaLabel="Vraag een indicatie voor uw plan"
+	/>
 
-	<section class="sp-section bg-white">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">In het kort</p>
-				<h2>In het kort</h2>
-			</div>
-			<div class="table-wrap" data-fade style="margin-top: 1.5rem;">
-				<table>
-					<tbody>
-						<tr>
-							<td><strong>Wat u krijgt</strong></td>
-							<td>Een haalbaarheidstoets, het opgestelde verzoek, indiening en advies over de reactie</td>
-						</tr>
-						<tr>
-							<td><strong>Wanneer u dit nodig heeft</strong></td>
-							<td>Als u wilt weten of de gemeente wil meewerken, voordat u in onderzoeken en tekeningen investeert</td>
-						</tr>
-						<tr>
-							<td><strong>Wat het kost</strong></td>
-							<td>Advieskosten en gemeentelijke leges. Een fractie van wat een volledige aanvraag kost</td>
-						</tr>
-						<tr>
-							<td><strong>Hoe lang het duurt</strong></td>
-							<td>Gemiddeld vier tot twaalf weken. Er is geen wettelijke termijn</td>
-						</tr>
-						<tr>
-							<td><strong>Wat het oplevert</strong></td>
-							<td>Duidelijkheid, en bij een positief antwoord de basis voor de onderbouwing die daarna volgt</td>
-						</tr>
-					</tbody>
-				</table>
-			</div>
-		</div>
-	</section>
+	<RouteCompare title="En na een positief antwoord?" intro="Dan volgt de formele aanvraag. Welke route dat is, hangt af van hoe uw plan zich verhoudt tot het omgevingsplan.">
+		De motivering uit uw principeverzoek is de basis voor de <a href="/ruimtelijke-onderbouwing/">ruimtelijke onderbouwing</a> die daarna volgt.
+	</RouteCompare>
 
-	<section class="sp-section bg-paper">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Aanbod</p>
-				<h2>Wat ik voor u doe</h2>
-			</div>
-			<ul class="plain-checklist" data-fade style="max-width: 68ch; margin-top: 1.5rem;">
-				{watIkDoeItems.map((item) => <li set:html={item} />)}
-			</ul>
-			<p data-fade style="max-width: 68ch; margin-top: 1.5rem;">U heeft in dat hele traject één aanspreekpunt: mij.</p>
-		</div>
-	</section>
+	<ServiceFaq title="Veelgestelde vragen over het principeverzoek" intro="Staat uw vraag er niet bij? Neem gerust contact op." items={faq} />
 
-	<section class="sp-section bg-white">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Toepassingsgebied</p>
-				<h2>Wanneer is een principeverzoek verstandig?</h2>
-			</div>
-			<ul class="plain-checklist" data-fade style="max-width: 68ch; margin-top: 1.5rem;">
-				{situatiesItems.map((item) => <li>{item}</li>)}
-			</ul>
-			<p data-fade style="max-width: 68ch; margin-top: 1.5rem;">
-				En wanneer niet? Als uw plan vergunningvrij is, of duidelijk binnen het omgevingsplan past en alleen een
-				gewone vergunning vraagt. Dat toets ik als eerste, want dan bespaart u zowel de leges als de doorlooptijd.
-			</p>
-		</div>
-	</section>
+	<RelatedPosts slugs={['principeverzoek-indienen', 'principeverzoek-afgewezen', 'wat-is-een-bopa']} />
 
-	<section class="sp-section bg-paper">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Wat is het</p>
-				<h2>Wat is een principeverzoek?</h2>
-				<p>
-					Een principeverzoek is een verzoek aan de gemeente om vóór de formele procedure een standpunt in te nemen
-					over uw plan: een woning toevoegen, een bedrijfsuitbreiding, een functiewijziging van agrarisch naar wonen.
-					De gemeente beoordeelt het aan het omgevingsplan en aan haar beleid, en laat weten of zij in beginsel wil
-					meewerken en onder welke voorwaarden.
-				</p>
-				<p>
-					Het is geen formele aanvraag. Het principeverzoek staat niet in de Omgevingswet, er geldt geen wettelijke
-					beslistermijn, en de reactie is in beginsel geen besluit waartegen u bezwaar kunt maken. Toch is het in de
-					praktijk de belangrijkste stap van uw hele traject, en wel om twee redenen: het is het goedkoopste moment
-					om te ontdekken dat iets niet kan, en de motivering die u hier schrijft is de basis voor alles wat erna
-					komt.
-				</p>
-			</div>
-		</div>
-	</section>
-
-	<section class="sp-section bg-white">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Kerncijfers</p>
-				<h2>Wat kost het en hoe lang duurt het?</h2>
-				<p>
-					De behandeltijd is gemiddeld vier tot twaalf weken, afhankelijk van de complexiteit en van de interne
-					afstemming binnen de gemeente. Er is geen wettelijke termijn, dus een gemeente die het druk heeft, kan er
-					langer over doen. Moet het college of zelfs de raad zich er formeel over uitspreken, dan loopt het verder
-					op.
-				</p>
-				<p>
-					De kosten bestaan uit twee posten. De gemeentelijke leges betaalt u voor de behandeling; die verschillen
-					per gemeente en bent u verschuldigd zodra de gemeente uw verzoek oppakt, ook als het antwoord nee is. Veel
-					gemeenten verrekenen die leges later met de leges van uw vergunningaanvraag, mits u die binnen een bepaalde
-					termijn indient. Die termijn en de voorwaarden verschillen per gemeente, dus dat zoek ik voor uw gemeente
-					uit. Daarnaast betaalt u mijn advieskosten voor het opstellen en begeleiden.
-				</p>
-				<p>Zet dat af tegen wat een volledige onderbouwing met onderzoeken kost, en de rekensom is snel gemaakt.</p>
-				<p><a href="/#contact">Vraag een indicatie voor uw plan.</a></p>
-			</div>
-		</div>
-	</section>
-
-	<section class="sp-section bg-paper">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Juridische waarde</p>
-				<h2>Hoe hard is een positief antwoord?</h2>
-				<p>Dit is de vraag die iedereen stelt, en het antwoord is genuanceerder dan u op de meeste websites leest.</p>
-				<p>
-					Het klopt dat een principe-uitspraak geen recht op een vergunning geeft. Maar komt de gemeente terug op
-					een concrete toezegging waarop u redelijkerwijs mocht vertrouwen, dan kunt u zich beroepen op het
-					vertrouwensbeginsel. De bestuursrechter kijkt daarbij naar drie dingen: is er werkelijk een toezegging
-					gedaan, is die toe te rekenen aan het bevoegde bestuursorgaan, en weegt uw belang zwaarder dan de belangen
-					die tegen medewerking pleiten.
-				</p>
-				<p>
-					Daar zit precies de reden waarom de opstelling van uw verzoek ertoe doet. Een reactie op een ambtelijk
-					gesprek is iets anders dan een schriftelijke uitspraak van het college. Een antwoord op een vage
-					beschrijving is iets anders dan een antwoord op een concrete vraag. En een plan waarvan u de lastige
-					kanten heeft weggelaten, levert een toezegging op waar u zich later niet op kunt beroepen, omdat de
-					gemeente niet wist waar zij ja tegen zei.
-				</p>
-				<p>
-					Ik stuur daarom aan op een schriftelijke uitspraak van het college, op een concreet geformuleerde vraag,
-					en op een volledige beschrijving van uw plan, inclusief de punten waar discussie over kan ontstaan. Dat
-					voelt tegennatuurlijk, maar het is wat uw positie beschermt.
-				</p>
-			</div>
-		</div>
-	</section>
-
-	<section class="sp-section bg-white">
-		<div class="container">
-			<div data-fade>
-				<p class="label">Uitkomst</p>
-				<h2>Wat de gemeente kan antwoorden</h2>
-				<p>In de praktijk komen er drie soorten reacties.</p>
-			</div>
-			<FeatureGrid items={reactiesItems} />
-		</div>
-	</section>
-
-	<section class="sp-section bg-forest">
-		<div class="container">
-			<div data-fade>
-				<p class="label">Werkwijze</p>
-				<h2 style="color:var(--white); margin-bottom: 2.5rem;">Zo werkt het</h2>
-			</div>
-			<StepList items={werkwijzeSteps} variant="vertical" dark />
-		</div>
-	</section>
-
-	<section class="sp-section bg-paper">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Vervolgstappen</p>
-				<h2>Van principeverzoek naar vergunning</h2>
-				<p>Wat er na een positief antwoord volgt, hangt af van uw plan.</p>
-			</div>
-
-			<div class="table-wrap" data-fade style="margin-top: 1.5rem;">
-				<table>
-					<thead>
-						<tr>
-							<th>Route</th>
-							<th>Wanneer</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr>
-							<td><a href="/omgevingsplanactiviteit/">OPA</a></td>
-							<td>Uw plan past binnen het omgevingsplan, maar er is een vergunning voor nodig. Lichte toets, sterke positie</td>
-						</tr>
-						<tr>
-							<td><a href="/buitenplanse-omgevingsplanactiviteit/">BOPA</a></td>
-							<td>
-								Uw plan wijkt af van het omgevingsplan, als concreet initiatief op uw locatie. Vraagt een volledige
-								<a href="/ruimtelijke-onderbouwing/">ruimtelijke onderbouwing</a>
-							</td>
-						</tr>
-						<tr>
-							<td><a href="/wijziging-omgevingsplan/">Wijziging van het omgevingsplan</a></td>
-							<td>De regels zelf moeten veranderen, of er zijn meerdere percelen, eigenaren of fasen bij betrokken. Vaststelling door de gemeenteraad</td>
-						</tr>
-					</tbody>
-				</table>
-			</div>
-
-			<p data-fade style="max-width: 68ch; margin-top: 1.5rem;">
-				De motivering uit uw principeverzoek is de basis voor de onderbouwing die daarna volgt. Een goed opgesteld
-				verzoek is dus geen verloren investering, maar het eerste hoofdstuk van het vervolgtraject.
-			</p>
-		</div>
-	</section>
-
-	<section class="sp-section bg-white">
-		<div class="container">
-			<div data-fade>
-				<p class="label">Veelgestelde vragen</p>
-				<h2>Veelgestelde vragen over het principeverzoek</h2>
-				<p>Lees ook <a href="/blog/principeverzoek-indienen/">het complete stappenplan voor het principeverzoek</a>.</p>
-			</div>
-			<FAQ items={faqItems} />
-		</div>
-	</section>
-
-	<CTA
-		title="Laat uw principeverzoek opstellen"
-		description="Wilt u weten of uw plan kansrijk is, voordat u er geld in steekt? Leg het aan mij voor. U hoort binnen één werkdag wat ik ervan denk en of een principeverzoek in uw situatie de verstandige eerste stap is."
-		buttonLabel="Laat uw principeverzoek opstellen"
-		buttonHref="/#contact"
-	>
-		<p style="margin-top: 1rem;">Of bel direct: <a href={business.phoneHref}>{business.phoneDisplay}</a></p>
-		<p style="margin-top: .5rem; font-size: .875rem;">Werkgebied: {business.areaServed.join(', ')}.</p>
-	</CTA>
-</BaseLayout>
+	<ContactSection image={landscape} position="50% 55%" />
+</SiteLayout>

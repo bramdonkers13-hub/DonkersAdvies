@@ -1,0 +1,106 @@
+---
+/**
+ * Doorlooptijd en kosten in één blok: tijdbalken per procedure (op schaal, in weken) en de kostenposten als tegels,
+ * met praktische tips. De balken lopen vol als het blok in beeld komt; zonder JavaScript staan ze direct vol.
+ */
+import '../../../styles/service.css';
+
+interface Props {
+	id: string;
+	title: string;
+	intro: string;
+	/** Weken tot de wettelijke beslistermijn, plus eventuele verlenging. `scale` is de lengte van de as in weken. */
+	bars: { label: string; weeks: number; extra?: number; value: string; caption: string }[];
+	scale: number;
+	ticks: { at: number; label: string }[];
+	durationNote: string;
+	costs: { title: string; text: string; tag?: string }[];
+	tips: { title: string; html: string }[];
+	ctaLabel: string;
+	timeTitle?: string;
+	costTitle?: string;
+}
+
+const {
+	id,
+	title,
+	intro,
+	bars,
+	scale,
+	ticks,
+	durationNote,
+	costs,
+	tips,
+	ctaLabel,
+	timeTitle = 'Hoe lang beslist de gemeente?',
+	costTitle = 'Waar betaalt u voor?',
+} = Astro.props;
+const pct = (w: number) => `${((w / scale) * 100).toFixed(2)}%`;
+---
+
+<section class="sv-plan" aria-labelledby={id}>
+	<div class="wrap">
+		<div class="sv-plan__head">
+			<h2 id={id} class="m-text-3" data-8b-motion="brake">{title}</h2>
+			<p class="m-text">{intro}</p>
+		</div>
+
+		<div class="sv-plan__grid">
+			<div class="sv-plan__time">
+				<h3 class="m-text-5">{timeTitle}</h3>
+				<div class="sv-bars">
+					{bars.map((bar) => (
+						<div class="sv-bar">
+							<div class="sv-bar__label"><span>{bar.label}</span><strong>{bar.value}</strong></div>
+							<div class="sv-bar__track">
+								<span class="sv-bar__fill" style={`--w: ${pct(bar.weeks)}`}></span>
+								{bar.extra && <span class="sv-bar__extra" style={`--x: ${pct(bar.weeks)}; --w: ${pct(bar.extra)}`}></span>}
+							</div>
+							<p class="m-text-2">{bar.caption}</p>
+						</div>
+					))}
+					<div class="sv-bars__axis" aria-hidden="true">
+						{ticks.map((t) => <span style={`--x: ${pct(t.at)}`}>{t.label}</span>)}
+					</div>
+				</div>
+				<p class="sv-plan__note">{durationNote}</p>
+			</div>
+
+			<div class="sv-plan__cost">
+				<h3 class="m-text-5">{costTitle}</h3>
+				<ul class="sv-costs">
+					{costs.map((c) => (
+						<li class="sv-cost">
+							<span class="sv-cost__title">{c.title}{c.tag && <em>{c.tag}</em>}</span>
+							<p>{c.text}</p>
+						</li>
+					))}
+				</ul>
+				<a class="m-btn" href="#contact"><span class="m-btn__label">{ctaLabel}</span><svg class="m-btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path></svg></a>
+			</div>
+		</div>
+
+		<ul class="sv-tips">
+			{tips.map((tip) => (
+				<li class="sv-tip"><span class="sv-tip__mark" aria-hidden="true">!</span><div><h3>{tip.title}</h3><p set:html={tip.html} /></div></li>
+			))}
+		</ul>
+	</div>
+</section>
+
+<script>
+	// Balken pas laten vollopen als ze in beeld komen.
+	document.querySelectorAll<HTMLElement>('.sv-bars').forEach((el) => {
+		if (!('IntersectionObserver' in window) || !matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+		el.classList.add('is-waiting');
+		const io = new IntersectionObserver(
+			([e]) => {
+				if (!e.isIntersecting) return;
+				el.classList.remove('is-waiting');
+				io.disconnect();
+			},
+			{ threshold: 0.4 },
+		);
+		io.observe(el);
+	});
+</script>

@@ -1,0 +1,75 @@
+---
+/**
+ * Uitleg als scrollverhaal: links een tekening die per stap verandert, rechts de stappen. De tekening komt in de slot
+ * (een component uit ./drawings/, met viewBox 0 0 640 520) en reageert op cumulatieve klassen op de figuur: .is-2, .is-3, ...
+ * Zonder JavaScript staat de tekening in de eindstand en zijn alle stappen gewoon leesbaar.
+ */
+import '../../../styles/service.css';
+
+interface Props {
+	id: string;
+	title: string;
+	intro: string;
+	/** Evenveel stappen als de tekening standen heeft (de tekeningen hebben er vier). */
+	steps: { title: string; html: string }[];
+	/** Regel onder de stappen, mag een link bevatten. */
+	note?: string;
+}
+
+const { id, title, intro, steps, note } = Astro.props;
+const n = steps.length;
+const allStates = Array.from({ length: n - 1 }, (_, i) => `is-${i + 2}`).join(' ');
+---
+
+<section class="bx" aria-labelledby={id}>
+	<div class="wrap">
+		<div class="bx__head">
+			<h2 id={id} class="m-text-3" data-8b-motion="brake">{title}</h2>
+			<p class="m-text">{intro}</p>
+		</div>
+		<div class="bx__grid">
+			<div class="bx__stage">
+				<figure class={`bx__figure ${allStates}`} data-step={n}>
+					<slot />
+					<figcaption class="m-text-2 bx__count" aria-hidden="true"><span class="bx__count-n">{n}</span> / {n}</figcaption>
+				</figure>
+			</div>
+
+			<ol class="bx__steps">
+				{steps.map((step, i) => (
+					<li class="bx__step" data-step={i + 1}>
+						<span class="m-badge">{String(i + 1).padStart(2, '0')}</span>
+						<h3 class="m-text-5">{step.title}</h3>
+						<p set:html={step.html} />
+					</li>
+				))}
+				{note && <li class="bx__note m-text-2" set:html={note} />}
+			</ol>
+		</div>
+	</div>
+</section>
+
+<script>
+	// Zet de tekening in de stand van de stap die midden in beeld staat.
+	document.querySelectorAll<HTMLElement>('.bx').forEach((root) => {
+		const figure = root.querySelector<HTMLElement>('.bx__figure');
+		const counter = root.querySelector<HTMLElement>('.bx__count-n');
+		const steps = Array.from(root.querySelectorAll<HTMLElement>('.bx__step'));
+		if (!figure || !steps.length || !('IntersectionObserver' in window)) return;
+		root.classList.add('is-live');
+		const show = (n: number) => {
+			figure.dataset.step = String(n);
+			for (let k = 2; k <= steps.length; k++) figure.classList.toggle(`is-${k}`, n >= k);
+			steps.forEach((s) => s.classList.toggle('is-active', Number(s.dataset.step) === n));
+			if (counter) counter.textContent = String(n);
+		};
+		show(1);
+		const io = new IntersectionObserver(
+			(entries) => {
+				for (const e of entries) if (e.isIntersecting) show(Number((e.target as HTMLElement).dataset.step));
+			},
+			{ rootMargin: '-45% 0px -45% 0px' },
+		);
+		steps.forEach((s) => io.observe(s));
+	});
+</script>

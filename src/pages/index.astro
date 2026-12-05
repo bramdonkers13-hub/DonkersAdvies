@@ -1,307 +1,397 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import Hero from '../components/Hero.astro';
-import ServiceTabs from '../components/ServiceTabs.astro';
-import StepList from '../components/StepList.astro';
-import FAQ from '../components/FAQ.astro';
-import ContactForm from '../components/ContactForm.astro';
-import { organizationSchema, professionalServiceSchema, websiteSchema } from '../lib/schema';
-import { business } from '../data/business';
+import { Image } from 'astro:assets';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import ContactSection from '../components/site/ContactSection.astro';
+import { organizationSchema, professionalServiceSchema, websiteSchema, faqSchema } from '../lib/schema';
+import '../styles/home.css';
+
+import hero from '../assets/images/site/hero-buitengebied.jpg';
+import landscape from '../assets/images/site/landscape-buitengebied.jpg';
+import extraWoning from '../assets/images/site/extra-woning.jpg';
+import verbouw from '../assets/images/site/verbouw.jpg';
+import bedrijfKassen from '../assets/images/site/bedrijf-kassen.jpg';
+import leegstaandVastgoed from '../assets/images/site/leegstaand-vastgoed.jpg';
+import principeverzoekLaptop from '../assets/images/site/principeverzoek-laptop.jpg';
+import opaLaptop from '../assets/images/site/opa-laptop.jpg';
+import bopaLaptop from '../assets/images/site/bopa-laptop.jpg';
+import omgevingsplanLaptop from '../assets/images/site/omgevingsplan-wijzigen-laptop.jpg';
+import onderbouwingLaptop from '../assets/images/site/ruimtelijke-onderbouwing-laptop.jpg';
 
 const title = 'Donkers Advies | Ruimtelijk adviesbureau Omgevingswet';
 const description =
-	'Ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet. Donkers Advies begeleidt principeverzoeken, OPA, BOPA en wijzigingen van het omgevingsplan.';
+	'Ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet. Donkers Advies begeleidt principeverzoeken, OPA, BOPA en wijzigingen van het omgevingsplan, van initiatief tot vergunning.';
 
-const werkwijzeSteps = [
+/** Voor wie: vier kaarten die tijdens het scrollen worden "gedeeld" (scene: practice-deal). */
+const practice = [
 	{
-		number: '01',
-		title: 'Kennismaking',
-		descriptionHtml: 'Bespreken van uw initiatief, de locatie en de gewenste ontwikkeling.',
+		badge: 'Particulieren',
+		title: 'Een extra woning op uw perceel',
+		text: 'Woningsplitsing, het toevoegen van een woning of een mantelzorgwoning realiseren.',
+		image: extraWoning,
+		alt: 'Houten woning met pannendak in een tuin met bomen',
+		position: '62% 50%',
+		light: false,
 	},
 	{
-		number: '02',
-		title: 'Haalbaarheidsanalyse',
-		descriptionHtml: 'Toetsing aan omgevingsplan, gemeentelijk- en provinciaal beleid.',
+		badge: 'Verbouwen',
+		title: 'Uw woning uitbreiden of een bijgebouw bouwen',
+		text: 'Ook als het plan niet past binnen het geldende omgevingsplan.',
+		image: verbouw,
+		alt: 'Nieuwbouwwoning in aanbouw met een graafmachine op het bouwterrein',
+		position: '40% 40%',
+		light: true,
 	},
 	{
-		number: '03',
-		title: 'Strategisch advies',
-		descriptionHtml: 'Advies over de passende procedure.',
+		badge: 'Ondernemers',
+		title: 'Uw bedrijf uitbreiden of een functie veranderen',
+		text: 'Bedrijfsuitbreiding op een bestaande locatie, of van agrarisch naar bedrijvigheid of wonen.',
+		image: bedrijfKassen,
+		alt: 'Luchtfoto van een groot kassencomplex met bedrijfsgebouw',
+		position: '58% 50%',
+		light: false,
 	},
 	{
-		number: '04',
-		title: 'Onderbouwing',
-		descriptionHtml: 'Ruimtelijke onderbouwing, planregels en onderzoeken.',
-	},
-	{
-		number: '05',
-		title: 'Besluitvorming',
-		descriptionHtml: 'Begeleiding tot het definitieve besluit, inclusief bezwaar en beroep.',
+		badge: 'Vastgoed',
+		title: 'Herontwikkeling van leegstaand vastgoed',
+		text: 'Een agrarische of bedrijfslocatie veranderen naar wonen, of één of meerdere woningen toevoegen.',
+		image: leegstaandVastgoed,
+		alt: 'Leegstaand bedrijfsgebouw met een bord Te koop',
+		position: '72% 50%',
+		light: true,
 	},
 ];
 
-const faqItems = [
+/** Diensten: de vijf dienstpagina's als index (scene: work-index). */
+const diensten = [
 	{
-		question: 'Wat doet Donkers Advies?',
-		answerHtml:
-			'<p>Donkers Advies is een ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet. Wij begeleiden particulieren, ondernemers en projectontwikkelaars bij alle planologische procedures: van <a href="/principeverzoek/">principeverzoek</a> en <a href="/omgevingsplanactiviteit/">OPA</a> tot <a href="/buitenplanse-omgevingsplanactiviteit/">BOPA</a> en <a href="/wijziging-omgevingsplan/">wijziging van het omgevingsplan</a>. Van eerste haalbaarheidsanalyse tot definitieve vergunningverlening.</p>',
-		answerText:
-			'Donkers Advies is een ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet. Wij begeleiden particulieren, ondernemers en projectontwikkelaars bij principeverzoeken, omgevingsvergunningen (OPA en BOPA) en wijzigingen van het omgevingsplan. Van eerste haalbaarheidsanalyse tot definitieve vergunningverlening.',
+		title: 'Principeverzoek',
+		kind: 'Eerste verkenning',
+		text: 'Toets de haalbaarheid van uw bouwplan of functiewijziging vóórdat u de formele procedure start. Donkers Advies stelt het principeverzoek op en regelt de afstemming met de gemeente.',
+		href: '/principeverzoek/',
+		linkLabel: 'Meer over het principeverzoek',
+		image: principeverzoekLaptop,
+		alt: 'Tablet met de pagina over het principeverzoek, naast schetsen van een erfinrichting',
+		high: false,
 	},
 	{
-		question: 'Wanneer heb ik een principeverzoek nodig?',
-		answerHtml:
-			'<p>Een <a href="/principeverzoek/">principeverzoek</a> is verstandig wanneer u wilt weten of uw initiatief planologisch haalbaar is vóórdat u investeert in een formele procedure. De gemeente geeft een niet-bindende reactie op uw plan. Als de gemeente positief staat tegenover uw initiatief, verhoogt dat de kans op een succesvolle formele aanvraag aanzienlijk. Donkers Advies stelt het principeverzoek op en regelt de afstemming met de gemeente.</p>',
-		answerText:
-			'Een principeverzoek is verstandig wanneer u wilt weten of uw initiatief planologisch haalbaar is voordat u investeert in een formele procedure. Donkers Advies adviseert u over de kansen en stelt het principeverzoek op.',
+		title: 'OPA',
+		kind: 'Omgevingsplanactiviteit',
+		text: 'Past uw activiteit binnen het omgevingsplan, maar is een vergunning vereist? Donkers Advies begeleidt de aanvraag en verzorgt alle benodigde stukken voor het Omgevingsloket.',
+		href: '/omgevingsplanactiviteit/',
+		linkLabel: 'Meer over de OPA',
+		image: opaLaptop,
+		alt: 'Tablet met de pagina over de omgevingsvergunning voor een omgevingsplanactiviteit',
+		high: true,
 	},
 	{
-		question: "In welke regio's is Donkers Advies actief?",
-		answerHtml:
-			'<p>Donkers Advies is actief in Noord-Brabant, Gelderland en Limburg. Voor initiatieven buiten deze regio\'s kunt u contact opnemen om te bespreken of begeleiding mogelijk is. <a href="#contact">Neem vrijblijvend contact op.</a></p>',
-		answerText:
-			"Donkers Advies is actief in Noord-Brabant, Gelderland en Limburg. Voor initiatieven buiten deze regio's kunt u contact opnemen om te bespreken of begeleiding mogelijk is.",
+		title: 'BOPA',
+		kind: 'Buitenplanse omgevingsplanactiviteit',
+		text: 'Wijkt uw plan af van het omgevingsplan? Dan is een BOPA nodig. Donkers Advies stelt de ruimtelijke onderbouwing met ETFAL-motivering op en begeleidt de volledige procedure.',
+		href: '/buitenplanse-omgevingsplanactiviteit/',
+		linkLabel: 'Meer over de BOPA',
+		image: bopaLaptop,
+		alt: 'Laptop met de website van Donkers Advies naast een notitieboek over de ruimtelijke onderbouwing',
+		high: false,
 	},
 	{
-		question: 'Hoe lang duurt een planologische procedure?',
-		answerHtml:
-			'<p>De doorlooptijd hangt af van de procedure:</p><p><strong>Principeverzoek:</strong> 4 tot 12 weken (niet formeel gebonden aan termijnen).</p><p><strong>OPA of BOPA via de reguliere procedure:</strong> maximaal 14 weken.</p><p><strong>BOPA via de uitgebreide procedure:</strong> maximaal 32 weken.</p><p><strong>Wijziging omgevingsplan:</strong> gemiddeld 1 tot 2 jaar, afhankelijk van complexiteit en bestuurlijk draagvlak.</p>',
-		answerText:
-			'De doorlooptijd hangt af van de procedure. Een principeverzoek duurt doorgaans 4 tot 12 weken. Een OPA of BOPA via de reguliere procedure duurt maximaal 14 weken. Een BOPA via de uitgebreide procedure duurt maximaal 32 weken. Een wijziging van het omgevingsplan duurt gemiddeld 1 tot 2 jaar.',
+		title: 'Omgevingsplan',
+		kind: 'Wijziging omgevingsplan',
+		text: 'Voor grootschalige of permanente ontwikkelingen die een structurele planologische verankering vragen. Donkers Advies begeleidt het traject tot en met de vaststelling door de gemeenteraad.',
+		href: '/wijziging-omgevingsplan/',
+		linkLabel: 'Meer over de wijziging van het omgevingsplan',
+		image: omgevingsplanLaptop,
+		alt: 'Laptop met artikelen over het omgevingsplan op een bureau met tekeningen',
+		high: false,
 	},
 	{
-		question: 'Wat kost begeleiding door Donkers Advies?',
-		answerHtml:
-			'<p>De kosten zijn afhankelijk van de aard van het initiatief, de benodigde procedure en de complexiteit van de onderbouwing. Donkers Advies geeft u altijd vooraf een helder beeld van de verwachte kosten, inclusief eventuele gemeentelijke leges en onderzoekskosten. <a href="#contact">Neem contact op voor een vrijblijvende indicatie.</a></p>',
-		answerText:
-			'De kosten zijn afhankelijk van de aard van het initiatief, de benodigde procedure en de complexiteit van de onderbouwing. Donkers Advies geeft u altijd vooraf een helder beeld van de verwachte kosten. Neem contact op voor een vrijblijvende indicatie.',
+		title: 'Onderbouwing',
+		kind: 'Ruimtelijke onderbouwing',
+		text: 'Heeft de gemeente gezegd dat u een ruimtelijke onderbouwing nodig heeft? Donkers Advies stelt het document op, regelt de onderzoeken en begeleidt uw aanvraag tot het besluit.',
+		href: '/ruimtelijke-onderbouwing/',
+		linkLabel: 'Meer over de ruimtelijke onderbouwing',
+		image: onderbouwingLaptop,
+		alt: 'Laptop met een ruimtelijke onderbouwing en een situatietekening',
+		high: false,
+	},
+];
+
+/** Veelgestelde vragen: zichtbaar als <details> en als FAQPage-JSON-LD. */
+const faq = [
+	{
+		question: 'Mijn plan past niet in het omgevingsplan. Kan het dan toch?',
+		answer: 'Vaak wel. Met een buitenplanse omgevingsplanactiviteit (BOPA) kan de gemeente een vergunning verlenen voor een plan dat afwijkt van het omgevingsplan. Voorwaarde is dat het plan past binnen een evenwichtige toedeling van functies aan locaties. Dat toont u aan met een goede ruimtelijke onderbouwing. Bij grotere of blijvende ontwikkelingen kan een wijziging van het omgevingsplan de betere route zijn. Ik bekijk welke route voor uw plan het meest kansrijk is.',
+	},
+	{
+		question: 'Heb ik voor mijn plan een vergunning nodig?',
+		answer: 'Dat hangt af van wat u wilt bouwen of veranderen en van de plek. Sommige bouwwerken zijn vergunningvrij, maar een functiewijziging of een plan dat afwijkt van het omgevingsplan vraagt vrijwel altijd om een vergunning. Een eerste indruk krijgt u met de vergunningcheck op het Omgevingsloket. Geeft die geen duidelijk antwoord, dan zoek ik het voor u uit.',
+	},
+	{
+		question: 'Wat is het verschil tussen een OPA en een BOPA?',
+		answer: 'Een OPA (omgevingsplanactiviteit) is nodig als het omgevingsplan uw activiteit toestaat, maar daarvoor wel een vergunning vraagt. De gemeente toetst dan aan de regels die in het omgevingsplan staan. Een BOPA (buitenplanse omgevingsplanactiviteit) is nodig als uw plan in strijd is met het omgevingsplan. De gemeente heeft dan meer ruimte om af te wegen of zij wil meewerken, en verwacht een ruimtelijke onderbouwing die dat besluit ondersteunt.',
+	},
+	{
+		question: 'Is een principeverzoek verstandig?',
+		answer: 'Meestal wel, zeker als u niet zeker weet of de gemeente wil meewerken. Met een principeverzoek legt u uw plan voor voordat u kosten maakt voor uitgewerkte tekeningen en onderzoeken. De gemeente laat weten of zij in principe wil meewerken, vaak met voorwaarden. Die reactie is niet bindend, maar geeft wel richting. Let op: veel gemeenten rekenen leges voor een principeverzoek. Een goed onderbouwd verzoek vergroot de kans op een positieve reactie.',
+	},
+	{
+		question: 'Hoe lang duurt een procedure?',
+		answer: 'Dat hangt af van de procedure. Een principeverzoek duurt doorgaans 4 tot 12 weken. Bij de reguliere vergunningprocedure beslist de gemeente binnen 8 weken, met een mogelijke verlenging van 6 weken. Geldt de uitgebreide procedure, dan duurt het maximaal 32 weken. Een wijziging van het omgevingsplan duurt gemiddeld 1 tot 2 jaar. Reken daarnaast op tijd voor de voorbereiding, zoals tekeningen en onderzoeken.',
+	},
+	{
+		question: 'Welke onderzoeken zijn nodig?',
+		answer: 'Dat verschilt per plan en per locatie. Veelvoorkomende onderzoeken gaan over bodem, flora en fauna, stikstof, geluid, geur, archeologie en water. Niet elk plan vraagt om al deze onderzoeken. In de haalbaarheidsanalyse bepaal ik welke onderzoeken echt nodig zijn, zodat u niet betaalt voor onderzoek dat de gemeente niet vraagt. Ik regel de onderzoeken en verwerk de uitkomsten in de onderbouwing.',
+	},
+	{
+		question: 'Met welke kosten moet ik rekening houden?',
+		answer: 'De kosten hangen af van uw plan, de procedure en de onderzoeken die nodig zijn. Naast mijn advies kunt u te maken krijgen met gemeentelijke leges, onderzoekskosten en soms een overeenkomst met de gemeente over kostenverhaal of nadeelcompensatie. U krijgt vooraf een helder beeld van alle verwachte kosten, zodat u niet voor verrassingen komt te staan. Neem contact op voor een vrijblijvende indicatie.',
+	},
+	{
+		question: 'Wat als de gemeente nee zegt?',
+		answer: 'Een negatieve reactie hoeft niet het einde te zijn. Vaak is een aangepast plan wel mogelijk, bijvoorbeeld met een andere omvang, ligging of invulling. Ik bespreek met de gemeente waar de bezwaren zitten en zoek naar een oplossing. Weigert de gemeente een vergunning, dan kunt u bezwaar maken en daarna eventueel in beroep gaan. Ook daarbij sta ik u bij.',
 	},
 ];
 ---
 
-<BaseLayout
+<SiteLayout
 	title={title}
 	description={description}
 	path="/"
-	jsonLd={[organizationSchema(), professionalServiceSchema(), websiteSchema()]}
+	solidNav={false}
+	contactHref="#contact"
+	jsonLd={[organizationSchema(), professionalServiceSchema(), websiteSchema(), faqSchema(faq)]}
 >
-	<Hero label={`${business.name} — ${business.tagline}`}>
-		<h1>Van initiatief<br /><em>tot vergunning</em></h1>
-		<p class="hero-lead">
-			Een extra woning, bedrijfsuitbreiding of functiewijziging? Donkers Advies helpt u uw plan ruimtelijk mogelijk te maken en begeleidt u van eerste idee tot vergunning.
-		</p>
-		<div class="hero-actions">
-			<a href="#contact" class="btn btn-primary btn-expand">
-				Bespreek uw plan
-				<span class="btn-expand-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></span>
-			</a>
-			<a href="#diensten" class="btn btn-outline btn-expand">
-				Bekijk onze diensten
-				<span class="btn-expand-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></span>
-			</a>
-		</div>
-	</Hero>
-
-	<section id="diensten" class="section">
-		<div class="container">
-			<div class="section-header" data-fade>
-				<p class="label">Dienstverlening</p>
-				<h2>Ruimtelijk advies onder de Omgevingswet</h2>
-				<p>
-					Past uw initiatief niet binnen het geldende omgevingsplan? Of weet u niet welke procedure nodig is om uw plannen mogelijk te maken? Donkers Advies analyseert uw situatie en begeleidt u bij de meest passende ruimtelijke procedure. Ontdek hieronder welke route het beste aansluit bij uw initiatief.
-				</p>
-			</div>
-			<ServiceTabs />
-		</div>
-	</section>
-
-	<section id="werkwijze" class="section">
-		<div class="container">
-			<div class="section-header" data-fade>
-				<p class="label">Onze aanpak</p>
-				<h2>Van initiatief tot vergunning</h2>
-				<p style="color: rgba(255,255,255,.7);">
-					Een ruimtelijk traject bestaat uit meerdere stappen. Donkers Advies begeleidt het volledige proces: van het eerste idee tot de definitieve besluitvorming door de gemeente.
-				</p>
-			</div>
-			<StepList items={werkwijzeSteps} variant="horizontal" />
-		</div>
-	</section>
-
-	<section id="voor-wie" class="section">
-		<div class="container">
-			<div class="section-header" data-fade>
-				<h2>Voor wie werkt Donkers Advies?</h2>
-				<p>
-					Donkers Advies begeleidt particulieren en ondernemers bij uiteenlopende ruimtelijke ontwikkelingen, zoals woningbouw, verbouw, bedrijfsuitbreiding en functiewijziging. Hieronder vindt u enkele voorbeelden.
-				</p>
-			</div>
-
-			<div class="voor-wie-grid">
-				<div class="voor-wie-card" data-fade>
-					<div class="vw-label">Particulieren</div>
-					<h3>Wonen, bouwen en verbouwen</h3>
-					<ul>
-						<li>Een extra woning bouwen op uw perceel</li>
-						<li>Woningsplitsing of het toevoegen van een woning</li>
-						<li>Een woning uitbreiden of een bijgebouw realiseren</li>
-						<li>Een agrarische of andere locatie veranderen naar wonen</li>
-						<li>Een mantelzorgwoning of andere woonfunctie realiseren</li>
-					</ul>
-				</div>
-
-				<div class="voor-wie-card" data-fade>
-					<div class="vw-label">Ondernemers</div>
-					<h3>Bedrijf uitbreiden of functie veranderen</h3>
-					<ul>
-						<li>Bedrijfsuitbreiding op een bestaande locatie</li>
-						<li>Functiewijziging van agrarisch naar bedrijvigheid of wonen</li>
-						<li>Herontwikkeling van leegstaand vastgoed</li>
-						<li>Eén- of meerdere woningen toevoegen</li>
-						<li>Een agrarische of bedrijfslocatie veranderen naar wonen</li>
-					</ul>
+	<!-- Opening: één scherm met de kernboodschap op een luchtfoto (scene: opening-arrival). -->
+	<section id="opening" aria-labelledby="opening-title">
+		<div class="op-about">
+			<div class="op-bg" aria-hidden="true"><Image src={hero} alt="" widths={[640, 1280, 1920]} sizes="100vw" loading="eager" fetchpriority="high" /></div>
+			<div class="op-about__inner">
+				<h1 class="m-text-4 op-statement" id="opening-title">Donkers Advies begeleidt ruimtelijke ontwikkelingen van initiatief tot vergunning <span class="op-quiet">en maakt het complexe overzichtelijk.</span></h1>
+				<p class="m-text-2 op-note">Past uw plan niet binnen het omgevingsplan? Vaak is er toch een weg naar een vergunning. Donkers Advies zoekt die weg uit, onderbouwt hem goed en neemt u het contact met de gemeente uit handen.</p>
+				<div class="op-actions">
+					<a class="m-btn" href="#contact"><span class="m-btn__label">Bespreek uw plan</span><svg class="m-btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path></svg></a>
+					<a class="m-link" href="#diensten">Bekijk de diensten</a>
 				</div>
 			</div>
 		</div>
 	</section>
 
-	<section id="waarom" class="section">
-		<div class="container">
-			<div class="section-header" data-fade>
-				<p class="label">Waarom Donkers Advies</p>
-				<h2>Waarom initiatiefnemers voor ons kiezen</h2>
-			</div>
-			<div class="why-grid">
-				<div class="why-card" data-fade>
-					<h3>Specialist in ruimtelijke ordening</h3>
-					<p>Kennis van de Omgevingswet, het omgevingsplan en de procedures die nodig zijn om uw plan mogelijk te maken.</p>
-				</div>
-				<div class="why-card" data-fade>
-					<h3>Ervaring met gemeentelijke besluitvorming</h3>
-					<p>Wij weten hoe gemeenten plannen beoordelen en welke stappen nodig zijn om tot een goed onderbouwd besluit te komen.</p>
-				</div>
-				<div class="why-card" data-fade>
-					<h3>Eén vast aanspreekpunt</h3>
-					<p>U heeft gedurende het hele traject direct contact met dezelfde adviseur. Dat zorgt voor korte lijnen en duidelijke communicatie.</p>
-				</div>
-				<div class="why-card" data-fade>
-					<h3>Maatwerk voor uw initiatief</h3>
-					<p>Geen standaardaanpak. Wij kijken naar uw plan, locatie en situatie en bepalen samen met u de meest passende aanpak.</p>
-				</div>
-				<div class="why-card" data-fade>
-					<h3>Duidelijk en transparant</h3>
-					<p>Geen onnodig vakjargon, maar begrijpelijk advies. U weet waar u aan toe bent en wat u van ons kunt verwachten.</p>
-				</div>
-				<div class="why-card" data-fade>
-					<h3>Van idee tot besluit</h3>
-					<p>Van de eerste haalbaarheidsanalyse tot en met de vergunning of het definitieve besluit. Wij begeleiden het volledige traject.</p>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section id="about" class="section">
-		<div class="container">
-			<div class="grid-2">
-				<div class="about-text" data-fade>
-					<p class="label">Over Donkers Advies</p>
-					<h2>Specialist in ruimtelijke ordening</h2>
-					<p>
-						Donkers Advies is een ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet. Wij begeleiden particulieren, ondernemers en projectontwikkelaars bij alle planologische procedures.
-					</p>
-					<p>
-						Dankzij ervaring binnen de gemeentelijke praktijk krijgt u snel inzicht in de planologische mogelijkheden en de kans van slagen van uw initiatief.
-					</p>
-					<a href="#contact" class="btn btn-forest btn-expand">
-						Plan een kennismaking
-						<span class="btn-expand-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></span>
-					</a>
-				</div>
-
-				<div class="about-grid" data-fade>
-					<div class="about-card">
-						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
-						<h3>Specialist Omgevingswet</h3>
-						<p>Omgevingsplan, ETFAL-toetsing en procedures.</p>
-					</div>
-					<div class="about-card">
-						<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 21 8 3 8"></polygon><line x1="5" y1="21" x2="5" y2="10"></line><line x1="9" y1="21" x2="9" y2="10"></line><line x1="15" y1="21" x2="15" y2="10"></line><line x1="19" y1="21" x2="19" y2="10"></line><line x1="3" y1="21" x2="21" y2="21"></line></svg>
-						<h3>Gemeentelijke ervaring</h3>
-						<p>Inzicht in beoordeling en draagvlak.</p>
-					</div>
-					<div class="about-card">
-						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-						<h3>Eén aanspreekpunt</h3>
-						<p>Eén adviseur van begin tot eind.</p>
-					</div>
-					<div class="about-card">
-						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-						<h3>Heldere communicatie</h3>
-						<p>Geen jargon, transparant over kosten.</p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section id="faq" class="section">
-		<div class="container">
-			<div class="section-header" data-fade>
-				<p class="label">Veelgestelde vragen</p>
-				<h2>Vragen over ruimtelijke ordening en de Omgevingswet</h2>
-				<p>
-					Hieronder vindt u antwoord op veelgestelde vragen over planologische procedures, de Omgevingswet en de
-					dienstverlening van Donkers Advies. Meer weten? Bekijk onze <a href="/blog/">blog</a> voor uitgebreide
-					artikelen per procedure.
-				</p>
-			</div>
-			<FAQ items={faqItems} />
-		</div>
-	</section>
-
-	<section id="contact" class="section">
-		<div class="container">
-			<div class="contact-inner">
-				<div class="contact-text" data-fade>
-					<p class="label">Contact</p>
-					<h2>Bespreek uw initiatief</h2>
-					<p>
-						Wilt u weten of uw plan haalbaar is of welke procedure u nodig heeft? Neem vrijblijvend contact op. U ontvangt binnen één werkdag een reactie.
-					</p>
-
-					<a href={`mailto:${business.email}`} class="contact-card">
-						<div class="contact-card-icon">
-							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-						</div>
-						<div>
-							<span class="contact-card-label">E-mail</span>
-							<span class="contact-card-value">{business.email}</span>
-						</div>
-					</a>
-
-					<a href={business.phoneHref} class="contact-card">
-						<div class="contact-card-icon">
-							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.28h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6.91 6.91l.76-.77a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-						</div>
-						<div>
-							<span class="contact-card-label">Telefoon</span>
-							<span class="contact-card-value">{business.phoneDisplay}</span>
-						</div>
-					</a>
-
-					<div class="contact-card">
-						<div class="contact-card-icon">
-							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-						</div>
-						<div>
-							<span class="contact-card-label">Werkgebied</span>
-							<strong class="contact-card-value">{business.areaServed.join(' · ')}</strong>
+	<!-- Voor wie: vier hoge kaarten in een verspringende rij (scene: practice-deal). -->
+	<section id="practice" aria-label="Voor wie werkt Donkers Advies">
+		<div class="wrap pr-row" data-8b-items=":scope > .pr-card">
+			{practice.map((card, i) => (
+				<article
+					class:list={['pr-card m-surface-3', { 'pr-card--light': card.light }]}
+					style={i % 2 === 0 ? '--practice-article-pr-card-translate-from: -60vw; --practice-article-pr-card-rotate-from: -8deg' : '--practice-article-pr-card-translate-from: 60vw; --practice-article-pr-card-rotate-from: 8deg'}
+				>
+					<Image class="m-surface-3__img" src={card.image} alt={card.alt} widths={[480, 900]} sizes="(max-width: 600px) 92vw, (max-width: 1024px) 46vw, 24vw" loading={i < 2 ? 'eager' : 'lazy'} style={`--pos: ${card.position}`} />
+					<div class="m-surface-3__body">
+						<span class="m-badge-2">{card.badge}</span>
+						<div class="pr-foot">
+							<h3 class="m-text-5">{card.title}</h3>
+							<p class={card.light ? 'm-text-2' : 'm-text-7'}>{card.text}</p>
 						</div>
 					</div>
-				</div>
+				</article>
+			))}
+		</div>
+	</section>
 
-				<ContactForm />
+	<!-- Diensten: grote titel, soort, korte omschrijving en een beeld dat opengaat (scene: work-index). -->
+	<section id="diensten" aria-labelledby="diensten-title">
+		<div class="wrap">
+			<div class="wk-head">
+				<h2 id="diensten-title" class="m-text-3" data-8b-motion="brake">Ruimtelijk advies onder de Omgevingswet</h2>
+				<p class="m-text">Past uw initiatief niet binnen het geldende omgevingsplan? Of weet u niet welke procedure nodig is? Donkers Advies analyseert uw situatie en begeleidt u bij de route die het beste bij uw plan past.</p>
+			</div>
+			<div class="wk-list" data-8b-items=":scope > .wk-row">
+				{diensten.map((dienst) => (
+					<article class="wk-row">
+						<h3 class="m-text-6 wk-title">{dienst.title}</h3>
+						<p class="m-text-2 wk-meta"><span>{dienst.kind}</span></p>
+						<div class="wk-desc"><p class="m-text">{dienst.text}</p><a class="m-link" href={dienst.href}>{dienst.linkLabel}</a></div>
+						<figure class="wk-shot"><Image class:list={[{ 'wk-shot__img--high': dienst.high }]} src={dienst.image} alt={dienst.alt} widths={[480, 800, 1200]} sizes="(max-width: 767px) 92vw, 34vw" /></figure>
+					</article>
+				))}
 			</div>
 		</div>
 	</section>
-</BaseLayout>
+
+	<!-- Werkwijze: vijf stappen die onder een vaste groene afspeelkop door schuiven (scene: method-timeline). -->
+	<section id="werkwijze" aria-labelledby="werkwijze-title">
+		<div class="mt-stage">
+			<div class="wrap mt-head">
+				<h2 id="werkwijze-title" class="m-text-3">Van initiatief tot vergunning</h2>
+				<p class="m-text">Een ruimtelijk traject bestaat uit meerdere stappen. Donkers Advies begeleidt het volledige proces: van het eerste idee tot de definitieve besluitvorming door de gemeente.</p>
+			</div>
+			<div class="mt-rail">
+				<span class="mt-playhead" aria-hidden="true"></span>
+				<ol class="mt-track" data-8b-items=":scope > .mt-step">
+					<li class="mt-step mt-step--plot">
+						<figure class="mt-shot"><svg class="mt-art" viewBox="0 0 320 200" aria-hidden="true">
+							<rect class="mt-road" x="20" y="120" width="280" height="14" fill="#e4ddd0"/>
+							<g fill="none" stroke="#0a2418" stroke-opacity=".3" stroke-dasharray="4 4">
+								<path d="M44 40H110V114H44Z"/><path d="M196 42H280V114H198Z"/><path d="M44 140H128V182H44Z"/><path d="M128 140H214V182H128Z"/><path d="M214 140H280V182H214Z"/>
+							</g>
+							<path class="mt-plot" d="M114 44L192 40L196 114H114Z" fill="#457554" fill-opacity=".2" stroke="#457554" stroke-width="2"/>
+							<ellipse class="mt-ring" cx="154" cy="92" rx="22" ry="7" fill="none" stroke="#457554" stroke-width="2"/>
+							<g class="mt-pin"><path d="M154 92C146 80 139 73 139 64a15 15 0 1 1 30 0c0 9-7 16-15 28Z" fill="#0a2418"/><circle cx="154" cy="64" r="5.5" fill="#f5f1ea"/></g>
+							<text class="mt-label mt-pop" x="154" y="32" text-anchor="middle">Uw locatie</text>
+						</svg></figure>
+						<div class="mt-text"><span class="m-badge mt-num">01</span><h3 class="m-text-5">Kennismaking</h3>
+							<p class="m-text-2 mt-desc">Het traject begint met een gesprek over uw initiatief. We bekijken samen de locatie en uw wensen. U krijgt meteen een eerste inschatting van de kansen en een voorstel voor de aanpak.</p></div>
+					</li>
+					<li class="mt-step mt-step--layers">
+						<figure class="mt-shot"><svg class="mt-art" viewBox="0 0 320 200" aria-hidden="true">
+							<g><path d="M82 150L160 116L238 150L160 184Z" fill="#0a2418"/><text class="mt-label" x="248" y="154">Uw plan</text></g>
+							<g class="mt-layer"><path d="M82 122L160 88L238 122L160 156Z" fill="#9ab49e" fill-opacity=".55" stroke="#457554" stroke-width="1.5"/><text class="mt-label" x="248" y="126">Gemeente</text></g>
+							<g class="mt-layer"><path d="M82 94L160 60L238 94L160 128Z" fill="#d4e4dc" fill-opacity=".6" stroke="#457554" stroke-width="1.5"/><text class="mt-label" x="248" y="98">Provincie</text></g>
+							<g class="mt-layer"><path d="M82 66L160 32L238 66L160 100Z" fill="#f5f1ea" fill-opacity=".55" stroke="#457554" stroke-width="1.5"/><text class="mt-label" x="248" y="70">Rijk</text></g>
+						</svg></figure>
+						<div class="mt-text"><span class="m-badge mt-num">02</span><h3 class="m-text-5">Haalbaarheidsanalyse</h3>
+							<p class="m-text-2 mt-desc">Daarna toets ik uw plan aan het omgevingsplan en aan het beleid van gemeente, provincie en Rijk. Zo weet u vooraf wat kan, wat niet kan en waar de knelpunten zitten.</p></div>
+					</li>
+					<li class="mt-step mt-step--route">
+						<figure class="mt-shot"><svg class="mt-art" viewBox="0 0 320 200" aria-hidden="true">
+							<g fill="none" stroke="#0a2418" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="4 4">
+								<path d="M62 100C130 100 140 40 206 40"/><path d="M62 100C130 100 140 80 206 80"/><path d="M62 100C130 100 140 120 206 120"/><path d="M62 100C130 100 140 160 206 160"/>
+							</g>
+							<path class="mt-route" d="M62 100C130 100 140 120 206 120" pathLength="1" fill="none" stroke="#457554" stroke-width="3"/>
+							<g fill="#f5f1ea" stroke="#0a2418" stroke-opacity=".4"><rect x="202.5" y="36.5" width="8" height="8"/><rect x="202.5" y="76.5" width="8" height="8"/><rect x="202.5" y="116.5" width="8" height="8"/><rect x="202.5" y="156.5" width="8" height="8"/></g>
+							<rect class="mt-end" x="201" y="115" width="10" height="10" fill="#0a2418"/>
+							<circle cx="56" cy="100" r="8" fill="#0a2418"/>
+							<text class="mt-label" x="56" y="128" text-anchor="middle">Uw plan</text>
+							<text class="mt-label mt-label--quiet" x="222" y="44">Principeverzoek</text><text class="mt-label mt-label--quiet" x="222" y="84">OPA</text><text class="mt-label mt-label--pick" x="222" y="124">BOPA</text><text class="mt-label mt-label--quiet" x="222" y="164">Omgevingsplan</text>
+						</svg></figure>
+						<div class="mt-text"><span class="m-badge mt-num">03</span><h3 class="m-text-5">Strategisch advies</h3>
+							<p class="m-text-2 mt-desc">Op basis van die analyse kiezen we samen de route die het beste past: een principeverzoek, een OPA, een BOPA of een wijziging van het omgevingsplan. U weet dan welke doorlooptijd en welke onderzoeken u kunt verwachten.</p></div>
+					</li>
+					<li class="mt-step mt-step--stack">
+						<figure class="mt-shot"><svg class="mt-art" viewBox="0 0 320 200" aria-hidden="true">
+							<g class="mt-sheet"><rect x="56.5" y="64.5" width="110" height="128" fill="#d4e4dc" stroke="#457554"/></g>
+							<g class="mt-sheet"><rect x="68.5" y="55.5" width="110" height="128" fill="#e9efe9" stroke="#457554"/></g>
+							<g class="mt-sheet"><rect x="80.5" y="46.5" width="110" height="128" fill="#f5f1ea" stroke="#457554"/></g>
+							<g class="mt-sheet"><rect x="92.5" y="37.5" width="110" height="128" fill="#fbf9f5" stroke="#457554"/></g>
+							<g class="mt-front"><rect x="104.5" y="28.5" width="110" height="128" fill="#fff" stroke="#0a2418"/><rect x="116" y="42" width="70" height="7" fill="#0a2418"/><rect x="116" y="58" width="86" height="3" fill="#0a2418" fill-opacity=".25"/><rect x="116" y="66" width="80" height="3" fill="#0a2418" fill-opacity=".25"/><rect x="116" y="74" width="84" height="3" fill="#0a2418" fill-opacity=".25"/><rect x="116" y="86" width="86" height="50" fill="#d4e4dc"/><path d="M146 96L174 94L176 124L146 124Z" fill="#457554" fill-opacity=".5" stroke="#457554"/></g>
+							<g class="mt-checks">
+								<g class="mt-check"><rect x="234" y="50" width="12" height="12" fill="#457554"/><path d="M237 56l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="1.6"/><text class="mt-label" x="254" y="60">Bodem</text></g>
+								<g class="mt-check"><rect x="234" y="76" width="12" height="12" fill="#457554"/><path d="M237 82l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="1.6"/><text class="mt-label" x="254" y="86">Ecologie</text></g>
+								<g class="mt-check"><rect x="234" y="102" width="12" height="12" fill="#457554"/><path d="M237 108l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="1.6"/><text class="mt-label" x="254" y="112">Geluid</text></g>
+								<g class="mt-check"><rect x="234" y="128" width="12" height="12" fill="#457554"/><path d="M237 134l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="1.6"/><text class="mt-label" x="254" y="138">Water</text></g>
+							</g>
+						</svg></figure>
+						<div class="mt-text"><span class="m-badge mt-num">04</span><h3 class="m-text-5">Onderbouwing</h3>
+							<p class="m-text-2 mt-desc">Ik schrijf de ruimtelijke onderbouwing, maak de tekeningen en regel de benodigde onderzoeken. Het resultaat is een complete aanvraag, klaar om in te dienen bij het Omgevingsloket.</p></div>
+					</li>
+					<li class="mt-step mt-step--stamp">
+						<figure class="mt-shot"><svg class="mt-art" viewBox="0 0 320 200" aria-hidden="true">
+							<rect x="104.5" y="20.5" width="112" height="162" fill="#fff" stroke="#0a2418"/>
+							<rect x="118" y="36" width="54" height="7" fill="#0a2418"/>
+							<g fill="#0a2418" fill-opacity=".25"><rect x="118" y="54" width="84" height="3"/><rect x="118" y="62" width="78" height="3"/><rect x="118" y="70" width="84" height="3"/><rect x="118" y="78" width="60" height="3"/><rect x="118" y="94" width="84" height="3"/><rect x="118" y="102" width="72" height="3"/></g>
+							<g transform="rotate(-9 190 140)"><g class="mt-stamp"><rect x="138" y="122" width="104" height="36" fill="#f5f1ea" fill-opacity=".85" stroke="#457554" stroke-width="3"/><text x="190" y="146" text-anchor="middle" class="mt-stamp__text">VERGUND</text></g></g>
+						</svg></figure>
+						<div class="mt-text"><span class="m-badge mt-num">05</span><h3 class="m-text-5">Besluitvorming</h3>
+							<p class="m-text-2 mt-desc">Na het indienen houd ik contact met de gemeente en beantwoord ik haar vragen tot het besluit er is. Ook bij bezwaar of beroep sta ik naast u.</p></div>
+					</li>
+				</ol>
+			</div>
+		</div>
+	</section>
+
+	<!-- Waarom: donkere band met drie redenen, elk met een lijntekening die zichzelf tekent. -->
+	<section id="waarom" aria-labelledby="waarom-title">
+		<div class="wrap">
+			<div class="lb-head">
+				<h2 id="waarom-title" class="m-text-3" data-8b-motion="brake">Waarom initiatiefnemers voor Donkers Advies kiezen</h2>
+				<p class="m-text-7">Eén deskundige die het hele traject overziet, het in begrijpelijke taal uitlegt en de motivering van het bevoegd gezag direct ondersteunt.</p>
+			</div>
+			<ul class="lb-grid" data-8b-items=":scope > .lb-point">
+				<li class="lb-point" data-8b-motion="brake">
+					<svg class="lb-art" viewBox="0 0 120 80" aria-hidden="true"><path pathLength="1" d="M8 74H112"/><path pathLength="1" d="M22 74V40H98V74"/><path pathLength="1" d="M16 40L60 16L104 40"/><path pathLength="1" d="M36 74V50M52 74V50M68 74V50M84 74V50"/><path pathLength="1" d="M60 16V4"/><path class="lb-art__accent" pathLength="1" d="M60 4H72L69 8L72 12H60"/><rect class="lb-art__fill" x="55" y="27" width="10" height="7"/></svg>
+					<h3 class="m-text-5">Ervaring vanuit de gemeente</h3>
+					<p class="m-text-7">Ik ken de gemeentelijke praktijk van binnenuit. Daardoor weet ik hoe de gemeente naar uw plan kijkt en welke onderbouwing zij nodig heeft om mee te kunnen werken.</p>
+				</li>
+				<li class="lb-point" data-8b-motion="brake">
+					<svg class="lb-art" viewBox="0 0 120 80" aria-hidden="true"><path pathLength="1" d="M10 12H70V48H34L22 60V48H10Z"/><path class="lb-art__accent" pathLength="1" d="M50 30H110V66H98V78L86 66H50Z"/><path pathLength="1" d="M22 24H58M22 34H48"/><rect class="lb-art__fill" x="64" y="44" width="8" height="8"/><rect class="lb-art__fill" x="76" y="44" width="8" height="8"/><rect class="lb-art__fill" x="88" y="44" width="8" height="8"/></svg>
+					<h3 class="m-text-5">Eén aanspreekpunt</h3>
+					<p class="m-text-7">U heeft het hele traject contact met dezelfde adviseur. Dat betekent korte lijnen en advies in begrijpelijke taal, zonder onnodig vakjargon.</p>
+				</li>
+				<li class="lb-point" data-8b-motion="brake">
+					<svg class="lb-art" viewBox="0 0 120 80" aria-hidden="true"><circle pathLength="1" cx="12" cy="56" r="6"/><path pathLength="1" d="M18 56C44 56 40 24 66 24S88 40 98 40"/><path class="lb-art__accent" pathLength="1" d="M98 30H118V50H98Z"/><path class="lb-art__accent" pathLength="1" d="M103 40L107 44L113 36"/><rect class="lb-art__fill" x="38" y="36" width="8" height="8"/><rect class="lb-art__fill" x="62" y="20" width="8" height="8"/></svg>
+					<h3 class="m-text-5">Van idee tot besluit</h3>
+					<p class="m-text-7">Geen standaardaanpak, maar maatwerk voor uw plan en uw locatie. Ik begeleid het hele traject zelf, van de eerste verkenning tot en met het definitieve besluit.</p>
+				</li>
+			</ul>
+		</div>
+	</section>
+
+	<!-- Veelgestelde vragen: acht vragen als native details. -->
+	<section id="faq" aria-labelledby="faq-title">
+		<div class="wrap fq-grid">
+			<div class="fq-head">
+				<h2 id="faq-title" class="m-text-3" data-8b-motion="brake">Veelgestelde vragen</h2>
+				<p class="m-text-2">De vragen die ik het vaakst krijg over vergunningen, procedures en kosten. Staat uw vraag er niet bij? Neem gerust contact op. Meer achtergrond per procedure vindt u op de <a class="m-link" href="/blog/">blog</a>.</p>
+			</div>
+			<div class="fq-list" data-8b-items=":scope > .fq-item">
+				{faq.map((item) => (
+					<details class="fq-item"><summary class="m-text-5">{item.question}<span class="fq-sign" aria-hidden="true"></span></summary><p class="m-text fq-answer">{item.answer}</p></details>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<ContactSection image={landscape} position="50% 55%" />
+
+	<Fragment slot="scripts">
+		<script is:inline>
+			motionKit.scene('practice-deal', () => {
+				const cards = [...document.querySelectorAll('#practice .pr-card')];
+				const row = document.querySelector('#practice .pr-row');
+				motionKit.measure(() => motionKit.set(document.getElementById('practice'), { '--pr-row-h': row.offsetHeight + 'px' }));
+				motionKit.measure(() => cards.forEach((card, i) => motionKit.set(card, {
+					'--practice-x': cards[0].offsetLeft - card.offsetLeft + i * 12 + 'px',
+					'--practice-y': cards[0].offsetTop - card.offsetTop + i * 10 + 'px',
+				})));
+			});
+		</script>
+		<script is:inline>
+			motionKit.scene('work-index', () => {
+				const titles = [...document.querySelectorAll('#diensten .wk-title')];
+				const range = document.createRange();
+				const inkAt = (title, axis) => { title.style.setProperty('--wdth', axis); range.selectNodeContents(title); return range.getBoundingClientRect().width; };
+				const section = document.getElementById('diensten');
+				// Alle titels krimpen samen, zodat de breedste op zijn breedste moment nog vóór de foto eindigt.
+				motionKit.measure(() => {
+					section.style.setProperty('--work-fit', 1);
+					let fit = 1;
+					titles.forEach((title) => {
+						const scale = title.getBoundingClientRect().width / title.offsetWidth || 1;
+						const narrow = inkAt(title, 75), middle = inkAt(title, 100), wide = inkAt(title, 150);
+						title.style.removeProperty('--wdth');
+						motionKit.set(title, { '--work-narrow': narrow / wide, '--work-middle': middle / wide });
+						fit = Math.min(fit, title.clientWidth * 0.96 / (wide / scale));
+					});
+					section.style.setProperty('--work-fit', Math.max(0.4, Math.min(1, fit)));
+				});
+			});
+		</script>
+		<script is:inline>
+			motionKit.scene('method-timeline', () => {
+				const section = document.getElementById('werkwijze');
+				const steps = [...section.querySelectorAll('.mt-step')];
+				let centres = [], run = 0, live = -1;
+				motionKit.measure(() => {
+					centres = steps.map((step) => step.offsetLeft + step.offsetWidth / 2);
+					run = Math.max(0, centres[centres.length - 1] - centres[0]);
+					motionKit.set(section, { '--mt-run': run + 'px' });
+				});
+				motionKit.track(section, 'top 0%', 'bottom 100%', (progress) => {
+					const x = centres[0] + progress * run;
+					const best = centres.reduce((near, c, i) => (Math.abs(c - x) < Math.abs(centres[near] - x) ? i : near), 0);
+					if (best === live) return;
+					live = best;
+					steps.forEach((step, i) => { step.classList.toggle('is-live', i === best); step.classList.toggle('is-done', i < best); });
+				});
+			});
+		</script>
+	</Fragment>
+</SiteLayout>

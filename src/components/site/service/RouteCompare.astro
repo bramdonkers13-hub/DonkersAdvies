@@ -1,0 +1,66 @@
+---
+/**
+ * De drie routes naast elkaar: OPA, BOPA en wijziging van het omgevingsplan. Eén bron voor deze tekst,
+ * zodat hij op elke dienstpagina hetzelfde is. `current` markeert de route van de pagina zelf.
+ */
+import '../../../styles/service.css';
+
+interface Props {
+	current?: 'opa' | 'bopa' | 'wop';
+	title?: string;
+	intro?: string;
+}
+
+const {
+	current,
+	title = 'Welke route past bij uw plan?',
+	intro = 'Onder de Omgevingswet zijn er drie routes naar toestemming voor uw plan. Welke van toepassing is, hangt af van hoe uw plan zich verhoudt tot het omgevingsplan.',
+} = Astro.props;
+
+const routes = [
+	{
+		key: 'opa',
+		kind: 'Binnen de regels',
+		title: 'OPA',
+		text: 'Uw plan past binnen het omgevingsplan, maar het plan vraagt er een vergunning voor. De lichtste route: de gemeente toetst alleen aan de planregels en moet verlenen als u daaraan voldoet.',
+		href: '/omgevingsplanactiviteit/',
+		label: 'Meer over de OPA',
+	},
+	{
+		key: 'bopa',
+		kind: 'Afwijken met een vergunning',
+		title: 'BOPA',
+		text: 'Uw plan wijkt af van het omgevingsplan, als concreet initiatief op uw locatie. U vraagt een vergunning aan met een ruimtelijke onderbouwing. Het plan zelf verandert niet, maar wat vergund is, mag er blijvend staan.',
+		href: '/buitenplanse-omgevingsplanactiviteit/',
+		label: 'Meer over de BOPA',
+	},
+	{
+		key: 'wop',
+		kind: 'De regels zelf aanpassen',
+		title: 'Wijziging omgevingsplan',
+		text: 'De regels moeten zelf veranderen, of er zijn meerdere percelen, eigenaren of fasen bij betrokken. De wijziging geldt daarna voor iedereen op die locatie. De zwaarste en langste route.',
+		href: '/wijziging-omgevingsplan/',
+		label: 'Meer over de wijziging',
+	},
+];
+---
+
+<section class="sv-routes" aria-labelledby="routes">
+	<div class="wrap">
+		<div class="sv-routes__head">
+			<h2 id="routes" class="m-text-3" data-8b-motion="brake">{title}</h2>
+			<p class="m-text">{intro}</p>
+		</div>
+		<div class="sv-routes__grid">
+			{routes.map((route) => (
+				<article class:list={['sv-route', { 'sv-route--current': route.key === current }]}>
+					<p class="m-text-2">{route.kind}</p>
+					<h3 class="m-text-5">{route.title}</h3>
+					<p class="sv-route__text">{route.text}</p>
+					{route.key === current ? <p class="m-text-2 sv-route__here">U bent op deze pagina</p> : <a class="m-link" href={route.href}>{route.label}</a>}
+				</article>
+			))}
+		</div>
+		<p class="m-text sv-routes__note"><slot>Weet u niet welke route bij uw plan past, of twijfelt u of de gemeente wil meewerken? Begin dan met <a href="/principeverzoek/">een principeverzoek</a>.</slot></p>
+	</div>
+</section>

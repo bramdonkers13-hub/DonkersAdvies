@@ -3,7 +3,7 @@ metaTitle: "Omgevingsplan wijzigen: procedure en kosten | Noord-Brabant"
 title: "Omgevingsplan wijzigen: procedure, doorlooptijd en kosten"
 description: "Wanneer wijzigt u het omgevingsplan in plaats van een BOPA aan te vragen, en wat zijn de procedure, doorlooptijd en kosten? Uitgelegd door een adviseur in Noord-Brabant."
 cardExcerpt: "Wanneer wijzigt u het omgevingsplan in plaats van een BOPA aan te vragen, en wat zijn de procedure, doorlooptijd en kosten?"
-lead: "Sommige initiatieven zijn te grootschalig of te structureel voor een individuele omgevingsvergunning. Denk aan gebiedsontwikkeling, de herontwikkeling van een bedrijventerrein of een structurele functiewijziging. In die gevallen is een wijziging van het omgevingsplan de aangewezen route. In dit artikel leest u wat zo'n wijziging inhoudt, wanneer u ervoor kiest en wat de procedure, de doorlooptijd en de kosten zijn — met de blik van een adviseur die dagelijks in Noord-Brabant werkt."
+lead: "Sommige initiatieven zijn te grootschalig of te structureel voor een individuele omgevingsvergunning. Denk aan gebiedsontwikkeling, de herontwikkeling van een bedrijventerrein of een structurele functiewijziging. In die gevallen is een wijziging van het omgevingsplan de aangewezen route. In dit artikel leest u wat zo'n wijziging inhoudt, wanneer u ervoor kiest en wat de procedure, de doorlooptijd en de kosten zijn, met de blik van een adviseur die dagelijks in Noord-Brabant werkt."
 toc:
   - { label: "Wat is een wijziging van het omgevingsplan?", anchor: "wat-is-het" }
   - { label: "Wanneer kiest u voor deze route?", anchor: "wanneer-nodig" }
@@ -30,18 +30,18 @@ ctaButtonLabel: "Meer over wijziging omgevingsplan"
 ctaButtonHref: "/wijziging-omgevingsplan/"
 faq:
   - question: "Hoe lang duurt een wijziging van het omgevingsplan?"
-    answer: "Gemiddeld één tot twee jaar. De precieze duur hangt af van de complexiteit, het bestuurlijk draagvlak en het aantal zienswijzen. De formele procedure — met een terinzagelegging van zes weken en de vaststelling door de gemeenteraad — vormt daarvan een vast onderdeel; de voorbereiding en eventuele onderzoeken bepalen de rest."
+    answer: "Gemiddeld één tot twee jaar. De precieze duur hangt af van de complexiteit, het bestuurlijk draagvlak en het aantal zienswijzen. De formele procedure, met een terinzagelegging van zes weken en de vaststelling door de gemeenteraad, vormt daarvan een vast onderdeel; de voorbereiding en eventuele onderzoeken bepalen de rest."
   - question: "Wat is terinzagelegging en waarom is die verplicht?"
     answer: "Bij de terinzagelegging ligt het ontwerp van het gewijzigde omgevingsplan zes weken ter inzage, zodat iedereen een zienswijze kan indienen. Deze stap is wettelijk verplicht en waarborgt dat belanghebbenden en omwonenden hun mening kunnen geven voordat de gemeenteraad besluit. Een zorgvuldige afhandeling van de zienswijzen maakt het besluit bovendien beter bestand tegen beroep."
   - question: "Kan ik bezwaar of beroep instellen tegen een gewijzigd omgevingsplan?"
     answer: "Tegen een gewijzigd omgevingsplan staat geen bezwaar open. Wel kunnen belanghebbenden binnen zes weken na de bekendmaking rechtstreeks beroep instellen bij de Afdeling bestuursrechtspraak van de Raad van State, die in eerste en enige aanleg oordeelt. Het is raadzaam om al tijdens de terinzagelegging een zienswijze in te dienen, zodat uw punten vroeg op tafel liggen."
   - question: "Wanneer kies ik voor een wijziging van het omgevingsplan in plaats van een BOPA?"
-    answer: "Kies voor een wijziging van het omgevingsplan bij grootschalige, gebiedsgerichte of blijvende ontwikkelingen — bijvoorbeeld een nieuwe woonwijk of de herontwikkeling van een bedrijventerrein. Een BOPA is geschikter voor een individueel, afgebakend initiatief. Twijfelt u, dan biedt een principeverzoek vooraf duidelijkheid."
+    answer: "Kies voor een wijziging van het omgevingsplan bij grootschalige, gebiedsgerichte of blijvende ontwikkelingen, bijvoorbeeld een nieuwe woonwijk of de herontwikkeling van een bedrijventerrein. Een BOPA is geschikter voor een individueel, afgebakend initiatief. Twijfelt u, dan biedt een principeverzoek vooraf duidelijkheid."
 ---
 
 <h2 id="wat-is-het">Wat is een wijziging van het omgevingsplan?</h2>
 
-Het omgevingsplan bevat de regels die de gemeente stelt voor het gebruik en de bebouwing van gronden: het wijst functies toe aan locaties. Past uw initiatief structureel niet binnen die regels, dan kan de gemeenteraad besluiten het omgevingsplan zelf aan te passen — in plaats van per geval [een individueel initiatief via een BOPA](/blog/wat-is-een-bopa/) te vergunnen. Het is een politiek-bestuurlijk traject: niet het college, maar de gemeenteraad neemt uiteindelijk het besluit tot vaststelling. Daarom weegt naast de inhoudelijke onderbouwing ook het bestuurlijk draagvlak zwaar mee. Ik begeleid dat hele traject; <a href="/wijziging-omgevingsplan/">zo verloopt een wijziging van het omgevingsplan</a>.
+Het omgevingsplan bevat de regels die de gemeente stelt voor het gebruik en de bebouwing van gronden: het wijst functies toe aan locaties. Past uw initiatief structureel niet binnen die regels, dan kan de gemeenteraad besluiten het omgevingsplan zelf aan te passen, in plaats van per geval [een individueel initiatief via een BOPA](/blog/wat-is-een-bopa/) te vergunnen. Het is een politiek-bestuurlijk traject: niet het college, maar de gemeenteraad neemt uiteindelijk het besluit tot vaststelling. Daarom weegt naast de inhoudelijke onderbouwing ook het bestuurlijk draagvlak zwaar mee. Ik begeleid dat hele traject; <a href="/wijziging-omgevingsplan/">zo verloopt een wijziging van het omgevingsplan</a>.
 
 <h2 id="wanneer-nodig">Wanneer kiest u voor deze route?</h2>
 
@@ -51,11 +51,11 @@ Twijfelt u tussen een BOPA en een structurele wijziging van het omgevingsplan? H
 
 <h2 id="procedure">De procedure stap voor stap</h2>
 
-Het traject begint met een haalbaarheidsanalyse. Daarin beoordelen we de planologische haalbaarheid van uw initiatief en peilen we het te verwachten bestuurlijk draagvlak binnen de gemeenteraad — want zonder draagvlak strandt een wijziging alsnog. Vervolgens stellen we de [ruimtelijke onderbouwing](/blog/ruimtelijke-onderbouwing-bopa/) op. Net als bij een BOPA vormt die onderbouwing de motivering waarom de wijziging past binnen een evenwichtige toedeling van functies aan locaties, de centrale norm van de Omgevingswet.
+Het traject begint met een haalbaarheidsanalyse. Daarin beoordelen we de planologische haalbaarheid van uw initiatief en peilen we het te verwachten bestuurlijk draagvlak binnen de gemeenteraad, want zonder draagvlak strandt een wijziging alsnog. Vervolgens stellen we de [ruimtelijke onderbouwing](/blog/ruimtelijke-onderbouwing-bopa/) op. Net als bij een BOPA vormt die onderbouwing de motivering waarom de wijziging past binnen een evenwichtige toedeling van functies aan locaties, de centrale norm van de Omgevingswet.
 
-Daarna start de formele procedure. De gemeente geeft kennis van het voornemen om het omgevingsplan te wijzigen en legt het ontwerp van het gewijzigde omgevingsplan zes weken ter inzage. In die periode kan iedereen — niet alleen belanghebbenden — een zienswijze indienen. De ingediende zienswijzen worden beoordeeld en beantwoord in een zienswijzennota, waarin ook zichtbaar wordt hoe de omgeving bij het plan is betrokken. Op basis daarvan stelt de gemeenteraad het omgevingsplan vast, al dan niet gewijzigd naar aanleiding van de zienswijzen.
+Daarna start de formele procedure. De gemeente geeft kennis van het voornemen om het omgevingsplan te wijzigen en legt het ontwerp van het gewijzigde omgevingsplan zes weken ter inzage. In die periode kan iedereen (niet alleen belanghebbenden) een zienswijze indienen. De ingediende zienswijzen worden beoordeeld en beantwoord in een zienswijzennota, waarin ook zichtbaar wordt hoe de omgeving bij het plan is betrokken. Op basis daarvan stelt de gemeenteraad het omgevingsplan vast, al dan niet gewijzigd naar aanleiding van de zienswijzen.
 
-Ten slotte volgt de bekendmaking. Na bekendmaking van het vaststellingsbesluit geldt een beroepstermijn van zes weken. Beroep tegen een gewijzigd omgevingsplan loopt rechtstreeks — in eerste en enige aanleg — bij de Afdeling bestuursrechtspraak van de Raad van State; een bezwaarfase is er niet.
+Ten slotte volgt de bekendmaking. Na bekendmaking van het vaststellingsbesluit geldt een beroepstermijn van zes weken. Beroep tegen een gewijzigd omgevingsplan loopt rechtstreeks, in eerste en enige aanleg, bij de Afdeling bestuursrechtspraak van de Raad van State; een bezwaarfase is er niet.
 
 <h2 id="zienswijzen">Terinzagelegging en zienswijzen</h2>
 
@@ -73,7 +73,7 @@ Een projectontwikkelaar in Noord-Brabant wilde een voormalig bedrijventerrein he
 
 ### Hoe lang duurt een wijziging van het omgevingsplan?
 
-Gemiddeld één tot twee jaar. De precieze duur hangt af van de complexiteit, het bestuurlijk draagvlak en het aantal zienswijzen. De formele procedure — met een terinzagelegging van zes weken en de vaststelling door de gemeenteraad — vormt daarvan een vast onderdeel; de voorbereiding en eventuele onderzoeken bepalen de rest.
+Gemiddeld één tot twee jaar. De precieze duur hangt af van de complexiteit, het bestuurlijk draagvlak en het aantal zienswijzen. De formele procedure, met een terinzagelegging van zes weken en de vaststelling door de gemeenteraad, vormt daarvan een vast onderdeel; de voorbereiding en eventuele onderzoeken bepalen de rest.
 
 ### Wat is terinzagelegging en waarom is die verplicht?
 
@@ -85,7 +85,7 @@ Tegen een gewijzigd omgevingsplan staat geen bezwaar open. Wel kunnen belanghebb
 
 ### Wanneer kies ik voor een wijziging van het omgevingsplan in plaats van een BOPA?
 
-Kies voor een wijziging van het omgevingsplan bij grootschalige, gebiedsgerichte of blijvende ontwikkelingen — bijvoorbeeld een nieuwe woonwijk of de herontwikkeling van een bedrijventerrein. Een BOPA is geschikter voor een individueel, afgebakend initiatief. Twijfelt u, dan biedt een [principeverzoek](/blog/principeverzoek-indienen/) vooraf duidelijkheid. [Lees ook ons artikel over de BOPA-procedure](/blog/wat-is-een-bopa/) voor de verschillen.
+Kies voor een wijziging van het omgevingsplan bij grootschalige, gebiedsgerichte of blijvende ontwikkelingen, bijvoorbeeld een nieuwe woonwijk of de herontwikkeling van een bedrijventerrein. Een BOPA is geschikter voor een individueel, afgebakend initiatief. Twijfelt u, dan biedt een [principeverzoek](/blog/principeverzoek-indienen/) vooraf duidelijkheid. [Lees ook ons artikel over de BOPA-procedure](/blog/wat-is-een-bopa/) voor de verschillen.
 
 <h2 id="samenvatting">Samenvatting</h2>
 

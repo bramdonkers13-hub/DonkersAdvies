@@ -1,0 +1,33 @@
+---
+/**
+ * Veelgestelde vragen als native details, plus FAQPage-JSON-LD. Eén bron per antwoord: de HTML is zichtbaar,
+ * de platte tekst voor de JSON-LD wordt daaruit afgeleid.
+ */
+import { faqSchema } from '../../../lib/schema';
+import '../../../styles/service.css';
+
+interface Props {
+	title: string;
+	intro: string;
+	items: { question: string; answer: string }[];
+}
+
+const { title, intro, items } = Astro.props;
+const plain = (html: string) => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+---
+
+<section class="sv-faq" aria-labelledby="vragen">
+	<div class="wrap sv-faq__grid">
+		<div class="sv-faq__head">
+			<h2 id="vragen" class="m-text-3" data-8b-motion="brake">{title}</h2>
+			<p class="m-text-2" set:html={intro} />
+		</div>
+		<div>
+			{items.map((item) => (
+				<details class="sv-faq__item"><summary class="m-text-5">{item.question}<span class="sv-faq__sign" aria-hidden="true"></span></summary><div class="m-text sv-faq__answer" set:html={item.answer} /></details>
+			))}
+		</div>
+	</div>
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify(faqSchema(items.map((item) => ({ question: item.question, answer: plain(item.answer) }))))} />

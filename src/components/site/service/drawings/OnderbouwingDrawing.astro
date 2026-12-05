@@ -1,0 +1,78 @@
+---
+/** Tekening bij "Wat is een ruimtelijke onderbouwing?": een document dat zich hoofdstuk voor hoofdstuk vult:
+ * plan en locatie, onderzoeken, beleid, afweging. Standen: .is-2/.is-3/.is-4. */
+const research = ['Bodem', 'Geluid', 'Natuur', 'Water'];
+const policy = ['Rijk', 'Provincie', 'Gemeente'];
+const rows = [
+	{ y: 116, label: '1  Plan en locatie' },
+	{ y: 196, label: '2  Onderzoeken' },
+	{ y: 276, label: '3  Beleid' },
+	{ y: 356, label: '4  Afweging' },
+];
+---
+
+<svg viewBox="0 0 640 520" role="img" aria-labelledby="ro-drawing-title">
+	<title id="ro-drawing-title">Tekening van een document, de ruimtelijke onderbouwing, dat zich vult. Eerst het plan en de locatie, dan onderzoeken naar bodem, geluid, natuur en water, dan de toets aan het beleid van Rijk, provincie en gemeente, en tot slot de afweging: het plan past op deze plek.</title>
+
+	<rect class="bx-bg" width="640" height="520" rx="6" />
+
+	<rect class="bx-card bx-page" x="200" y="28" width="240" height="420" rx="4" />
+	<text class="bx-doc-title" x="220" y="62">Ruimtelijke</text>
+	<text class="bx-doc-title" x="220" y="84">onderbouwing</text>
+	<line class="bx-rule-line" x1="220" y1="100" x2="420" y2="100" />
+
+	{rows.map((r) => (
+		<g>
+			<text class="bx-small" x="220" y={r.y + 16}>{r.label}</text>
+			{r.y !== 116 && <rect class="bx-ph" x="220" y={r.y + 28} width="200" height="8" rx="3" />}
+			{r.y !== 116 && <rect class="bx-ph" x="220" y={r.y + 44} width="160" height="8" rx="3" />}
+		</g>
+	))}
+
+	<g>
+		<rect class="bx-mini" x="220" y="142" width="64" height="40" rx="2" />
+		<rect class="bx-mini-plan" x="246" y="150" width="22" height="16" rx="1" />
+		<rect class="bx-ln" x="294" y="146" width="126" height="6" rx="3" />
+		<rect class="bx-ln" x="294" y="160" width="100" height="6" rx="3" />
+		<rect class="bx-ln" x="294" y="174" width="116" height="6" rx="3" />
+	</g>
+
+	{research.map((label, i) => (
+		<g class="bx-s2 bx-factor" style={`--i: ${i}`}>
+			<rect x="20" y={164 + i * 44} width="146" height="34" rx="4" />
+			<circle class="bx-dot bx-dot--on" cx="40" cy={181 + i * 44} r="8" />
+			<path class="bx-tick bx-tick--on" d={`M36 ${181.5 + i * 44}l3 3 5.5-6`} />
+			<text x="58" y={186 + i * 44}>{label}</text>
+		</g>
+	))}
+	<g class="bx-s2">
+		<path class="bx-link" d="M166 181 L200 232 M166 225 L200 232 M166 269 L200 232 M166 313 L200 232" />
+		<rect class="bx-ln" x="220" y="224" width="200" height="8" rx="3" />
+		<rect class="bx-ln" x="220" y="240" width="168" height="8" rx="3" />
+	</g>
+
+	{policy.map((label, i) => (
+		<g class="bx-s3 bx-layer" style={`--i: ${i}`}>
+			<rect x={466 + i * 8} y={250 + i * 46} width="146" height="38" rx="4" />
+			<text x={482 + i * 8} y={274 + i * 46}>{label}</text>
+		</g>
+	))}
+	<g class="bx-s3">
+		<path class="bx-link" d="M466 269 L440 312 M474 315 L440 312 M482 361 L440 312" />
+		<rect class="bx-ln" x="220" y="304" width="200" height="8" rx="3" />
+		<rect class="bx-ln" x="220" y="320" width="150" height="8" rx="3" />
+	</g>
+
+	<g class="bx-s4 bx-verdict">
+		<rect class="bx-verdict-bg" x="216" y="380" width="208" height="40" rx="4" />
+		<path class="bx-stamp-tick" d="M232 400l5 5 9-10" />
+		<text x="256" y="406">Past op deze plek</text>
+	</g>
+	<g class="bx-s4 bx-stamp">
+		<g transform="translate(330 452) rotate(-5)">
+			<rect width="140" height="36" rx="4" />
+			<path class="bx-stamp-tick" d="M16 18.5l5 5 9-10" />
+			<text x="40" y="24">Compleet</text>
+		</g>
+	</g>
+</svg>

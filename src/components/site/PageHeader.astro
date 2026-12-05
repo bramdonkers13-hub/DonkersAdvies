@@ -1,0 +1,42 @@
+---
+/**
+ * Paginakop voor inhoudspagina's: broodkruimel, h1 links en introductie rechts (zoals Over ons).
+ * Rendert ook de BreadcrumbList-JSON-LD; geef breadcrumbSchema dus niet nogmaals mee via jsonLd.
+ * De slot komt in de rechterkolom onder de introductie (bv. een knop of datum).
+ */
+import { breadcrumbSchema, type BreadcrumbItem } from '../../lib/schema';
+import '../../styles/page.css';
+
+interface Props {
+	breadcrumbs: BreadcrumbItem[];
+	title: string;
+	lead?: string;
+	/** Kleine regel onder de introductie, bv. "Laatst bijgewerkt: …". */
+	meta?: string;
+}
+
+const { breadcrumbs, title, lead, meta } = Astro.props;
+---
+
+<section class="pg-head" aria-labelledby="page-title">
+	<div class="wrap">
+		<nav class="pg-crumbs m-text-2" aria-label="Broodkruimel">
+			{breadcrumbs.map((item, i) => (
+				<>
+					{i > 0 && <span aria-hidden="true">/</span>}
+					{i === breadcrumbs.length - 1 ? <span aria-current="page">{item.name}</span> : <a class="m-link" href={item.path}>{item.name}</a>}
+				</>
+			))}
+		</nav>
+		<div class="pg-head__grid">
+			<h1 id="page-title" class="m-text-3 pg-head__title" data-8b-motion="brake">{title}</h1>
+			<div class="pg-head__aside">
+				{lead && <p class="m-text">{lead}</p>}
+				{meta && <p class="m-text-2 pg-head__meta">{meta}</p>}
+				<slot />
+			</div>
+		</div>
+	</div>
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema(breadcrumbs))} />

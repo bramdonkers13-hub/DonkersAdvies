@@ -1,0 +1,79 @@
+---
+/** Tekening bij "Wat is een BOPA?": perceel met bouwvlak, plan erbuiten, de afweging, vergund. Standen: .is-2/.is-3/.is-4 op de figuur. */
+const factors = [
+	{ label: 'Buren', x: 24, y: 196, w: 108, lx: 132, ly: 212 },
+	{ label: 'Geluid', x: 24, y: 40, w: 112, lx: 136, ly: 56 },
+	{ label: 'Landschap', x: 470, y: 40, w: 146, lx: 470, ly: 56 },
+	{ label: 'Natuur', x: 470, y: 168, w: 112, lx: 470, ly: 184 },
+	{ label: 'Verkeer', x: 470, y: 392, w: 120, lx: 470, ly: 408 },
+];
+const plan = { x: 236, y: 104, w: 112, h: 84, cx: 292, cy: 146 };
+---
+
+<svg viewBox="0 0 640 520" role="img" aria-labelledby="bopa-drawing-title">
+	<title id="bopa-drawing-title">Tekening van een perceel met een bouwvlak en een woning. Een nieuw gebouw achter op het erf valt buiten het bouwvlak. De gemeente weegt buren, geluid, landschap, natuur en verkeer af en verleent daarna de vergunning.</title>
+	<defs>
+		<pattern id="bopa-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+			<rect width="10" height="10" class="bx-hatch-bg" />
+			<line x1="0" y1="0" x2="0" y2="10" class="bx-hatch-line" />
+		</pattern>
+	</defs>
+
+	<rect class="bx-bg" width="640" height="520" rx="6" />
+	<rect class="bx-road" x="0" y="448" width="640" height="72" />
+	<line class="bx-road-line" x1="0" y1="484" x2="640" y2="484" />
+
+	<rect class="bx-lot" x="16" y="24" width="160" height="408" rx="3" />
+	<rect class="bx-lot" x="464" y="24" width="160" height="408" rx="3" />
+	<rect class="bx-lot bx-lot--own" x="192" y="24" width="256" height="408" rx="3" />
+	<text class="bx-small" x="204" y="48">Uw perceel</text>
+
+	<rect class="bx-house-n" x="56" y="300" width="84" height="64" rx="2" />
+	<rect class="bx-house-n" x="500" y="290" width="90" height="70" rx="2" />
+	<g class="bx-trees">
+		<circle cx="60" cy="86" r="22" /><circle cx="118" cy="140" r="16" /><circle cx="404" cy="82" r="20" />
+		<circle cx="424" cy="132" r="14" /><circle cx="212" cy="228" r="12" /><circle cx="584" cy="84" r="18" />
+		<circle cx="520" cy="236" r="14" /><circle cx="100" cy="404" r="12" />
+	</g>
+
+	<rect class="bx-drive" x="308" y="360" width="24" height="88" />
+	<rect class="bx-zone" x="222" y="250" width="196" height="150" rx="2" />
+	<text class="bx-small bx-zone-label" x="232" y="272">Bouwvlak</text>
+	<rect class="bx-house" x="270" y="296" width="100" height="64" rx="2" />
+	<line class="bx-ridge" x1="270" y1="328" x2="370" y2="328" />
+
+	<g class="bx-s3 bx-ring-g">
+		<circle class="bx-ring" cx={plan.cx} cy={plan.cy} r="74" />
+		{factors.map((f) => <line class="bx-link" x1={plan.cx} y1={plan.cy} x2={f.lx} y2={f.ly} />)}
+	</g>
+
+	<g class="bx-s2 bx-plan">
+		<rect class="bx-plan-shape" fill="url(#bopa-hatch)" x={plan.x} y={plan.y} width={plan.w} height={plan.h} rx="2" />
+		<rect class="bx-plan-fill" x={plan.x} y={plan.y} width={plan.w} height={plan.h} rx="2" />
+	</g>
+	<g class="bx-s2 bx-tag">
+		<rect x={plan.x} y="68" width="92" height="28" rx="4" />
+		<text x={plan.x + 12} y="87">Uw plan</text>
+	</g>
+	<g class="bx-s2 bx-hide4 bx-warn">
+		<rect x={plan.x} y="200" width="206" height="28" rx="4" />
+		<text x={plan.x + 12} y="219">Valt buiten het bouwvlak</text>
+	</g>
+
+	{factors.map((f, i) => (
+		<g class="bx-s3 bx-factor" style={`--i: ${i}`}>
+			<rect x={f.x} y={f.y} width={f.w} height="32" rx="4" />
+			<circle class="bx-dot" cx={f.x + 18} cy={f.y + 16} r="8" />
+			<path class="bx-tick" d={`M${f.x + 14} ${f.y + 16.5}l3 3 5.5-6`} />
+			<text x={f.x + 34} y={f.y + 21}>{f.label}</text>
+		</g>
+	))}
+
+	<g class="bx-s4 bx-stamp">
+		<g transform="translate(300 200) rotate(-5)">
+			<rect width="132" height="36" rx="4" />
+			<path class="bx-stamp-tick" d="M16 18.5l5 5 9-10" />
+			<text x="40" y="24">Vergund</text>
+		</g>
+	</g>
+</svg>

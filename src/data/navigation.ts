@@ -1,27 +1,41 @@
 /**
- * Single source of truth for the main menu. Add a menu item here and it
- * appears in the header nav automatically — the "Diensten" dropdown itself
- * is generated from data/services.ts.
+ * Eén bron voor de menu's van de site: het hoofdmenu (SiteNav), het uitklapmenu
+ * "Diensten" en de twee footerkolommen (SiteFooter). siteServices voedt ook de
+ * OfferCatalog in professionalServiceSchema (lib/schema.ts).
  */
-export const dienstenDropdownHref = '/#diensten';
+type NavLink = { label: string; href: string; /** Opent het dienstenpaneel in plaats van te linken. */ dropdown?: boolean };
 
-export const primaryNav: { label: string; href: string }[] = [
-	{ label: 'Over Donkers Advies', href: '/#about' },
+/** Hoofdmenu (SiteNav). De contactknop staat los, omdat
+ * een pagina met een eigen contactsectie naar #contact op dezelfde pagina linkt. */
+export const siteNav: NavLink[] = [
+	{ label: 'Diensten', href: '/#diensten', dropdown: true },
+	{ label: 'Werkwijze', href: '/#werkwijze' },
+	{ label: 'Over ons', href: '/over-ons/' },
 	{ label: 'Blog', href: '/blog/' },
+	{ label: 'Vragen', href: '/#faq' },
 ];
 
-export const navCta = { label: 'Contact', href: '/#contact' };
+/** De vijf dienstpagina's in het uitklapmenu onder "Diensten" (en in het mobiele menu). */
+export const siteServices: NavLink[] = [
+	{ label: 'Principeverzoek', href: '/principeverzoek/' },
+	{ label: 'Omgevingsplanactiviteit (OPA)', href: '/omgevingsplanactiviteit/' },
+	{ label: 'Buitenplanse omgevingsplanactiviteit (BOPA)', href: '/buitenplanse-omgevingsplanactiviteit/' },
+	{ label: 'Omgevingsplan wijzigen', href: '/wijziging-omgevingsplan/' },
+	{ label: 'Ruimtelijke onderbouwing', href: '/ruimtelijke-onderbouwing/' },
+];
 
-export const footerNav: { label: string; href: string }[] = [
-	{ label: 'Blog', href: '/blog/' },
-	{ label: 'Over ons', href: '/#about' },
+/** Footer: eerste kolom (navigatie). */
+export const siteFooterNav: NavLink[] = [
+	{ label: 'Diensten', href: '/#diensten' },
 	{ label: 'Werkwijze', href: '/#werkwijze' },
-	{ label: 'Waarom Donkers', href: '/#waarom' },
+	{ label: 'Over ons', href: '/over-ons/' },
 	{ label: 'Veelgestelde vragen', href: '/#faq' },
 	{ label: 'Contact', href: '/#contact' },
 ];
 
-export const footerLegalNav: { label: string; href: string }[] = [
+/** Footer: tweede kolom, na e-mail en telefoon. */
+export const siteFooterMore: NavLink[] = [
+	{ label: 'Blog', href: '/blog/' },
 	{ label: 'Privacyverklaring', href: '/privacy/' },
 	{ label: 'Cookieverklaring', href: '/cookies/' },
 ];

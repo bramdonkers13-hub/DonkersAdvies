@@ -1,0 +1,26 @@
+---
+/** Tekstblok: kop (h2 met id) links, lopende tekst rechts. De slot is gewone HTML en krijgt de .prose-opmaak. */
+import '../../../styles/page.css';
+import '../../../styles/service.css';
+
+interface Props {
+	id: string;
+	title: string;
+	/** Korte toelichting onder de kop. */
+	intro?: string;
+	/** Dunne lijn boven het blok, voor opeenvolgende blokken. */
+	line?: boolean;
+}
+
+const { id, title, intro, line = true } = Astro.props;
+---
+
+<section class:list={['sv-block', { 'sv-block--line': line }]} aria-labelledby={id}>
+	<div class="wrap sv-block__grid">
+		<div class="sv-block__head">
+			<h2 id={id} class="m-text-3">{title}</h2>
+			{intro && <p class="m-text-2">{intro}</p>}
+		</div>
+		<div class="prose"><slot /></div>
+	</div>
+</section>

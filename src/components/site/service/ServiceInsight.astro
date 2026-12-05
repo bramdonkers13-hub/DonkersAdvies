@@ -1,0 +1,31 @@
+---
+/** Donkere band met een kop en een aantal genummerde punten (titel en tekst; tekst mag een link bevatten). */
+import '../../../styles/service.css';
+
+interface Props {
+	id: string;
+	title: string;
+	intro: string;
+	points: { title: string; html: string }[];
+}
+
+const { id, title, intro, points } = Astro.props;
+---
+
+<section class="sv-insight" aria-labelledby={id}>
+	<div class="wrap">
+		<div class="sv-insight__head">
+			<h2 id={id} class="m-text-3" data-8b-motion="brake">{title}</h2>
+			<p class="m-text-7">{intro}</p>
+		</div>
+		<ul class="sv-insight__grid" style={`--cols: ${points.length === 4 ? 4 : 3}`} data-8b-items=":scope > .sv-point">
+			{points.map((point, i) => (
+				<li class="sv-point" data-8b-motion="brake">
+					<span class="sv-point__num">{String(i + 1).padStart(2, '0')}</span>
+					<h3 class="m-text-5">{point.title}</h3>
+					<p set:html={point.html} />
+				</li>
+			))}
+		</ul>
+	</div>
+</section>

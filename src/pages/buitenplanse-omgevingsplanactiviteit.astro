@@ -1,453 +1,277 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import PageHero from '../components/PageHero.astro';
-import FeatureGrid from '../components/FeatureGrid.astro';
-import StepList from '../components/StepList.astro';
-import CompareGrid from '../components/CompareGrid.astro';
-import FAQ from '../components/FAQ.astro';
-import CTA from '../components/CTA.astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import ContactSection from '../components/site/ContactSection.astro';
+import ServiceHero from '../components/site/service/ServiceHero.astro';
+import ServiceBlock from '../components/site/service/ServiceBlock.astro';
+import ServiceSituations from '../components/site/service/ServiceSituations.astro';
+import ServiceExplainer from '../components/site/service/ServiceExplainer.astro';
+import BopaDrawing from '../components/site/service/drawings/BopaDrawing.astro';
+import ServiceSteps from '../components/site/service/ServiceSteps.astro';
+import ServiceInsight from '../components/site/service/ServiceInsight.astro';
+import ServicePlanning from '../components/site/service/ServicePlanning.astro';
+import RouteCompare from '../components/site/service/RouteCompare.astro';
+import ServiceFaq from '../components/site/service/ServiceFaq.astro';
+import RelatedPosts from '../components/site/service/RelatedPosts.astro';
+import LegalBasis from '../components/site/service/LegalBasis.astro';
 import { serviceSchema } from '../lib/schema';
-import { business } from '../data/business';
 
-const title = 'BOPA aanvragen: onderbouwing, procedure en kosten';
+import heroImage from '../assets/images/site/extra-woning.jpg';
+import imgBouw from '../assets/images/site/verbouw.jpg';
+import imgAgrarisch from '../assets/images/site/hero-buitengebied.jpg';
+import imgMantelzorg from '../assets/images/blog/mantelzorgwoning-realiseren-header.jpg';
+import imgLeegstand from '../assets/images/site/leegstaand-vastgoed.jpg';
+import imgBedrijf from '../assets/images/site/bedrijf-kassen.jpg';
+import landscape from '../assets/images/site/landscape-buitengebied.jpg';
+
+const path = '/buitenplanse-omgevingsplanactiviteit/';
+const title = 'BOPA aanvragen: procedure en kosten | Donkers Advies';
 const description =
-	'Wijkt uw plan af van het omgevingsplan? Ik stel de ruimtelijke onderbouwing op en begeleid uw BOPA-aanvraag tot het besluit, met kennis van de beoordeling.';
+	'Wijkt uw plan af van het omgevingsplan? Donkers Advies stelt de onderbouwing op en begeleidt uw BOPA-aanvraag tot het besluit. Met procedure, termijnen en kosten.';
 
-const service = serviceSchema({
-	name: 'BOPA aanvragen en ruimtelijke onderbouwing',
-	description:
-		'Opstellen van de ruimtelijke onderbouwing en volledige begeleiding van een BOPA-aanvraag onder de Omgevingswet.',
-	path: '/buitenplanse-omgevingsplanactiviteit/',
-});
-
-const watIkDoeItems = [
-	'Een haalbaarheidsanalyse waarin ik uw plan toets aan het omgevingsplan, het gemeentelijk beleid en de provinciale regels, en u vertel of het kansrijk is voordat u geld uitgeeft aan onderzoeken.',
-	'Advies over de route. Soms volstaat een lichtere procedure of is uw plan zelfs vergunningvrij.',
-	'Waar dat verstandig is eerst een <a href="/principeverzoek/">principeverzoek</a>, zodat u de bereidheid van de gemeente kent voordat u in een volledige onderbouwing investeert.',
-	'De <a href="/ruimtelijke-onderbouwing/">ruimtelijke onderbouwing</a>, met de motivering van de evenwichtige toedeling van functies aan locaties en de coördinatie van de benodigde onderzoeken.',
-	'Indiening via het Omgevingsloket en begeleiding tot het besluit, inclusief de afstemming met de behandelend ambtenaar en de omgevingsdienst.',
+const facts = [
+	{ label: 'Besluit van de gemeente', value: 'Binnen 8 weken, soms 14' },
+	{ label: 'Uitgebreide procedure', value: 'Binnen 6 maanden' },
+	{ label: 'Wat de gemeente toetst', value: 'Past uw plan op deze plek?' },
+	{ label: 'Uw aanspreekpunt', value: 'Eén vaste adviseur' },
 ];
 
-const situatiesItems = [
-	'Een woning toevoegen, in de kern of in het buitengebied',
-	'<a href="/blog/woning-bouwen-buiten-bouwvlak/">Een woning bouwen buiten het bouwvlak</a> of buiten de bebouwingscontour',
-	'Bedrijfsbebouwing uitbreiden boven de oppervlakte die het omgevingsplan toestaat',
-	'<a href="/blog/agrarische-bestemming-wijzigen-naar-wonen/">Een functiewijziging van agrarisch naar wonen</a> of naar een andere functie',
-	'Herbestemming van vrijkomende agrarische bebouwing of een leegstaand pand',
-	'Een woning splitsen of een woning toevoegen binnen een bestaand pand',
-	'Een mantelzorgwoning die niet vergunningvrij is',
-	'Een bed and breakfast, zorgfunctie of recreatieve nevenactiviteit bij een woning of agrarisch bedrijf',
-	'Afwijken van de toegestane bouwhoogte, rooilijn of gebruiksregels',
-];
-
-const waaromItems = [
+const situations = [
 	{
-		title: 'De beoordeling van binnenuit kennen.',
-		descriptionHtml:
-			'Een behandelend ambtenaar leest uw dossier met een vaste set vragen in het hoofd. Wordt de afweging expliciet gemaakt of moet hij die zelf reconstrueren? Is de motivering navolgbaar voor iemand die de locatie niet kent? Zijn de belangen van de buren benoemd of stilzwijgend overgeslagen? Ik schrijf de onderbouwing zo dat die vragen beantwoord zijn voordat ze gesteld worden.',
+		image: imgBouw,
+		alt: 'Nieuwe woning in aanbouw met een graafmachine op het terrein',
+		title: 'Een extra woning bouwen',
+		text: 'Een woning erbij op uw erf, in de kern of in het buitengebied. Ook als die buiten het bouwvlak valt.',
+		href: '/blog/woning-bouwen-buiten-bouwvlak/',
 	},
 	{
-		title: 'De provinciale regels niet vergeten.',
-		descriptionHtml:
-			'Een gemeentelijk ja is niet altijd genoeg. Provinciale regels werken door in de beoordeling van uw aanvraag. In Noord-Brabant gaat het dan bijvoorbeeld om het onderscheid tussen stedelijk en landelijk gebied en om de verplichte investering in kwaliteitsverbetering van het landschap, een kostenpost die vaak wordt onderschat. In Gelderland en Limburg gelden eigen regels. Die toets doe ik vroeg, zodat u niet halverwege voor verrassingen komt te staan.',
+		image: imgAgrarisch,
+		alt: 'Luchtfoto van boerderijen en weilanden in het buitengebied',
+		title: 'Van agrarisch naar wonen',
+		text: 'Een boerderij of agrarisch perceel dat een woonfunctie of een andere functie krijgt.',
+		href: '/blog/agrarische-bestemming-wijzigen-naar-wonen/',
 	},
 	{
-		title: 'Weten wat er na de vergunning gebeurt.',
-		descriptionHtml:
-			'Een verleende vergunning waar een buurman met succes bezwaar tegen maakt, heeft u niets opgeleverd. De onderbouwing moet bestand zijn tegen bezwaar en beroep, en beschermt daarmee ook de vergunning die erop volgt.',
-	},
-];
-
-const werkwijzeSteps = [
-	{
-		number: '01',
-		title: 'Haalbaarheidsanalyse',
-		descriptionHtml:
-			"Ik toets uw plan aan het omgevingsplan, het gemeentelijk beleid en de provinciale regels, en breng kansen en risico's in kaart. U weet daarna of doorgaan verstandig is.",
+		image: imgMantelzorg,
+		alt: 'Houten bijgebouw met rode luiken in een tuin met bomen',
+		title: 'Een mantelzorgwoning',
+		text: 'Dichtbij wonen om voor elkaar te zorgen, in de gevallen waarin dat niet vergunningvrij kan.',
+		href: '/blog/mantelzorgwoning-realiseren/',
 	},
 	{
-		number: '02',
-		title: 'Principeverzoek',
-		descriptionHtml: 'Waar dat zinvol is, verken ik eerst de bereidheid van de gemeente, voordat u in onderzoeken investeert.',
+		image: imgLeegstand,
+		alt: 'Leegstaand bedrijfsgebouw met een bord te koop',
+		title: 'Een nieuwe functie voor een leeg gebouw',
+		text: 'Vrijgekomen agrarische bebouwing of een leegstaand pand dat iets anders wordt, zoals wonen of zorg.',
 	},
 	{
-		number: '03',
-		title: 'Ruimtelijke onderbouwing',
-		descriptionHtml:
-			'Ik stel het document op, motiveer de evenwichtige toedeling van functies aan locaties en coördineer de onderzoeken die uw plan nodig heeft.',
-	},
-	{
-		number: '04',
-		title: 'Indienen en begeleiden',
-		descriptionHtml:
-			'Ik dien de aanvraag namens u in via het Omgevingsloket, houd contact met de behandelaar en begeleid het traject tot het besluit.',
+		image: imgBedrijf,
+		alt: 'Luchtfoto van een glastuinbouwbedrijf met grote kassen',
+		title: 'Uw bedrijf uitbreiden',
+		text: 'Meer bedrijfsbebouwing dan het omgevingsplan toestaat, of een nieuwe activiteit naast uw bedrijf.',
 	},
 ];
 
-const faqItems = [
+const explainer = [
+	{
+		title: 'Het omgevingsplan regelt wat waar mag',
+		html: 'Elke gemeente heeft een omgevingsplan. Daarin staat per perceel wat er mag: wonen, een bedrijf of landbouw. En waar u mag bouwen. Dat heet het bouwvlak: het gestippelde vak op de tekening.',
+	},
+	{
+		title: 'Uw plan valt erbuiten',
+		html: 'Wilt u iets bouwen of iets anders gaan doen dan het plan toestaat? Bijvoorbeeld een woning achter op uw erf, buiten het bouwvlak. Dan past uw plan niet in de regels en kan de gemeente het niet zomaar goedkeuren.',
+	},
+	{
+		title: 'De gemeente mag een uitzondering maken',
+		html: 'Met een BOPA kan de gemeente toch toestemming geven, maar ze hoeft het niet. Eerst weegt ze af of uw plan op deze plek past. Wat merken de buren ervan? Past het in het landschap? Wat betekent het voor verkeer, geluid en natuur? In de wet heet dat een evenwichtige toedeling van functies aan locaties.',
+	},
+	{
+		title: 'Een goede onderbouwing geeft de doorslag',
+		html: 'Ik beantwoord die vragen vooraf, in de ruimtelijke onderbouwing en met de onderzoeken die nodig zijn. Zo kan de gemeente ja zeggen, en blijft dat ja overeind als iemand bezwaar maakt. Wat vergund is, mag er blijvend staan.',
+	},
+];
+
+const steps = [
+	{ title: 'Kans van slagen', html: 'Ik toets uw plan aan de regels van de gemeente en de provincie. U hoort eerlijk of het kansrijk is, en of het lichter kan, voordat u geld uitgeeft aan onderzoeken.' },
+	{ title: 'De gemeente polsen', html: 'Waar dat verstandig is, vraag ik de gemeente eerst met <a href="/principeverzoek/">een principeverzoek</a> of ze wil meewerken.' },
+	{ title: 'De onderbouwing', html: 'Ik schrijf de <a href="/ruimtelijke-onderbouwing/">ruimtelijke onderbouwing</a>: het verhaal waarom uw plan hier past. Onderzoeken die nodig zijn, zoals bodem, geluid of natuur, regel ik.' },
+	{ title: 'De aanvraag', html: 'Ik dien de aanvraag namens u in via het Omgevingsloket, het digitale loket voor vergunningen.' },
+	{ title: 'Tot het besluit', html: 'Ik houd contact met de gemeente en de omgevingsdienst en beantwoord hun vragen, tot het besluit er is.' },
+];
+
+const waarom = [
+	{
+		title: 'Ik ken de andere kant van de tafel',
+		html: 'Ik heb vanuit de gemeentelijke praktijk zelf aanvragen beoordeeld. Ik weet welke vragen een behandelaar stelt en beantwoord ze in uw aanvraag, voordat ze gesteld worden.',
+	},
+	{
+		title: 'Ook de provincie heeft iets te zeggen',
+		html: 'Een ja van de gemeente is niet altijd genoeg. Ik toets vroeg aan de provinciale regels, zoals in Noord-Brabant de verplichte investering in het landschap: een kostenpost die vaak wordt onderschat.',
+	},
+	{
+		title: 'Een vergunning die overeind blijft',
+		html: 'Een vergunning waartegen een buurman met succes bezwaar maakt, levert u niets op. Ik schrijf de onderbouwing zo dat die bezwaar en beroep kan doorstaan.',
+	},
+	{
+		title: 'Eén vast aanspreekpunt',
+		html: 'U heeft het hele traject dezelfde adviseur, die uw plan kent en die u gewoon kunt bellen.',
+	},
+];
+
+const costs = [
+	{ title: 'Leges', tag: 'gemeente', text: 'Wat de gemeente rekent voor de behandeling. Verschilt sterk per gemeente en betaalt u ook als het antwoord nee is.' },
+	{ title: 'Onderzoeken', tag: 'vaak de grootste post', text: 'Rapporten die uw plan nodig heeft, zoals bodem, geluid, natuur of stikstof. Daarom toets ik eerst of uw plan kansrijk is.' },
+	{ title: 'Mijn advies', text: 'De eerste toets, de onderbouwing, de aanvraag en de begeleiding tot het besluit.' },
+	{ title: 'Kostenverhaal', tag: 'soms', text: 'Bouwt u bijvoorbeeld een woning, dan kan de gemeente haar kosten op u verhalen, bij voorkeur via een overeenkomst vooraf.' },
+];
+
+const tips = [
+	{
+		title: 'Een complete aanvraag scheelt tijd',
+		html: 'Ontbreekt er iets, dan staat de beslistermijn stil tot u het aanvult. Daarom besteed ik veel aandacht aan een aanvraag die bij indiening compleet is.',
+	},
+	{
+		title: 'Soms adviseert de gemeenteraad mee',
+		html: 'Bij sommige plannen, vaak woningbouw, geeft de gemeenteraad eerst een bindend advies. Uw aanvraag moet dan langs een raadsvergadering. Ik zoek dat aan het begin uit, zodat die datum in de planning zit.',
+	},
+];
+
+const faq = [
 	{
 		question: 'Kan de gemeente een BOPA weigeren?',
-		answerHtml:
-			'<p>Ja. Het verlenen van een BOPA is een bevoegdheid, geen plicht. Meent de gemeente dat uw plan niet leidt tot een evenwichtige toedeling van functies aan locaties, of dat het niet past binnen gemeentelijk of provinciaal beleid, dan kan zij weigeren. Een sterke onderbouwing en goede afstemming vooraf vergroten uw kans aanzienlijk, maar geven geen garantie. Wie u anders vertelt, overdrijft.</p>',
-		answerText:
-			'Ja. Het verlenen van een BOPA is een bevoegdheid, geen plicht. Meent de gemeente dat uw plan niet leidt tot een evenwichtige toedeling van functies aan locaties, of dat het niet past binnen gemeentelijk of provinciaal beleid, dan kan zij weigeren. Een sterke onderbouwing en goede afstemming vooraf vergroten uw kans aanzienlijk, maar geven geen garantie.',
+		answer: '<p>Ja. De gemeente mag een BOPA verlenen, maar is daar niet toe verplicht. Vindt ze dat uw plan niet op de plek past, of past het niet in het beleid van de gemeente of de provincie, dan kan ze weigeren. Een sterke onderbouwing en goed overleg vooraf vergroten uw kans aanzienlijk, maar een garantie bestaat niet.</p>',
 	},
 	{
 		question: 'Is een principeverzoek verplicht voor een BOPA?',
-		answerHtml:
-			'<p>Nee, wettelijk niet. Bij een BOPA raad ik het wel sterk aan. Een volledige onderbouwing en de bijbehorende onderzoeken kosten aanzienlijk geld, en een negatieve reactie in een vroeg stadium bespaart u die kosten. Hoe u dat aanpakt, leest u bij <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>.</p>',
-		answerText:
-			'Nee, wettelijk niet. Bij een BOPA raad ik het wel sterk aan. Een volledige onderbouwing en de bijbehorende onderzoeken kosten aanzienlijk geld, en een negatieve reactie in een vroeg stadium bespaart u die kosten.',
-	},
-	{
-		question: 'Moet ik participatie organiseren voor een BOPA?',
-		answerHtml:
-			'<p>Bij de aanvraag moet u melden of en hoe u de omgeving heeft betrokken; dat aanvraagvereiste staat in artikel 7.4 van de Omgevingsregeling. Daadwerkelijk participeren is alleen verplicht als de gemeenteraad uw type activiteit daarvoor heeft aangewezen. De gemeente mag de vorm van de participatie niet voorschrijven; die keuze is aan u. Los van de verplichting is vroeg contact met de buren verstandig, omdat het de kans op zienswijzen en bezwaren verkleint.</p>',
-		answerText:
-			'Bij de aanvraag moet u melden of en hoe u de omgeving heeft betrokken (artikel 7.4 Omgevingsregeling). Daadwerkelijk participeren is alleen verplicht als de gemeenteraad uw type activiteit daarvoor heeft aangewezen. De gemeente mag de vorm van de participatie niet voorschrijven; die keuze is aan u.',
-	},
-	{
-		question: 'Speelt de gemeenteraad een rol bij een BOPA?',
-		answerHtml:
-			'<p>Dat kan. Valt uw plan onder de gevallen die de raad heeft aangewezen en adviseert hij negatief op gronden die aansluiten bij de beoordelingsregels, dan mag het college de vergunning niet verlenen. De aanwijzingslijst van uw gemeente is openbaar. Wat dit voor uw planning betekent, staat hierboven bij de doorlooptijd.</p>',
-		answerText:
-			'Dat kan. Valt uw plan onder de gevallen die de raad heeft aangewezen en adviseert hij negatief op gronden die aansluiten bij de beoordelingsregels, dan mag het college de vergunning niet verlenen. De aanwijzingslijst van uw gemeente is openbaar.',
-	},
-	{
-		question: 'Wat als mijn BOPA-aanvraag wordt geweigerd?',
-		answerHtml:
-			'<p>U kunt bezwaar maken en daarna beroep instellen bij de bestuursrechter. In de praktijk is het vaak effectiever om eerst met de gemeente in gesprek te gaan over de bezwaren, en te bezien of een aanpassing van het plan tot een positief besluit kan leiden. Welke route verstandig is, hangt af van de reden van de weigering.</p>',
-		answerText:
-			'U kunt bezwaar maken en daarna beroep instellen bij de bestuursrechter. In de praktijk is het vaak effectiever om eerst met de gemeente in gesprek te gaan over de bezwaren, en te bezien of een aanpassing van het plan tot een positief besluit kan leiden.',
-	},
-	{
-		question: 'Krijg ik automatisch een vergunning als de gemeente te laat beslist?',
-		answerHtml:
-			'<p>Nee. Onder de Omgevingswet bestaat de vergunning van rechtswege niet meer. Beslist de gemeente te laat, dan kunt u haar in gebreke stellen en eventueel een dwangsom vorderen, maar toestemming levert dat niet op. Een complete aanvraag bij de eerste indiening is daarom belangrijker dan onder de oude wet.</p>',
-		answerText:
-			'Nee. Onder de Omgevingswet bestaat de vergunning van rechtswege niet meer. Beslist de gemeente te laat, dan kunt u haar in gebreke stellen en eventueel een dwangsom vorderen, maar toestemming levert dat niet op.',
+		answer: '<p>Nee, wettelijk niet. Bij een BOPA raad ik het wel sterk aan. Een volledige onderbouwing met onderzoeken kost veel geld, en een nee in een vroeg stadium bespaart u die kosten. Zie <a href="/principeverzoek/">het principeverzoek</a>.</p>',
 	},
 	{
 		question: 'Waar vraag ik een BOPA aan?',
-		answerHtml:
-			'<p>Via het Omgevingsloket, het digitale loket voor aanvragen onder de Omgevingswet. Zoeken op "BOPA" levert daar overigens niets op: de aanvraag verloopt via de activiteit "afwijken van de regels omgevingsplan". Ik verzorg de volledige aanvraag en dien die namens u in.</p>',
-		answerText:
-			'Via het Omgevingsloket, het digitale loket voor aanvragen onder de Omgevingswet. Zoeken op "BOPA" levert daar niets op: de aanvraag verloopt via de activiteit "afwijken van de regels omgevingsplan". Ik verzorg de volledige aanvraag en dien die namens u in.',
+		answer: '<p>Via het Omgevingsloket, het digitale loket voor aanvragen onder de Omgevingswet. Het woord BOPA komt u daar niet tegen: welke activiteit u kiest, hangt af van uw plan. Ik verzorg de volledige aanvraag en dien die namens u in.</p>',
 	},
+	{
+		question: 'Moet ik mijn buren betrekken bij een BOPA?',
+		answer: '<p>Bij de aanvraag geeft u aan of en hoe u de omgeving heeft betrokken. Dat heet participatie. Het is alleen verplicht als de gemeenteraad dat voor uw soort plan heeft bepaald, en de vorm kiest u zelf. Los daarvan verkleint vroeg contact met de buren de kans op bezwaren.</p>',
+	},
+	{
+		question: 'Speelt de gemeenteraad een rol bij een BOPA?',
+		answer: '<p>Dat kan. De raad kan gevallen aanwijzen waarin hij over een BOPA een bindend advies geeft; woningbouw valt daar vaak onder. Adviseert de raad negatief op gronden die aansluiten bij de beoordelingsregels, dan mag het college de vergunning niet verlenen. De lijst met aangewezen gevallen van uw gemeente is openbaar.</p>',
+	},
+	{
+		question: 'Wat als mijn BOPA-aanvraag wordt geweigerd?',
+		answer: '<p>U kunt bezwaar maken en daarna in beroep gaan bij de rechter. Vaak is het verstandiger om eerst met de gemeente in gesprek te gaan over haar bezwaren en te kijken of een aangepast plan wel kan. Welke route het beste is, hangt af van de reden van de weigering.</p>',
+	},
+	{
+		question: 'Krijg ik automatisch een vergunning als de gemeente te laat beslist?',
+		answer: '<p>Nee. Onder de Omgevingswet bestaat de vergunning van rechtswege niet meer. Beslist de gemeente te laat, dan kunt u haar in gebreke stellen en eventueel een dwangsom vragen, maar een vergunning levert dat niet op. Een complete aanvraag bij de eerste indiening is daarom belangrijk.</p>',
+	},
+	{
+		question: 'Is een BOPA alleen voor tijdelijke situaties?',
+		answer: '<p>Nee, dat is een veelgehoord misverstand. Een vergunde woning of uitbreiding mag er blijvend staan. Het omgevingsplan zelf verandert niet, maar de vergunning blijft gelden. Vroeger heette deze vergunning een afwijkingsvergunning of projectafwijkingsbesluit.</p>',
+	},
+];
+
+const legal: [string, string][] = [
+	['Beoordelingsregel voor een BOPA', 'Artikel 8.0a lid 2 Bkl'],
+	['Doorwerking van regels van Rijk en provincie', 'Artikel 8.0b Bkl; artikel 8.0c Bkl bij een activiteit van provinciaal of nationaal belang'],
+	['Gegevens bij de aanvraag', 'Artikel 7.207b Omgevingsregeling'],
+	['Aangeven of en hoe u de omgeving heeft betrokken', 'Artikel 16.55 lid 6 Ow en artikel 7.4 Omgevingsregeling'],
+	['Gevallen waarin participatie verplicht is', 'Artikel 16.55 lid 7 Ow'],
+	['Bindend advies van de gemeenteraad', 'Artikel 16.15a, onder b, Ow en artikel 4.21 Omgevingsbesluit; reikwijdte in artikel 16.15b Ow'],
+	['Beslistermijn gewone procedure', 'Artikel 16.64 Ow'],
+	['Uitgebreide procedure', 'Artikel 16.65 Ow en artikel 10.24 Omgevingsbesluit'],
+	['Bouwactiviteiten waarvoor kostenverhaal geldt', 'Artikel 8.13 Omgevingsbesluit; overeenkomst over kostenverhaal in artikel 13.13 Ow'],
 ];
 ---
 
-<BaseLayout title={title} description={description} path="/buitenplanse-omgevingsplanactiviteit/" jsonLd={[service]}>
-	<PageHero
-		breadcrumbs={[
-			{ name: 'Home', path: '/' },
-			{ name: 'Diensten', path: '/#diensten' },
-			{ name: 'Buitenplanse omgevingsplanactiviteit (BOPA)', path: '/buitenplanse-omgevingsplanactiviteit/' },
+<SiteLayout
+	title={title}
+	description={description}
+	path={path}
+	contactHref="#contact"
+	jsonLd={[
+		serviceSchema({
+			name: 'BOPA aanvragen en ruimtelijke onderbouwing',
+			alternateName: 'Omgevingsvergunning voor een buitenplanse omgevingsplanactiviteit',
+			description: 'Opstellen van de ruimtelijke onderbouwing en begeleiding van een aanvraag voor een buitenplanse omgevingsplanactiviteit (BOPA) onder de Omgevingswet, tot het besluit.',
+			path,
+		}),
+	]}
+>
+	<ServiceHero
+		name="BOPA"
+		path={path}
+		kind="Buitenplanse omgevingsplanactiviteit (BOPA)"
+		title="Past uw plan niet in de regels? Vraag een BOPA aan."
+		lead="Met een BOPA maakt de gemeente een uitzondering op haar eigen regels, bijvoorbeeld voor een extra woning op uw erf of een nieuwe functie voor een schuur. Of ze dat doet, hangt af van hoe goed uw plan is onderbouwd. Daar zorg ik voor, van de eerste toets tot het besluit."
+		ctaLabel="Bespreek uw plan vrijblijvend"
+		image={heroImage}
+		imageAlt="Houten woning met een zadeldak in een groene tuin"
+		facts={facts}
+	/>
+
+	<ServiceSituations
+		id="herkent-u-dit"
+		title="Herkent u uw plan?"
+		intro="Dit zijn de plannen waarvoor ik het vaakst een BOPA aanvraag. Past uw plan niet in het omgevingsplan, dan kan een BOPA uitkomst bieden."
+		items={situations}
+		askKicker="Of iets anders?"
+		askTitle="Hoger bouwen, een woning splitsen of een bed and breakfast? Vertel mij uw plan."
+	/>
+
+	<ServiceExplainer
+		id="wat-is-een-bopa"
+		title="Wat is een BOPA?"
+		intro="Een BOPA, voluit buitenplanse omgevingsplanactiviteit, is een omgevingsvergunning voor een plan dat niet past in het omgevingsplan. Vroeger heette dat een afwijkingsvergunning. In vier stappen uitgelegd:"
+		steps={explainer}
+		note='Wilt u het precies weten? Lees <a href="/blog/wat-is-een-bopa/">wat een BOPA is en wanneer u er een nodig heeft</a>.'
+	>
+		<BopaDrawing />
+	</ServiceExplainer>
+
+	<ServiceSteps
+		title="Wat ik voor u doe"
+		intro="U vertelt mij wat u wilt. Ik neem het werk uit handen, van de eerste toets tot het besluit. Na elke stap weet u waar u staat, en u beslist of u verder gaat."
+		steps={steps}
+		note="Twijfelt u of uw plan een BOPA nodig heeft? Dat is de eerste vraag die ik beantwoord. Regelmatig blijkt het lichter te kunnen, of is uw plan zelfs vergunningvrij."
+	/>
+
+	<ServiceInsight
+		id="waarom"
+		title="Waarom Donkers Advies?"
+		intro="Of een BOPA wordt verleend, hangt zelden af van het plan alleen. Het zit in hoe het is uitgelegd. Daar maak ik het verschil."
+		points={waarom}
+	/>
+
+	<ServicePlanning
+		id="kosten"
+		title="Wat kost het en hoe lang duurt het?"
+		intro="Dat hangt af van uw plan en uw gemeente. Dit zijn de vaste ijkpunten. Een indicatie voor uw eigen situatie krijgt u vooraf."
+		bars={[
+			{ label: 'Gewone procedure', weeks: 8, extra: 6, value: '8 weken, soms 14', caption: 'De hoofdregel. De gemeente mag één keer met maximaal zes weken verlengen (gestreept).' },
+			{ label: 'Uitgebreide procedure', weeks: 26, value: '6 maanden', caption: 'In de gevallen die de wet aanwijst, als u erom vraagt, of als de gemeente bezwaren verwacht omdat uw plan grote gevolgen kan hebben. Eerst ligt een ontwerpbesluit zes weken ter inzage.' },
 		]}
-		title="Buitenplanse omgevingsplanactiviteit (BOPA) aanvragen"
-		subtitle="Wijkt uw plan af van het omgevingsplan? Dan heeft u een BOPA nodig: een omgevingsvergunning waarmee de gemeente een uitzondering op haar eigen plan maakt. Ik stel de onderbouwing op, dien de aanvraag in en begeleid het traject tot het besluit."
-		showBreadcrumbs={false}
-	>
-		<p class="page-sub" style="margin-top:1rem;">
-			Het verschil tussen een BOPA die wordt verleend en een die strandt, zit zelden in het plan zelf. Het zit in de onderbouwing. Ik heb vanuit de gemeentelijke praktijk aanvragen beoordeeld, dus ik weet waar het college op let, welke vragen een dossier oproept en waar een motivering het in bezwaar niet houdt. Dat verwerk ik vooraf in uw aanvraag.
-		</p>
-		<a href="/#contact" class="btn btn-primary" style="margin-top:1.5rem;">Bespreek uw plan</a>
-		<p style="margin-top: .85rem;"><a href={business.phoneHref} style="color: rgba(255,255,255,.75); text-decoration: underline; text-underline-offset: 2px;">Of bel direct: {business.phoneDisplay}</a></p>
-	</PageHero>
+		scale={26}
+		ticks={[
+			{ at: 0, label: 'Aanvraag' },
+			{ at: 8, label: '8 wkn' },
+			{ at: 14, label: '14 wkn' },
+			{ at: 26, label: '6 mnd' },
+		]}
+		durationNote="De klok loopt pas als uw aanvraag compleet is. Reken daarvoor op tijd voor de voorbereiding: eventueel een principeverzoek, de onderzoeken en de onderbouwing."
+		costs={costs}
+		tips={tips}
+		ctaLabel="Vraag een indicatie voor uw plan"
+	/>
 
-	<section class="sp-section bg-white">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">In het kort</p>
-				<h2>In het kort</h2>
-			</div>
-			<div class="table-wrap" data-fade style="margin-top: 1.5rem;">
-				<table>
-					<tbody>
-						<tr>
-							<td><strong>Wat u krijgt</strong></td>
-							<td>Een haalbaarheidstoets, de ruimtelijke onderbouwing, de aanvraag en begeleiding tot het besluit</td>
-						</tr>
-						<tr>
-							<td><strong>Wanneer u dit nodig heeft</strong></td>
-							<td>Als uw plan afwijkt van het omgevingsplan en u toch een vergunning wilt</td>
-						</tr>
-						<tr>
-							<td><strong>Wat het kost</strong></td>
-							<td>Gemeentelijke leges, onderzoekskosten, advieskosten en soms kostenverhaal</td>
-						</tr>
-						<tr>
-							<td><strong>Hoe lang het duurt</strong></td>
-							<td>
-								Gewone procedure: acht tot veertien weken na een complete aanvraag. Uitgebreide procedure: zes
-								maanden wettelijk, in de praktijk 26 tot 32 weken. De voorbereiding komt daarbovenop
-							</td>
-						</tr>
-						<tr>
-							<td><strong>Eerste stap</strong></td>
-							<td>Een gesprek waarin ik u zeg of uw plan kansrijk is en of het lichter kan</td>
-						</tr>
-					</tbody>
-				</table>
-			</div>
-		</div>
-	</section>
+	<RouteCompare current="bopa" title="Of past een andere route beter?" />
 
-	<section class="sp-section bg-paper">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Aanbod</p>
-				<h2>Wat ik voor u doe bij een BOPA</h2>
-			</div>
-			<ul class="plain-checklist" data-fade style="max-width: 68ch; margin-top: 1.5rem;">
-				{watIkDoeItems.map((item) => <li set:html={item} />)}
-			</ul>
-			<p data-fade style="max-width: 68ch; margin-top: 1.5rem;">U heeft in dat hele traject één aanspreekpunt: mij.</p>
-		</div>
-	</section>
+	<ServiceFaq title="Veelgestelde vragen over de BOPA" intro="Staat uw vraag er niet bij? Neem gerust contact op." items={faq} />
 
-	<section class="sp-section bg-white">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Toepassingsgebied</p>
-				<h2>Wanneer heeft u een BOPA nodig?</h2>
-				<p>Zodra uw plan afwijkt van het omgevingsplan. De situaties die ik het vaakst tegenkom:</p>
-			</div>
-			<ul class="plain-checklist" data-fade style="max-width: 68ch; margin-top: 1.5rem;">
-				{situatiesItems.map((item) => <li set:html={item} />)}
-			</ul>
-			<p data-fade style="max-width: 68ch; margin-top: 1.5rem;">
-				Twijfelt u of uw plan een BOPA vereist? Dat is de eerste vraag die ik beantwoord, en het antwoord is regelmatig
-				dat het lichter kan.
-			</p>
-		</div>
-	</section>
+	<RelatedPosts slugs={['wat-is-een-bopa', 'ruimtelijke-onderbouwing-bopa', 'woning-bouwen-buiten-bouwvlak']} />
 
-	<section class="sp-section bg-paper">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Wat is het</p>
-				<h2>Wat is een BOPA?</h2>
-				<p>
-					Een BOPA, voluit een buitenplanse omgevingsplanactiviteit, is een omgevingsvergunning voor een plan dat
-					afwijkt van het omgevingsplan. De gemeente kan die vergunning verlenen als u aantoont dat uw plan leidt tot
-					een evenwichtige toedeling van functies aan locaties. Dat is het beoordelingscriterium onder de
-					Omgevingswet, vastgelegd in artikel 8.0a lid 2 van het Besluit kwaliteit leefomgeving.
-				</p>
-				<p>
-					In gewone taal: de gemeente moet kunnen uitleggen waarom uw plan op juist deze plek past naast alles wat er
-					al is, en die uitleg moet een bezwaar- of beroepsprocedure kunnen doorstaan. Zij mag afwijken van haar
-					eigen plan, maar zij hoeft niet. Daar zit het verschil met een plan dat binnen de regels past, waar de
-					gemeente moet verlenen zodra u eraan voldoet. Bij een BOPA heeft zij beoordelingsruimte, en daarom bepalen
-					de kwaliteit van uw onderbouwing en de afstemming vooraf een reëel deel van uw kans van slagen.
-				</p>
-				<p>Wilt u meer achtergrond? Lees de uitgebreide uitleg over <a href="/blog/wat-is-een-bopa/">wat een BOPA precies is</a>.</p>
-			</div>
-		</div>
-	</section>
+	<ServiceBlock id="grondslagen" title="De juridische grondslagen" intro="Voor wie het wil nazoeken.">
+		<LegalBasis rows={legal} />
+	</ServiceBlock>
 
-	<section class="sp-section bg-white">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Kerncijfers</p>
-				<h2>Wat kost een BOPA?</h2>
-				<p>De kosten bestaan uit vier posten, en het is verstandig ze los van elkaar te bekijken.</p>
-				<p>
-					<strong>Gemeentelijke leges</strong> betaalt u voor het in behandeling nemen van de aanvraag. Die
-					verschillen sterk per gemeente en hangen meestal af van de bouwsom of het type activiteit. U bent ze
-					verschuldigd ongeacht de uitkomst.
-				</p>
-				<p>
-					<strong>Onderzoekskosten</strong> zijn de kosten van de rapporten die uw plan nodig heeft, bijvoorbeeld
-					bodem, geluid, ecologie of stikstof. Dit is meestal de grootste en de minst voorspelbare post, en precies
-					daarom toets ik eerst de haalbaarheid: het is zonde om deze kosten te maken voor een plan dat er toch niet
-					komt.
-				</p>
-				<p><strong>Advieskosten</strong> zijn mijn werkzaamheden: de analyse, de onderbouwing, de aanvraag en de begeleiding.</p>
-				<p>
-					<strong>Kostenverhaal</strong> komt erbij als uw plan een aangewezen bouwactiviteit betreft, zoals het
-					bouwen van woningen of bedrijfspanden. De gemeente verhaalt dan haar kosten voor de ontwikkeling, bij
-					voorkeur via een overeenkomst die u vooraf sluit. Let erop dat plankosten die onder het kostenverhaal
-					vallen niet ook nog eens via de leges worden gerekend, en vraag de gemeente hoe zij die twee scheidt.
-				</p>
-				<p><a href="/#contact">Vraag een indicatie van doorlooptijd en kosten.</a></p>
-			</div>
-		</div>
-	</section>
-
-	<section class="sp-section bg-paper">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Kerncijfers</p>
-				<h2>Hoe lang duurt een BOPA?</h2>
-				<p>
-					De gewone procedure is de hoofdregel. De gemeente beslist binnen acht weken, met een eenmalige verlenging
-					van maximaal zes weken, dus ten hoogste veertien weken na een complete aanvraag.
-				</p>
-				<p>
-					De uitgebreide procedure geldt alleen in aangewezen gevallen, zoals bepaalde milieubelastende activiteiten,
-					rijksmonumenten en Natura 2000-activiteiten, of wanneer u er zelf om vraagt. De wettelijke beslistermijn is
-					dan zes maanden, met een ontwerpbesluit dat zes weken ter inzage gaat. In de praktijk loopt zo'n traject
-					vaak op tot 26 tot 32 weken.
-				</p>
-				<p>
-					Twee dingen bepalen uw planning meer dan de wettelijke termijn. Het eerste is de volledigheid van uw
-					aanvraag: is die niet compleet, dan pauzeert de termijn totdat u aanvult. Het tweede is het adviesrecht van
-					de gemeenteraad. De raad kan vooraf gevallen aanwijzen waarin hij over een BOPA een bindend advies
-					uitbrengt, en woningbouw valt daar vaak onder. De beslistermijn wordt daar niet door verlengd, terwijl de
-					raad niet wekelijks vergadert. Ik zoek daarom aan het begin uit of uw plan onder dat adviesrecht valt, zodat
-					de raadsvergaderingen in de planning zijn opgenomen en uw aanvraag daar niet op stilvalt.
-				</p>
-			</div>
-		</div>
-	</section>
-
-	<section class="sp-section bg-white">
-		<div class="container">
-			<div data-fade>
-				<p class="label">Aanpak</p>
-				<h2>Waarom de ene BOPA wordt verleend en de andere strandt</h2>
-				<p>Drie dingen maken in de praktijk het verschil, en geen ervan gaat over het plan zelf.</p>
-			</div>
-			<FeatureGrid items={waaromItems} />
-		</div>
-	</section>
-
-	<section class="sp-section bg-sand">
-		<div class="container">
-			<div data-fade>
-				<p class="label">Procedure kiezen</p>
-				<h2>BOPA, OPA of wijziging omgevingsplan?</h2>
-			</div>
-			<CompareGrid
-				items={[
-					{
-						title: 'OPA',
-						descriptionHtml:
-							'Uw plan past binnen het omgevingsplan, maar er is een vergunning voor nodig. De lichtste route: de gemeente toetst alleen aan de planregels en moet verlenen zodra u daaraan voldoet.',
-						linkLabel: 'Zo verloopt een OPA-aanvraag',
-						linkHref: '/omgevingsplanactiviteit/',
-					},
-					{
-						title: 'BOPA',
-						descriptionHtml:
-							'Uw plan wijkt af van het omgevingsplan, als concreet initiatief op uw locatie. Een vergunning op basis van uw aanvraag, met een volledige onderbouwing. Ook geschikt voor permanente ontwikkelingen. Het plan zelf verandert niet.',
-						highlight: true,
-					},
-					{
-						title: 'Wijziging omgevingsplan',
-						descriptionHtml:
-							'De regels zelf moeten veranderen, of er zijn meerdere percelen, eigenaren of fasen bij betrokken. Een aanpassing van het plan die daarna voor iedereen op die locatie geldt. De zwaarste en langste route, en juridisch de meest robuuste.',
-						linkLabel: 'Zo verloopt een wijziging van het omgevingsplan',
-						linkHref: '/wijziging-omgevingsplan/',
-					},
-				]}
-			/>
-			<div class="intro-text" data-fade style="max-width: 68ch; margin-top: 2rem;">
-				<p>
-					Een misverstand dat ik vaak tegenkom: een BOPA zou alleen voor tijdelijke zaken zijn. Dat klopt niet. Een
-					BOPA kan een permanente ontwikkeling mogelijk maken: de vergunde woning of uitbreiding staat er permanent.
-				</p>
-				<p style="margin-top: 1rem;">
-					Weet u niet welke route past? Begin dan met <a href="/principeverzoek/">het principeverzoek</a>. Dat
-					bespaart u de kosten van een volledige onderbouwing zolang de haalbaarheid onzeker is.
-				</p>
-			</div>
-		</div>
-	</section>
-
-	<section class="sp-section bg-forest">
-		<div class="container">
-			<div data-fade>
-				<p class="label">Werkwijze</p>
-				<h2 style="color:var(--white); margin-bottom: 2.5rem;">Zo verloopt uw traject</h2>
-			</div>
-			<StepList items={werkwijzeSteps} variant="vertical" dark />
-		</div>
-	</section>
-
-	<section class="sp-section bg-white">
-		<div class="container">
-			<div data-fade>
-				<p class="label">Veelgestelde vragen</p>
-				<h2>Veelgestelde vragen over de BOPA</h2>
-				<p>
-					Meer achtergrond leest u op de blog: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a> en
-					<a href="/blog/ruimtelijke-onderbouwing-bopa/">hoe u een ruimtelijke onderbouwing opstelt</a>.
-				</p>
-			</div>
-			<FAQ items={faqItems} />
-		</div>
-	</section>
-
-	<section class="sp-section bg-paper">
-		<div class="container">
-			<div class="intro-text" data-fade style="max-width: 68ch;">
-				<p class="label">Naslag</p>
-				<h2>De juridische grondslagen op een rij</h2>
-				<p>Voor wie het wil kunnen nazoeken.</p>
-			</div>
-			<div class="faq-list" data-fade style="max-width: 68ch; margin-top: 1.5rem;">
-				<details class="faq-item">
-					<summary>Bekijk de juridische grondslagen</summary>
-					<div class="faq-body">
-						<div class="table-wrap" style="margin-top: 1rem;">
-							<table>
-								<thead>
-									<tr>
-										<th>Onderwerp</th>
-										<th>Grondslag</th>
-									</tr>
-								</thead>
-								<tbody>
-									<tr>
-										<td>Het beoordelingscriterium voor een BOPA</td>
-										<td>Artikel 8.0a lid 2 Bkl</td>
-									</tr>
-									<tr>
-										<td>Doorwerking van provinciale regels in de beoordeling</td>
-										<td>Artikel 8.0b Bkl, en artikel 8.0c bij een activiteit van provinciaal belang</td>
-									</tr>
-									<tr>
-										<td>De gegevens die u bij uw aanvraag verstrekt</td>
-										<td>Artikel 7.207b lid 2 Omgevingsregeling</td>
-									</tr>
-									<tr>
-										<td>Melden of u aan participatie heeft gedaan</td>
-										<td>Artikel 7.4 Omgevingsregeling</td>
-									</tr>
-									<tr>
-										<td>Aanwijzing door de raad van gevallen met verplichte participatie</td>
-										<td>Artikel 16.55 lid 7 Ow</td>
-									</tr>
-									<tr>
-										<td>Bindend advies van de gemeenteraad</td>
-										<td>Artikel 4.21 Omgevingsbesluit voor de aanwijzing, artikel 16.15b Ow voor de doorwerking</td>
-									</tr>
-									<tr>
-										<td>Wanneer de uitgebreide procedure geldt</td>
-										<td>Artikel 10.24 Omgevingsbesluit en artikel 16.65 Ow</td>
-									</tr>
-									<tr>
-										<td>Bouwactiviteiten waarvoor kostenverhaal geldt</td>
-										<td>Artikel 8.13 Omgevingsbesluit</td>
-									</tr>
-								</tbody>
-							</table>
-						</div>
-					</div>
-				</details>
-			</div>
-		</div>
-	</section>
-
-	<CTA
-		title="Bespreek uw plan"
-		description="Wilt u weten of uw plan kansrijk is, welke route het snelst tot een vergunning leidt en wat u aan doorlooptijd en kosten kunt verwachten? Leg uw plan aan mij voor. U hoort binnen één werkdag wat ik ervan denk, en of een BOPA de route is die bij u past."
-		buttonLabel="Bespreek uw plan"
-		buttonHref="/#contact"
-	>
-		<p style="margin-top: 1rem;">Of bel direct: <a href={business.phoneHref}>{business.phoneDisplay}</a></p>
-		<p style="margin-top: .5rem; font-size: .875rem;">Werkgebied: {business.areaServed.join(', ')}.</p>
-	</CTA>
-</BaseLayout>
+	<ContactSection image={landscape} position="50% 55%" />
+</SiteLayout>

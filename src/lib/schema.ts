@@ -1,5 +1,5 @@
 import { business } from '../data/business';
-import { services } from '../data/services';
+import { siteServices } from '../data/navigation';
 
 /** JSON-LD-builders. Elke pagina verzamelt de schema's die het nodig heeft
  * in een array en rendert die als één <script type="application/ld+json">. */
@@ -39,12 +39,12 @@ export function professionalServiceSchema() {
 		hasOfferCatalog: {
 			'@type': 'OfferCatalog',
 			name: 'Diensten ruimtelijke ordening',
-			itemListElement: services.map((s) => ({
+			itemListElement: siteServices.map((s) => ({
 				'@type': 'Offer',
 				itemOffered: {
 					'@type': 'Service',
-					name: s.title,
-					url: business.url + s.path,
+					name: s.label,
+					url: business.url + s.href,
 				},
 			})),
 		},
@@ -90,12 +90,14 @@ export function faqSchema(items: FaqItem[]) {
 	};
 }
 
-export function serviceSchema(params: { name: string; description: string; path: string }) {
+export function serviceSchema(params: { name: string; description: string; path: string; alternateName?: string }) {
 	return {
 		'@context': 'https://schema.org',
 		'@type': 'Service',
 		name: params.name,
+		...(params.alternateName ? { alternateName: params.alternateName } : {}),
 		description: params.description,
+		url: business.url + params.path,
 		provider: {
 			'@type': 'Organization',
 			name: business.name,
@@ -104,11 +106,11 @@ export function serviceSchema(params: { name: string; description: string; path:
 			identifier: business.kvk,
 		},
 		serviceType: 'Ruimtelijke ordening advies',
-		areaServed: business.areaServed,
+		areaServed: business.areaServed.map((name) => ({ '@type': 'AdministrativeArea', name })),
 	};
 }
 
-export function blogSchema() {
+export function blogSchema(posts: { headline: string; path: string; datePublished: string; dateModified: string }[] = []) {
 	return {
 		'@context': 'https://schema.org',
 		'@type': 'Blog',
@@ -116,6 +118,7 @@ export function blogSchema() {
 		description:
 			'Praktische kennis over BOPA, principeverzoeken, omgevingsvergunningen (OPA) en wijzigingen van het omgevingsplan.',
 		url: business.url + '/blog/',
+		inLanguage: 'nl-NL',
 		publisher: {
 			'@type': 'Organization',
 			name: business.name,
@@ -123,6 +126,17 @@ export function blogSchema() {
 			email: business.email,
 			identifier: business.kvk,
 		},
+		...(posts.length
+			? {
+					blogPost: posts.map((p) => ({
+						'@type': 'BlogPosting',
+						headline: p.headline,
+						url: business.url + p.path,
+						datePublished: p.datePublished,
+						dateModified: p.dateModified,
+					})),
+				}
+			: {}),
 	};
 }
 

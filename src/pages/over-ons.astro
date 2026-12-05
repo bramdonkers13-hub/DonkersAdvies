@@ -1,0 +1,71 @@
+---
+import { Image } from 'astro:assets';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import ContactSection from '../components/site/ContactSection.astro';
+import { organizationSchema, breadcrumbSchema } from '../lib/schema';
+import '../styles/over-ons.css';
+
+import landscape from '../assets/images/site/landscape-buitengebied.jpg';
+import hero from '../assets/images/site/hero-buitengebied.jpg';
+
+const title = 'Over ons | Donkers Advies';
+const description =
+	'Donkers Advies is een ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet, met ervaring binnen de gemeentelijke praktijk. Actief in Noord-Brabant, Gelderland en Limburg.';
+
+/** Vier kerngegevens onder de foto; de translate-waarden horen bij de scene studio-register. */
+const facts = [
+	{ label: 'Specialisme', value: 'Omgevingsplan, ETFAL-toetsing en procedures', from: '90px' },
+	{ label: 'Achtergrond', value: 'Ervaring binnen de gemeentelijke praktijk', from: '150px' },
+	{ label: 'Aanspreekpunt', value: 'Eén adviseur van begin tot eind', from: '70px' },
+	{ label: 'Werkgebied', value: 'Noord-Brabant, Gelderland en Limburg', from: '130px' },
+];
+---
+
+<SiteLayout
+	title={title}
+	description={description}
+	path="/over-ons/"
+	contactHref="#contact"
+	jsonLd={[
+		organizationSchema(),
+		breadcrumbSchema([
+			{ name: 'Home', path: '/' },
+			{ name: 'Over ons', path: '/over-ons/' },
+		]),
+	]}
+>
+	<!-- Over ons: kop en introductie, een brede foto die in kolommen op zijn plek schuift, en vier kerngegevens (scene: studio-register). -->
+	<section id="studio" aria-labelledby="studio-title">
+		<div class="wrap">
+			<div class="st-head">
+				<h1 id="studio-title" class="m-text-3" data-8b-motion="brake">Specialist in ruimtelijke ordening</h1>
+				<div class="st-intro">
+					<p class="m-text">Donkers Advies is een zelfstandig ruimtelijk adviesbureau, gespecialiseerd in de Omgevingswet. Ik begeleid particulieren, ondernemers en projectontwikkelaars bij alle planologische procedures, en u heeft van begin tot eind met mij te maken.</p>
+					<p class="m-text">Dankzij mijn ervaring binnen de gemeentelijke praktijk krijgt u snel inzicht in de planologische mogelijkheden en de kans van slagen van uw initiatief.</p>
+					<a class="m-btn-2" href="#contact"><span class="m-btn-2__streak"></span><span class="m-btn-2__label">Plan een kennismaking</span></a>
+				</div>
+			</div>
+			<figure class="st-room"><Image class="st-room__img" src={landscape} alt="Koeien in een weiland onder een blauwe lucht met stapelwolken" widths={[640, 1200, 1800]} sizes="94vw" /></figure>
+			<ul class="st-team" data-8b-items=":scope > .st-person">
+				{facts.map((fact) => (
+					<li class="st-person" style={`--studio-li-st-person-translate-from-2: ${fact.from}`}><p class="m-text-2">{fact.label}</p><p class="m-text-5">{fact.value}</p></li>
+				))}
+			</ul>
+		</div>
+	</section>
+
+	<ContactSection image={hero} position="50% 60%" />
+
+	<Fragment slot="scripts">
+		<script is:inline>
+			motionKit.scene('studio-register', () => {
+				const make = (tag, attrs, ...children) => { const el = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v); el.append(...children); return el; };
+				const copy = (element, attrs = {}) => { const el = element.cloneNode(false); for (const [k, v] of Object.entries(attrs)) v == null ? el.removeAttribute(k) : el.setAttribute(k, v); return el; };
+				const room = document.querySelector('#studio .st-room');
+				const photo = room.querySelector(':scope > img:nth-of-type(1)');
+				room.append(make('div', { class: 'st-ground', 'aria-hidden': 'true' }));
+				room.append(...Array.from({ length: 4 }, (_, i) => make('div', { class: 'st-col', 'aria-hidden': 'true', style: `clip-path: inset(0% ${75 - 25 * i}% 0% ${25 * i}%)` }, copy(photo, { class: 'st-col__img', alt: '' }))));
+			});
+		</script>
+	</Fragment>
+</SiteLayout>

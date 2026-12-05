@@ -1,0 +1,32 @@
+/* Statuspagina's (404 en bedankt): korte melding met vervolgstappen links, een lijst met verder-links rechts. */
+@layer tokens, base, atoms, layout, sections, scenes;
+
+/* ─── section:status ─── */
+@layer sections {
+  .st { padding: calc(var(--space-2) * .55 + 96px) var(--space-1) var(--space-2); }
+  .st__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: end; min-height: min(62vh, 640px); }
+  .st__text { display: grid; gap: 22px; justify-items: start; align-content: end; }
+  .st__kicker { color: var(--color-5); }
+  .st__title { max-width: 13ch; }
+  .st__lead { max-width: 44ch; color: var(--color-4); }
+  .st__actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 6px; }
+  .st__actions .m-btn { padding: 15px 24px; }
+  .st__direct { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--color-4); }
+
+  .st__more { display: grid; gap: 14px; }
+  .st__more-title { color: var(--color-7); }
+  .st__list { border-top: 1px solid var(--color-3); }
+  .st__list li { border-bottom: 1px solid color-mix(in srgb, var(--color-3) 14%, transparent); }
+  .st__list a { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 17px 0; color: var(--color-3); font-size: 17px; line-height: 1.35; letter-spacing: -0.01em; text-decoration: none; }
+  .st__list a::after { content: "→"; flex: none; color: var(--color-5); transition: transform .3s cubic-bezier(.2, .9, .1, 1); }
+  .st__list a:focus-visible { outline: 2px solid var(--color-3); outline-offset: 4px; }
+  @media (hover: hover) {
+    .st__list a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    .st__list a:hover::after { transform: translateX(5px); }
+  }
+
+  @media (max-width: 860px) {
+    .st__grid { grid-template-columns: 1fr; min-height: 0; align-items: start; }
+  }
+  @media (max-width: 767.98px) { .st { padding-top: 120px; } }
+}

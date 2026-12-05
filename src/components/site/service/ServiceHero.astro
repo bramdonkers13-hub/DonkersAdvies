@@ -1,0 +1,55 @@
+---
+/**
+ * Kop van een dienstpagina: broodkruimel, soort dienst, h1, introductie met knoppen, beeld en een strook kerngegevens.
+ * Rendert ook de BreadcrumbList-JSON-LD (Home > dienst; het anker /#diensten telt daar niet mee).
+ */
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import { business } from '../../../data/business';
+import { breadcrumbSchema } from '../../../lib/schema';
+import '../../../styles/page.css';
+import '../../../styles/service.css';
+
+interface Props {
+	/** Korte naam in de broodkruimel, bv. "Principeverzoek". */
+	name: string;
+	path: string;
+	/** Regel boven de h1, bv. "Eerste verkenning". */
+	kind: string;
+	title: string;
+	lead: string;
+	ctaLabel: string;
+	image: ImageMetadata;
+	imageAlt: string;
+	facts: { label: string; value: string }[];
+}
+
+const { name, path, kind, title, lead, ctaLabel, image, imageAlt, facts } = Astro.props;
+---
+
+<section class="sv-hero" aria-labelledby="page-title">
+	<div class="wrap">
+		<div class="sv-hero__grid">
+			<div class="sv-hero__text">
+				<nav class="pg-crumbs m-text-2" aria-label="Broodkruimel">
+					<a class="m-link" href="/">Home</a><span aria-hidden="true">/</span><a class="m-link" href="/#diensten">Diensten</a><span aria-hidden="true">/</span><span aria-current="page">{name}</span>
+				</nav>
+				<p class="m-text-2 sv-hero__kind">{kind}</p>
+				<h1 id="page-title" class="m-text-3 sv-hero__title" data-8b-motion="brake">{title}</h1>
+				<p class="sv-hero__lead">{lead}</p>
+				<div class="sv-hero__actions">
+					<a class="m-btn" href="#contact"><span class="m-btn__label">{ctaLabel}</span><svg class="m-btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path></svg></a>
+					<a class="m-link" href={business.phoneHref}>Of bel {business.phoneDisplay}</a>
+				</div>
+			</div>
+			<figure class="sv-hero__shot"><Image src={image} alt={imageAlt} width={1200} widths={[480, 800, 1200]} sizes="(max-width: 900px) 92vw, 44vw" loading="eager" fetchpriority="high" /></figure>
+		</div>
+		<dl class="sv-facts" style={`--n: ${facts.length}`}>
+			{facts.map((fact) => (
+				<div class="sv-fact"><dt class="m-text-2">{fact.label}</dt><dd class="m-text-5">{fact.value}</dd></div>
+			))}
+		</dl>
+	</div>
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema([{ name: 'Home', path: '/' }, { name, path }]))} />

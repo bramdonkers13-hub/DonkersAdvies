@@ -1,0 +1,27 @@
+---
+import { Image } from 'astro:assets';
+import logoWit from '../../assets/images/site/logo-wit.png';
+import { business } from '../../data/business';
+import { siteFooterNav, siteFooterMore } from '../../data/navigation';
+
+const year = new Date().getFullYear();
+---
+
+<!-- Footer: logo, links en de juridische regel. -->
+<footer id="footer">
+	<div class="wrap">
+		<div class="ft-top">
+			<div class="ft-brand"><Image class="ft-logo" src={logoWit} alt={business.name} widths={[400, 640]} sizes="190px" /></div>
+			<ul class="ft-list" data-8b-items=":scope > li">
+				{siteFooterNav.map((item) => <li><a class="m-link" href={item.href}>{item.label}</a></li>)}
+			</ul>
+			<ul class="ft-list" data-8b-items=":scope > li">
+				<li><a class="m-link" href={`mailto:${business.email}`}>{business.email}</a></li>
+				<li><a class="m-link" href={`tel:${business.phoneIntl}`}>{business.phoneDisplay}</a></li>
+				{siteFooterMore.map((item) => <li><a class="m-link" href={item.href}>{item.label}</a></li>)}
+				<li><button class="m-link ft-consent" type="button" data-open-consent>Cookie-instellingen</button></li>
+			</ul>
+		</div>
+		<div class="ft-legal"><p class="m-text-7">© {year} {business.name}</p><p class="m-text-7">KvK {business.kvk}</p></div>
+	</div>
+</footer>

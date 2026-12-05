@@ -1,77 +1,103 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import PageHero from '../components/PageHero.astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import PageHeader from '../components/site/PageHeader.astro';
+import Prose from '../components/site/Prose.astro';
 import { business } from '../data/business';
 ---
 
-<BaseLayout
+<SiteLayout
 	title="Cookieverklaring | Donkers Advies"
-	description="Donkers Advies plaatst geen cookies. Lees hoe wij met cookieloze technieken (Vercel Web Analytics en Speed Insights) omgaan met websitebezoek."
+	description="Donkers Advies plaatst alleen cookies van Google Analytics, en uitsluitend met uw toestemming. Lees welke cookies dat zijn en hoe u uw keuze wijzigt."
 	path="/cookies/"
 >
-	<PageHero
+	<PageHeader
 		breadcrumbs={[
 			{ name: 'Home', path: '/' },
 			{ name: 'Cookieverklaring', path: '/cookies/' },
 		]}
 		title="Cookieverklaring"
-		subtitle="Donkers Advies plaatst geen cookies. Hieronder leest u hoe wij websitebezoek meten zonder cookies te gebruiken."
+		lead="Donkers Advies plaatst alleen cookies als u daar toestemming voor geeft. Hieronder leest u welke cookies dat zijn en hoe u uw keuze wijzigt."
+		meta="Laatst bijgewerkt: 4 december 2026"
 	/>
 
-	<section class="sp-section bg-white">
-		<div class="container">
-			<div class="legal-content" data-fade>
-				<p class="legal-meta">Laatst bijgewerkt: 19 juli 2026</p>
+	<Prose>
+		<p>
+			Een cookie is een klein tekstbestand dat bij een bezoek aan een website op uw computer, tablet of
+			smartphone kan worden opgeslagen, bijvoorbeeld om voorkeuren te onthouden of websitebezoek te meten.
+		</p>
 
-				<p>
-					Een cookie is een klein tekstbestand dat bij een bezoek aan een website op uw computer, tablet of
-					smartphone kan worden opgeslagen, bijvoorbeeld om voorkeuren te onthouden of websitebezoek te meten.
-				</p>
-
-				<div class="cookie-note">
-					<strong>Donkers Advies plaatst op dit moment geen cookies</strong> op www.donkersadvies.nl. Voor het
-					meten van websitebezoek en -prestaties gebruiken wij uitsluitend cookieloze technieken, zoals
-					hieronder beschreven.
-				</div>
-
-				<h2 id="statistieken">Vercel Web Analytics en Speed Insights</h2>
-				<p>
-					Om te zien hoeveel bezoekers de website heeft en hoe snel pagina's laden, gebruikt Donkers Advies
-					<strong>Vercel Web Analytics</strong> en <strong>Vercel Speed Insights</strong>. Beide diensten zijn
-					ontworpen om cookieloos en privacyvriendelijk te zijn: er wordt geen cookie of vergelijkbare
-					identifier op uw apparaat geplaatst en bezoekers worden niet individueel gevolgd, ook niet over
-					meerdere bezoeken heen. Wij ontvangen uitsluitend geaggregeerde, niet tot een individu herleidbare
-					statistieken.
-				</p>
-
-				<h2 id="search-console">Google Search Console</h2>
-				<p>
-					Donkers Advies gebruikt Google Search Console om de vindbaarheid van de website in Google te
-					monitoren. Search Console plaatst geen cookies via onze website en verzamelt geen gegevens van
-					individuele bezoekers rechtstreeks via donkersadvies.nl; het toont uitsluitend geaggregeerde
-					zoekstatistieken die Google al vastlegt op basis van interacties met de Google-zoekresultaten zelf.
-				</p>
-
-				<h2 id="toekomst">Wijzigingen in de toekomst</h2>
-				<p>
-					Mocht Donkers Advies in de toekomst alsnog cookies gaan gebruiken (bijvoorbeeld voor
-					marketingdoeleinden), dan wordt deze cookieverklaring bijgewerkt en wordt daar — waar wettelijk
-					vereist — vooraf toestemming voor gevraagd.
-				</p>
-
-				<h2 id="browserinstellingen">Cookies beheren via uw browser</h2>
-				<p>
-					Ook al plaatst Donkers Advies zelf geen cookies, u kunt via de instellingen van uw browser altijd
-					zelf bepalen of en welke cookies van andere websites worden geaccepteerd, en eerder geplaatste
-					cookies verwijderen.
-				</p>
-
-				<h2 id="meer-informatie">Meer informatie</h2>
-				<p>
-					Meer over hoe wij omgaan met persoonsgegevens leest u in onze <a href="/privacy/">privacyverklaring</a>.
-					Heeft u vragen over deze cookieverklaring? Neem contact op via <a href={`mailto:${business.email}`}>{business.email}</a>.
-				</p>
-			</div>
+		<div class="note">
+			<strong>Donkers Advies plaatst alleen cookies van Google Analytics, en uitsluitend met uw
+			toestemming.</strong> Bij uw eerste bezoek vraagt een cookiemelding of u daarmee akkoord gaat. Weigert
+			u, of maakt u geen keuze, dan worden er geen cookies geplaatst en worden er geen gegevens naar Google
+			gestuurd.
 		</div>
-	</section>
-</BaseLayout>
+
+		<h2 id="google-analytics">Google Analytics (alleen met uw toestemming)</h2>
+		<p>
+			Met Google Analytics zie ik hoe bezoekers de website gebruiken: welke pagina's worden bekeken, via
+			welke weg bezoekers binnenkomen en welke pagina's leiden tot een contactaanvraag. Ik heb Google
+			Analytics privacyvriendelijk ingesteld: het delen van gegevens met Google staat uit, Google Signals en
+			advertentiefuncties staan uit en gegevens worden na maximaal 14 maanden verwijderd. Meer hierover leest
+			u in de <a href="/privacy/#statistieken">privacyverklaring</a>.
+		</p>
+		<p>Als u toestemming geeft, plaatst Google Analytics de volgende cookies:</p>
+		<ul>
+			<li><strong>_ga:</strong> onderscheidt bezoekers van elkaar, zodat ik kan zien hoeveel verschillende bezoekers de website heeft. Bewaartermijn: 2 jaar.</li>
+			<li><strong>_ga_0L6D60YGXX:</strong> houdt bij welke pagina's u tijdens een bezoek bekijkt. Bewaartermijn: 2 jaar.</li>
+		</ul>
+		<p>Aanbieder: Google Ireland Limited. Met Google heb ik een verwerkersovereenkomst gesloten.</p>
+
+		<h2 id="uw-keuze">Uw keuze onthouden</h2>
+		<p>
+			Om te onthouden of u toestemming heeft gegeven of geweigerd, sla ik uw keuze op in de lokale opslag
+			van uw browser (onder de naam <strong>da-consent</strong>). Dit is geen cookie, bevat geen
+			persoonsgegevens en wordt niet naar mij of naar anderen verstuurd. Het zorgt er alleen voor dat de
+			cookiemelding niet bij elk bezoek opnieuw verschijnt. Dit gegeven blijft bewaard tot u het zelf
+			verwijdert via uw browser.
+		</p>
+
+		<h2 id="wijzigen">Uw toestemming wijzigen of intrekken</h2>
+		<p>
+			U kunt uw keuze altijd wijzigen via de knop <strong>Cookie-instellingen</strong> onderaan elke pagina.
+			Trekt u uw toestemming in, dan worden de cookies van Google Analytics verwijderd en worden er geen
+			nieuwe gegevens meer verzameld.
+		</p>
+
+		<h2 id="statistieken">Vercel Web Analytics en Speed Insights (zonder cookies)</h2>
+		<p>
+			Om te zien hoeveel bezoekers de website heeft en hoe snel pagina's laden, gebruikt Donkers Advies
+			ook <strong>Vercel Web Analytics</strong> en <strong>Vercel Speed Insights</strong>. Beide diensten zijn
+			ontworpen om cookieloos en privacyvriendelijk te zijn: er wordt geen cookie of vergelijkbare
+			identifier op uw apparaat geplaatst en bezoekers worden niet individueel gevolgd, ook niet over
+			meerdere bezoeken heen. Ik ontvang uitsluitend geaggregeerde, niet tot een individu herleidbare
+			statistieken.
+		</p>
+
+		<h2 id="search-console">Google Search Console</h2>
+		<p>
+			Donkers Advies gebruikt Google Search Console om de vindbaarheid van de website in Google te
+			monitoren. Search Console plaatst geen cookies via deze website en verzamelt geen gegevens van
+			individuele bezoekers rechtstreeks via donkersadvies.nl; het toont uitsluitend geaggregeerde
+			zoekstatistieken die Google al vastlegt op basis van interacties met de Google-zoekresultaten zelf.
+		</p>
+
+		<h2 id="browserinstellingen">Cookies beheren via uw browser</h2>
+		<p>
+			Daarnaast kunt u via de instellingen van uw browser altijd zelf bepalen of en welke cookies worden
+			geaccepteerd, en eerder geplaatste cookies verwijderen.
+		</p>
+
+		<h2 id="wijzigingen">Wijzigingen in deze cookieverklaring</h2>
+		<p>
+			Gaat Donkers Advies andere cookies gebruiken, dan wordt deze cookieverklaring bijgewerkt en wordt
+			daar, waar wettelijk vereist, vooraf toestemming voor gevraagd.
+		</p>
+
+		<h2 id="meer-informatie">Meer informatie</h2>
+		<p>
+			Meer over hoe ik omga met persoonsgegevens leest u in de <a href="/privacy/">privacyverklaring</a>.
+			Heeft u vragen over deze cookieverklaring? Neem contact op via <a href={`mailto:${business.email}`}>{business.email}</a>.
+		</p>
+	</Prose>
+</SiteLayout>

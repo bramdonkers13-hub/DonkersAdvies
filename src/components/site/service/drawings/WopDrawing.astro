@@ -1,0 +1,80 @@
+---
+/** Tekening bij "Wat is een wijziging van het omgevingsplan?": percelen met functies, een plan over meerdere percelen,
+ * het ontwerp ter inzage met reacties, vastgesteld. Standen: .is-2/.is-3/.is-4. */
+const lots = [
+	{ x: 16, y: 24, w: 200, h: 196, f: 'agr', label: 'Agrarisch' },
+	{ x: 224, y: 24, w: 192, h: 196, f: 'agr', label: 'Agrarisch' },
+	{ x: 424, y: 24, w: 200, h: 196, f: 'won', label: 'Wonen' },
+	{ x: 16, y: 228, w: 200, h: 204, f: 'won', label: 'Wonen' },
+	{ x: 224, y: 228, w: 192, h: 204, f: 'bed', label: 'Bedrijf' },
+	{ x: 424, y: 228, w: 200, h: 204, f: 'agr', label: 'Agrarisch' },
+];
+const homes = [
+	[256, 92], [340, 92], [256, 200], [340, 200], [256, 308], [340, 308],
+];
+const bubbles = [
+	{ x: 40, y: 92 }, { x: 480, y: 120 }, { x: 40, y: 300 }, { x: 480, y: 330 },
+];
+---
+
+<svg viewBox="0 0 640 520" role="img" aria-labelledby="wop-drawing-title">
+	<title id="wop-drawing-title">Tekening van zes percelen met elk een functie: agrarisch, wonen of bedrijf. Een woningbouwplan beslaat twee percelen. Het ontwerp ligt zes weken ter inzage en omwonenden reageren. Daarna stelt de gemeenteraad de nieuwe regels vast.</title>
+	<defs>
+		<pattern id="wop-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+			<rect width="10" height="10" class="bx-hatch-bg" />
+			<line x1="0" y1="0" x2="0" y2="10" class="bx-hatch-line" />
+		</pattern>
+	</defs>
+
+	<rect class="bx-bg" width="640" height="520" rx="6" />
+	<rect class="bx-road" x="0" y="448" width="640" height="72" />
+	<line class="bx-road-line" x1="0" y1="484" x2="640" y2="484" />
+
+	{lots.map((l) => (
+		<g>
+			<rect class={`bx-lot bx-f-${l.f}`} x={l.x} y={l.y} width={l.w} height={l.h} rx="3" />
+			<text class="bx-small bx-f-label" x={l.x + 12} y={l.y + 24}>{l.label}</text>
+		</g>
+	))}
+	<rect class="bx-house-n" x="470" y="70" width="70" height="52" rx="2" />
+	<rect class="bx-house-n" x="56" y="340" width="72" height="54" rx="2" />
+	<rect class="bx-house-n" x="250" y="300" width="110" height="80" rx="2" />
+	<rect class="bx-house-n" x="80" y="110" width="96" height="44" rx="2" />
+	<g class="bx-trees"><circle cx="560" cy="180" r="16" /><circle cx="590" cy="290" r="14" /><circle cx="160" cy="260" r="12" /><circle cx="386" cy="80" r="14" /></g>
+
+	<g class="bx-s2 bx-area">
+		<rect class="bx-plan-shape bx-area-shape" fill="url(#wop-hatch)" x="232" y="34" width="176" height="390" rx="3" />
+		<rect class="bx-plan-fill" x="232" y="34" width="176" height="390" rx="3" />
+		{homes.map(([x, y]) => <rect class="bx-home" x={x} y={y} width="52" height="40" rx="2" />)}
+	</g>
+	<g class="bx-s2 bx-tag">
+		<rect x="244" y="46" width="92" height="28" rx="4" />
+		<text x="256" y="65">Uw plan</text>
+	</g>
+
+	<g class="bx-s3 bx-hide4 bx-doc">
+		<g transform="translate(236 168) rotate(-3)">
+			<rect class="bx-card" width="168" height="112" rx="3" />
+			<text class="bx-doc-title" x="14" y="28">Ontwerp</text>
+			<text class="bx-small" x="14" y="50">6 weken ter inzage</text>
+			<rect class="bx-ln" x="14" y="66" width="132" height="5" rx="2" />
+			<rect class="bx-ln" x="14" y="80" width="112" height="5" rx="2" />
+			<rect class="bx-ln" x="14" y="94" width="124" height="5" rx="2" />
+		</g>
+	</g>
+	{bubbles.map((b, i) => (
+		<g class="bx-s3 bx-hide4 bx-bubble" style={`--i: ${i}`}>
+			<rect x={b.x} y={b.y} width="124" height="40" rx="8" />
+			<path d={`M${b.x + 24} ${b.y + 40} l6 10 8-10`} />
+			<text x={b.x + 14} y={b.y + 26}>Zienswijze</text>
+		</g>
+	))}
+
+	<g class="bx-s4 bx-stamp">
+		<g transform="translate(254 196) rotate(-5)">
+			<rect width="148" height="36" rx="4" />
+			<path class="bx-stamp-tick" d="M16 18.5l5 5 9-10" />
+			<text x="40" y="24">Vastgesteld</text>
+		</g>
+	</g>
+</svg>

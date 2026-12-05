@@ -1,0 +1,41 @@
+---
+/**
+ * Verder lezen: blogartikelen bij deze dienst, in de opgegeven volgorde, als tekstkaarten. Zonder foto, omdat de
+ * blogfoto's deels dezelfde zijn als de beelden op de dienstpagina's. Een onbekende slug breekt de build.
+ */
+import { getEntry } from 'astro:content';
+import '../../../styles/service.css';
+
+interface Props {
+	slugs: string[];
+	title?: string;
+}
+
+const { slugs, title = 'Verder lezen op de blog' } = Astro.props;
+const posts = await Promise.all(
+	slugs.map(async (slug) => {
+		const post = await getEntry('blog', slug);
+		if (!post) throw new Error(`RelatedPosts: onbekend blogartikel "${slug}"`);
+		return post;
+	}),
+);
+---
+
+<section class="sv-related" aria-labelledby="verder-lezen">
+	<div class="wrap">
+		<div class="sv-related__head">
+			<h2 id="verder-lezen" class="m-text-3" data-8b-motion="brake">{title}</h2>
+			<a class="m-link" href="/blog/">Alle artikelen</a>
+		</div>
+		<div class="sv-related__grid">
+			{posts.map((post) => (
+				<article class="sv-post">
+					<p class="m-text-2">{post.data.categoryLabel}</p>
+					<h3 class="m-text-5"><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
+					<p>{post.data.cardExcerpt}</p>
+					<span class="m-text-2 sv-post__more" aria-hidden="true">Lees het artikel</span>
+				</article>
+			))}
+		</div>
+	</div>
+</section>

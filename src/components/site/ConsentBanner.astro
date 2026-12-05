@@ -1,0 +1,31 @@
+---
+/** Cookiemelding voor Google Analytics. De keuze wordt verwerkt door window.daConsent (src/scripts/analytics.js). */
+---
+
+<div id="consent" role="dialog" aria-labelledby="consent-title" aria-describedby="consent-text" hidden>
+	<p id="consent-title" class="m-text ck-title">Cookies</p>
+	<p id="consent-text" class="m-text-2 ck-text">Ik wil graag meten hoe bezoekers deze website gebruiken. Daarvoor gebruik ik Google Analytics, maar alleen als u daar toestemming voor geeft. Lees meer in de <a class="m-link" href="/cookies/">cookieverklaring</a>.</p>
+	<div class="ck-actions"><button class="ck-btn" type="button" data-consent="denied">Weigeren</button><button class="ck-btn ck-btn--yes" type="button" data-consent="granted">Accepteren</button></div>
+</div>
+
+<script is:inline>
+	(() => {
+		const box = document.getElementById('consent');
+		const show = () => { box.hidden = false; box.querySelector('[data-consent="granted"]').focus({ preventScroll: true }); };
+		if (!window.daConsent.get()) box.hidden = false;
+		box.addEventListener('click', (event) => {
+			const choice = event.target.closest('[data-consent]');
+			if (!choice) return;
+			window.daConsent.set(choice.dataset.consent);
+			box.hidden = true;
+		});
+		document.querySelectorAll('[data-open-consent]').forEach((button) => button.addEventListener('click', show));
+		// Wat leidt tot een aanvraag: klikken op e-mail en telefoon (het formulier meldt zichzelf na verzenden).
+		document.addEventListener('click', (event) => {
+			const link = event.target.closest('a[href^="mailto:"], a[href^="tel:"]');
+			if (!link) return;
+			const section = link.closest('section, footer')?.id || 'page';
+			window.daTrack(link.href.startsWith('mailto:') ? 'email_click' : 'phone_click', { link_location: section });
+		});
+	})();
+</script>

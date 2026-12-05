@@ -1,27 +1,41 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { siteServices } from '../data/navigation';
+import '../styles/status.css';
+
+const links = [...siteServices, { label: 'Blog', href: '/blog/' }, { label: 'Over ons', href: '/over-ons/' }];
 ---
 
-<BaseLayout
-	title="Pagina niet gevonden — Donkers Advies"
-	description="Deze pagina bestaat niet (meer). Ga terug naar de homepage of bekijk onze diensten."
+<SiteLayout
+	title="Pagina niet gevonden | Donkers Advies"
+	description="Deze pagina bestaat niet (meer). Ga terug naar de homepage of bekijk de diensten en de blog van Donkers Advies."
 	path="/404/"
 	noindex
 >
-	<section class="section" style="min-height: 60vh; display: flex; align-items: center;">
-		<div class="container" style="text-align: center; max-width: 600px; margin-inline: auto;">
-			<div data-fade>
-				<p class="label" style="text-align:center;">Foutcode 404</p>
-				<h1 style="font-size: clamp(1.8rem, 4vw, 2.8rem); margin-bottom: 1rem;">Pagina niet gevonden</h1>
-				<p style="max-width: 48ch; margin-inline: auto; margin-bottom: 2.5rem;">
-					De pagina die u zoekt bestaat niet of is verplaatst. Ga terug naar de homepage of bekijk onze
-					diensten en blog.
+	<section class="st" aria-labelledby="st-title">
+		<div class="wrap st__grid">
+			<div class="st__text">
+				<p class="m-text-2 st__kicker">Foutcode 404</p>
+				<h1 id="st-title" class="m-text-3 st__title" data-8b-motion="brake">Pagina niet gevonden</h1>
+				<p class="m-text st__lead">
+					De pagina die u zoekt bestaat niet of is verplaatst. Misschien vindt u het via een van de links hiernaast, of
+					begin opnieuw op de homepage.
 				</p>
-				<div class="hero-actions" style="justify-content: center;">
-					<a href="/" class="btn btn-primary">Terug naar de homepage</a>
-					<a href="/blog/" class="btn btn-forest">Bekijk de blog</a>
+				<div class="st__actions">
+					<a class="m-btn" href="/">
+						<span class="m-btn__label">Naar de homepage</span>
+						<svg class="m-btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path></svg>
+					</a>
+					<a class="m-btn-2" href="/#contact"><span class="m-btn-2__streak"></span><span class="m-btn-2__label">Neem contact op</span></a>
 				</div>
 			</div>
+
+			<nav class="st__more" aria-labelledby="st-more-title">
+				<p id="st-more-title" class="m-text-2 st__more-title">Veelbezochte pagina's</p>
+				<ul class="st__list">
+					{links.map((link) => <li><a href={link.href}>{link.label}</a></li>)}
+				</ul>
+			</nav>
 		</div>
 	</section>
-</BaseLayout>
+</SiteLayout>

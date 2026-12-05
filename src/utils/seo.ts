@@ -6,4 +6,6 @@ export function absoluteUrl(path: string, site: URL | undefined): string {
 	return new URL(path, base).toString();
 }
 
-export const defaultOgImage = '/brand_assets/favicon-192x192.png';
+/** Deelafbeelding (1200 × 630) voor pagina's zonder eigen afbeelding. */
+export const defaultOgImage = '/og-image.jpg';
+export const defaultOgImageAlt = 'Logo van Donkers Advies op een luchtfoto van het buitengebied';

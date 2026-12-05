@@ -1,0 +1,22 @@
+---
+/** Naslag: inklapbare tabel met de juridische grondslagen. Alleen gecontroleerde verwijzingen opnemen. */
+import '../../../styles/service.css';
+
+interface Props {
+	rows: [string, string][];
+}
+
+const { rows } = Astro.props;
+---
+
+<div class="sv-legal">
+	<details>
+		<summary>Bekijk de juridische grondslagen<span class="sv-faq__sign" aria-hidden="true"></span></summary>
+		<div class="sv-legal__body">
+			<table>
+				<thead><tr><th>Onderwerp</th><th>Grondslag</th></tr></thead>
+				<tbody>{rows.map(([topic, basis]) => <tr><td>{topic}</td><td>{basis}</td></tr>)}</tbody>
+			</table>
+		</div>
+	</details>
+</div>

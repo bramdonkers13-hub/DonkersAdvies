@@ -1,0 +1,73 @@
+---
+/** Tekening bij "Wat is een principeverzoek?": uw idee, het verzoek naar de gemeente, de toets, het antwoord terug. Standen: .is-2/.is-3/.is-4. */
+const checks = ['Omgevingsplan', 'Beleid gemeente', 'Provincie'];
+---
+
+<svg viewBox="0 0 640 520" role="img" aria-labelledby="principe-drawing-title">
+	<title id="principe-drawing-title">Tekening van een perceel met een idee voor een nieuw gebouw. Een principeverzoek gaat naar het gemeentehuis. De gemeente toetst aan het omgevingsplan, haar beleid en de provincie, en stuurt een antwoord terug: positief, onder voorwaarden.</title>
+	<defs>
+		<pattern id="principe-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+			<rect width="10" height="10" class="bx-hatch-bg" />
+			<line x1="0" y1="0" x2="0" y2="10" class="bx-hatch-line" />
+		</pattern>
+	</defs>
+
+	<rect class="bx-bg" width="640" height="520" rx="6" />
+	<rect class="bx-road" x="0" y="420" width="640" height="100" />
+
+	<rect class="bx-lot bx-lot--own" x="24" y="150" width="240" height="250" rx="3" />
+	<text class="bx-small" x="36" y="174">Uw perceel</text>
+	<g class="bx-trees"><circle cx="232" cy="190" r="16" /><circle cx="56" cy="372" r="13" /><circle cx="236" cy="372" r="11" /></g>
+	<rect class="bx-house" x="56" y="290" width="84" height="56" rx="2" />
+	<line class="bx-ridge" x1="56" y1="318" x2="140" y2="318" />
+	<rect class="bx-plan-shape" fill="url(#principe-hatch)" x="152" y="226" width="80" height="62" rx="2" />
+	<g class="bx-tag">
+		<rect x="140" y="190" width="84" height="28" rx="4" />
+		<text x="152" y="209">Uw idee</text>
+	</g>
+
+	<g class="bx-hall">
+		<rect class="bx-hall-steps" x="396" y="392" width="220" height="12" rx="2" />
+		<rect class="bx-hall-body" x="410" y="246" width="192" height="146" />
+		<path class="bx-hall-roof" d="M400 246 L506 186 L612 246 Z" />
+		{[430, 466, 532, 568].map((x) => <rect class="bx-hall-col" x={x} y="270" width="14" height="110" />)}
+		<rect class="bx-hall-door" x="492" y="318" width="28" height="74" />
+		<text class="bx-small" x="506" y="430" text-anchor="middle">Gemeente</text>
+	</g>
+
+	<g class="bx-s2 bx-hide3 bx-doc">
+		<g transform="translate(278 84) rotate(-4)">
+			<rect class="bx-card" width="104" height="128" rx="3" />
+			<text class="bx-doc-title" x="12" y="26">Principe-</text>
+			<text class="bx-doc-title" x="12" y="44">verzoek</text>
+			<rect class="bx-ln" x="12" y="60" width="80" height="5" rx="2" />
+			<rect class="bx-ln" x="12" y="74" width="66" height="5" rx="2" />
+			<rect class="bx-ln" x="12" y="88" width="76" height="5" rx="2" />
+			<rect class="bx-ln" x="12" y="102" width="52" height="5" rx="2" />
+		</g>
+	</g>
+	<g class="bx-s2 bx-hide3">
+		<path class="bx-arrow" d="M268 246 C 310 274, 352 274, 392 250" />
+		<path class="bx-arrow-head" d="M382 244 l12 5 -9 9" />
+	</g>
+
+	{checks.map((label, i) => (
+		<g class="bx-s3 bx-factor" style={`--i: ${i}`}>
+			<rect x="412" y={36 + i * 46} width="188" height="34" rx="4" />
+			<circle class="bx-dot" cx="432" cy={53 + i * 46} r="8" />
+			<path class="bx-tick" d={`M428 ${53.5 + i * 46}l3 3 5.5-6`} />
+			<text x="450" y={58 + i * 46}>{label}</text>
+		</g>
+	))}
+
+	<g class="bx-s4 bx-reply">
+		<path class="bx-arrow" d="M392 300 C 352 330, 316 330, 290 316" />
+		<path class="bx-arrow-head" d="M300 308 l-11 7 11 6" />
+		<g transform="translate(150 438)">
+			<rect class="bx-card bx-card--ok" width="300" height="56" rx="4" />
+			<path class="bx-stamp-tick" d="M18 29l5 5 9-10" />
+			<text class="bx-reply-title" x="44" y="25">Antwoord van de gemeente</text>
+			<text class="bx-reply-text" x="44" y="44">Positief, onder voorwaarden</text>
+		</g>
+	</g>
+</svg>

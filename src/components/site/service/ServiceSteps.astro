@@ -1,0 +1,49 @@
+---
+/** Werkwijze: genummerde stappen op een crèmekleurige band. De lijn boven de stappen loopt vol als het blok in beeld komt.
+ * `note` is een regel onder de stappen (bv. wat de klant zelf doet), mag een link bevatten. */
+import '../../../styles/service.css';
+
+interface Props {
+	title: string;
+	intro: string;
+	steps: { title: string; html: string }[];
+	note?: string;
+}
+
+const { title, intro, steps, note } = Astro.props;
+---
+
+<section class="sv-steps" aria-labelledby="werkwijze">
+	<div class="wrap">
+		<div class="sv-steps__head">
+			<h2 id="werkwijze" class="m-text-3" data-8b-motion="brake">{title}</h2>
+			<p class="m-text">{intro}</p>
+		</div>
+		<ol class="sv-steps__list" style={`--n: ${steps.length}`}>
+			{steps.map((step, i) => (
+				<li class="sv-step" style={`--i: ${i}`}>
+					<span class="m-badge">{String(i + 1).padStart(2, '0')}</span>
+					<h3 class="m-text-5">{step.title}</h3>
+					<p set:html={step.html} />
+				</li>
+			))}
+		</ol>
+		{note && <p class="sv-steps__note" set:html={note} />}
+	</div>
+</section>
+
+<script>
+	document.querySelectorAll<HTMLElement>('.sv-steps__list').forEach((el) => {
+		if (!('IntersectionObserver' in window) || !matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+		el.classList.add('is-waiting');
+		const io = new IntersectionObserver(
+			([e]) => {
+				if (!e.isIntersecting) return;
+				el.classList.remove('is-waiting');
+				io.disconnect();
+			},
+			{ threshold: 0.3 },
+		);
+		io.observe(el);
+	});
+</script>

@@ -1,0 +1,34 @@
+---
+/**
+ * Lopende tekst met een inhoudsopgave in de linkerkolom. De inhoudsopgave wordt bij het bouwen
+ * gemaakt uit de <h2 id="…"> in de slot, dus zonder JavaScript; koppen zonder id tellen niet mee.
+ */
+import '../../styles/page.css';
+
+interface Props {
+	/** false: geen inhoudsopgave, de tekst staat dan in de rechterkolom. */
+	toc?: boolean;
+}
+
+const { toc = true } = Astro.props;
+const html = await Astro.slots.render('default');
+const items = toc
+	? [...html.matchAll(/<h2\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g)].map(([, id, label]) => ({ id, label: label.replace(/<[^>]+>/g, '').trim() }))
+	: [];
+---
+
+<section class="pg-body">
+	<div class="wrap pg-grid">
+		<nav class="pg-toc" aria-label="Inhoud van deze pagina">
+			{items.length > 0 && (
+				<>
+					<p class="m-text-2 pg-toc__title">Op deze pagina</p>
+					<ol>
+						{items.map((item) => <li><a href={`#${item.id}`} set:html={item.label} /></li>)}
+					</ol>
+				</>
+			)}
+		</nav>
+		<div class="prose" set:html={html} />
+	</div>
+</section>

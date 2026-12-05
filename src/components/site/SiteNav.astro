@@ -1,0 +1,104 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../../assets/images/site/logo.png';
+import logoWit from '../../assets/images/site/logo-wit.png';
+import { business } from '../../data/business';
+import { siteNav, siteServices } from '../../data/navigation';
+
+interface Props {
+	/** false: transparant over de hero tot de bezoeker scrolt (homepage). */
+	solid?: boolean;
+	contactHref?: string;
+}
+
+const { solid = true, contactHref = '/#contact' } = Astro.props;
+const logoHref = Astro.url.pathname === '/' ? '#opening' : '/';
+const current = Astro.url.pathname;
+---
+
+<!-- Navigatie: logo, menu en contactknop; op telefoons opent de Menu-knop een schermvullend menu. -->
+<header id="site-nav" class:list={[{ 'is-solid': solid }]} data-solid={solid ? '' : undefined}>
+	<div class="nav__bar">
+		<a class="nav__logo" href={logoHref} aria-label={`${business.name}, naar de homepage`}>
+			<Image class="nav__logo-dark" src={logo} alt={business.name} widths={[320, 640]} sizes="160px" loading="eager" />
+			<Image class="nav__logo-light" src={logoWit} alt="" widths={[320, 640]} sizes="160px" loading="eager" />
+		</a>
+		<nav class="nav__links" aria-label="Hoofdmenu">
+			{siteNav.map((item) => item.dropdown ? (
+				<div class="nav__drop">
+					<button class="m-link nav__drop-btn" type="button" aria-expanded="false" aria-controls="nav-diensten">{item.label}<svg class="nav__chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"></path></svg></button>
+					<div id="nav-diensten" class="nav__panel">
+						<ul>
+							{siteServices.map((service) => <li><a class="nav__service" href={service.href} aria-current={current === service.href ? 'page' : undefined}>{service.label}</a></li>)}
+						</ul>
+					</div>
+				</div>
+			) : <a class="m-link" href={item.href}>{item.label}</a>)}
+		</nav>
+		<a class="m-btn-2 nav__cta" href={contactHref}><span class="m-btn-2__streak"></span><span class="m-btn-2__label">Neem contact op</span></a>
+		<button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn-2__streak"></span><span class="m-btn-2__label">Menu</span></button>
+	</div>
+	<div id="menu" class="nav__overlay" hidden>
+		<button class="m-btn-2 nav__close" type="button"><span class="m-btn-2__streak"></span><span class="m-btn-2__label">Sluiten</span></button>
+		<nav aria-label="Menu">
+			{siteNav.map((item) => item.dropdown ? (
+				<div class="nav__group">
+					<a href={item.href}>{item.label}</a>
+					<ul class="nav__sub">{siteServices.map((service) => <li><a href={service.href} aria-current={current === service.href ? 'page' : undefined}>{service.label}</a></li>)}</ul>
+				</div>
+			) : <a href={item.href}>{item.label}</a>)}
+			<a href={contactHref}>Contact</a>
+		</nav>
+	</div>
+</header>
+
+<script is:inline>
+	(() => {
+		const nav = document.getElementById('site-nav');
+		const alwaysSolid = nav.hasAttribute('data-solid');
+		let last = scrollY, travel = 0;
+		const update = () => {
+			const y = scrollY, delta = y - last;
+			last = y;
+			nav.classList.toggle('is-solid', alwaysSolid || y > 40);
+			if (delta && Math.sign(delta) !== Math.sign(travel)) travel = 0;
+			travel += delta;
+			if (y < 160 || travel < -16) nav.classList.remove('is-hidden');
+			else if (travel > 16) nav.classList.add('is-hidden');
+		};
+		addEventListener('scroll', update, { passive: true });
+		update();
+		const button = nav.querySelector('.nav__menu');
+		const menu = document.getElementById('menu');
+		const close = menu.querySelector('.nav__close');
+		const setOpen = (open, returnFocus = true) => {
+			menu.hidden = !open;
+			button.setAttribute('aria-expanded', String(open));
+			if (open) { window.motionKit?.wheel?.stop(); close.focus(); }
+			else { window.motionKit?.wheel?.start(); if (returnFocus) button.focus(); }
+		};
+		button.addEventListener('click', () => setOpen(menu.hidden));
+		close.addEventListener('click', () => setOpen(false));
+		menu.addEventListener('click', (event) => { if (event.target.closest('a')) setOpen(false, false); });
+		document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && !menu.hidden) setOpen(false); });
+
+		// Uitklapmenu Diensten: klik of toets op de knop; met een muis ook openen bij aanwijzen.
+		const drop = nav.querySelector('.nav__drop');
+		if (drop) {
+			const toggle = drop.querySelector('.nav__drop-btn');
+			let timer;
+			const setDrop = (open) => { clearTimeout(timer); drop.classList.toggle('is-open', open); toggle.setAttribute('aria-expanded', String(open)); };
+			toggle.addEventListener('click', () => setDrop(!drop.classList.contains('is-open')));
+			if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+				drop.addEventListener('pointerenter', () => setDrop(true));
+				drop.addEventListener('pointerleave', () => { clearTimeout(timer); timer = setTimeout(() => setDrop(false), 220); });
+			}
+			drop.addEventListener('focusout', (event) => { if (!drop.contains(event.relatedTarget)) setDrop(false); });
+			document.addEventListener('click', (event) => { if (!drop.contains(event.target)) setDrop(false); });
+			document.addEventListener('keydown', (event) => {
+				if (event.key === 'Escape' && drop.classList.contains('is-open')) { setDrop(false); toggle.focus(); }
+			});
+			addEventListener('scroll', () => { if (nav.classList.contains('is-hidden')) setDrop(false); }, { passive: true });
+		}
+	})();
+</script>
