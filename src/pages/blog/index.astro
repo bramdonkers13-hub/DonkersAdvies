@@ -1,12 +1,16 @@
 ---
 import { getCollection, getEntry } from 'astro:content';
+import { getImage } from 'astro:assets';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import PageHeader from '../../components/site/PageHeader.astro';
 import ContactSection from '../../components/site/ContactSection.astro';
-import { formatDateNL } from '../../utils/formatDate';
+import { formatDateNL, isoDate } from '../../utils/formatDate';
 import { blogSchema } from '../../lib/schema';
 import landscape from '../../assets/images/site/landscape-buitengebied.jpg';
+import blogOgImage from '../../assets/images/blog-og-city-aerial.webp';
 import '../../styles/blog.css';
+
+const ogImage = await getImage({ src: blogOgImage, width: 1200, height: 630, fit: 'cover' });
 
 const allPosts = (await getCollection('blog')).sort(
 	(a, b) => b.data.publishedDate.valueOf() - a.data.publishedDate.valueOf() || a.data.title.localeCompare(b.data.title, 'nl'),
@@ -24,6 +28,7 @@ const categories = [
 	{ id: 'functiewijziging', label: 'Functiewijziging' },
 	{ id: 'bouwvlak', label: 'Bouwvlak' },
 	{ id: 'mantelzorgwoning', label: 'Mantelzorgwoning' },
+	{ id: 'noord-brabant', label: 'Noord-Brabant' },
 	{ id: 'gelderland', label: 'Gelderland' },
 	{ id: 'gemeenten', label: 'Gemeenten' },
 ];
@@ -34,7 +39,7 @@ const chips = categories.filter((cat) => (counts.get(cat.id) ?? 0) > 0);
 
 /** De vijf basisartikelen, één per dienst, bovenaan het overzicht. */
 const basics = await Promise.all(
-	['principeverzoek-indienen', 'opa-aanvragen', 'wat-is-een-bopa', 'omgevingsplan-wijzigen', 'ruimtelijke-onderbouwing-bopa'].map(async (slug) => {
+	['principeverzoek-indienen', 'opa-aanvragen', 'wat-is-een-bopa', 'bestemmingsplan-wijzigen-omgevingswet', 'ruimtelijke-onderbouwing-bopa'].map(async (slug) => {
 		const post = await getEntry('blog', slug);
 		if (!post) throw new Error(`blog/index: onbekend basisartikel "${slug}"`);
 		return post;
@@ -53,7 +58,6 @@ const searchText = (post: (typeof allPosts)[number]) =>
 		.join(' ')
 		.toLowerCase();
 
-const isoDate = (d: Date) => d.toISOString().slice(0, 10);
 const schema = blogSchema(
 	allPosts.map((post) => ({
 		headline: post.data.title,
@@ -65,10 +69,11 @@ const schema = blogSchema(
 ---
 
 <SiteLayout
-	title="Blog: Omgevingswet en ruimtelijke ordening | Donkers Advies"
-	description="Praktische artikelen over het principeverzoek, de OPA en BOPA, het omgevingsplan en de ruimtelijke onderbouwing. Van Donkers Advies, adviseur Omgevingswet."
+	title="Blog | Ruimtelijke ordening en de Omgevingswet"
+	description="Praktische kennis over BOPA, principeverzoeken, OPA en wijzigingen van het omgevingsplan, geschreven door een adviseur uit de Omgevingswet-praktijk."
 	path="/blog/"
-	ogImage="/images/blog-og-city-aerial.webp"
+	ogImage={ogImage.src}
+	ogImageAlt="Luchtfoto van een Nederlandse stad, bij het blogoverzicht van Donkers Advies"
 	jsonLd={[schema]}
 	contactHref="#contact"
 >
@@ -77,7 +82,7 @@ const schema = blogSchema(
 			{ name: 'Home', path: '/' },
 			{ name: 'Blog', path: '/blog/' },
 		]}
-		title="Blog"
+		title="Kennisbank ruimtelijke ordening en Omgevingswet"
 		lead="Praktische kennis over principeverzoeken, omgevingsvergunningen (OPA en BOPA), het omgevingsplan en de ruimtelijke onderbouwing. Wat de regels zeggen en hoe het in de praktijk loopt."
 	>
 		<form class="bl-search" role="search" action="/blog/" method="get">
@@ -163,20 +168,28 @@ const schema = blogSchema(
 		const basics = document.getElementById('blog-basics');
 		const PER_PAGE = 9;
 
-		const params = new URLSearchParams(location.search);
 		const known = new Set(chips.map((c) => c.dataset.category));
-		const state = {
-			category: known.has(params.get('categorie') ?? '') ? (params.get('categorie') as string) : 'alle',
-			query: (params.get('zoeken') ?? '').trim().toLowerCase(),
-			page: Math.max(1, Number(params.get('pagina')) || 1),
-		};
-		if (search) search.value = params.get('zoeken') ?? '';
+
+		/** Leest filter, zoekterm en pagina uit de URL, zodat een gefilterde weergave deelbaar is. */
+		function stateFromUrl() {
+			const params = new URLSearchParams(location.search);
+			const category = params.get('categorie') ?? '';
+			return {
+				category: known.has(category) ? category : 'alle',
+				query: (params.get('zoeken') ?? '').trim(),
+				page: Math.max(1, Number.parseInt(params.get('pagina') ?? '1', 10) || 1),
+			};
+		}
+
+		let state = stateFromUrl();
+		if (search) search.value = state.query;
 
 		const matches = (card: HTMLElement) =>
 			(state.category === 'alle' || card.dataset.category === state.category) &&
-			(!state.query || (card.dataset.search ?? '').includes(state.query));
+			(!state.query || (card.dataset.search ?? '').includes(state.query.toLowerCase()));
 
-		function render(scroll = false) {
+		/** push: een nieuwe stap in de browsergeschiedenis maken (klik op filter of pagina). */
+		function render({ push = false, scroll = false } = {}) {
 			const filtered = cards.filter(matches);
 			const totalPages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
 			state.page = Math.min(state.page, totalPages);
@@ -193,15 +206,20 @@ const schema = blogSchema(
 				status.textContent = totalPages > 1 ? `${label}, pagina ${state.page} van ${totalPages}` : label;
 			}
 			renderPages(totalPages);
+			writeUrl(push);
+			if (scroll && status) status.scrollIntoView({ behavior: 'smooth', block: 'start' });
+		}
 
+		function writeUrl(push: boolean) {
 			const url = new URL(location.href);
 			const set = (key: string, value: string | null) => (value ? url.searchParams.set(key, value) : url.searchParams.delete(key));
 			set('categorie', state.category === 'alle' ? null : state.category);
-			set('zoeken', search?.value.trim() || null);
+			set('zoeken', state.query || null);
 			set('pagina', state.page > 1 ? String(state.page) : null);
-			history.replaceState(null, '', url.pathname + url.search);
-
-			if (scroll && status) status.scrollIntoView({ behavior: 'smooth', block: 'start' });
+			const next = url.pathname + url.search;
+			if (next === location.pathname + location.search) return;
+			if (push) history.pushState(null, '', next);
+			else history.replaceState(null, '', next);
 		}
 
 		function renderPages(totalPages: number) {
@@ -218,7 +236,7 @@ const schema = blogSchema(
 				if (opts.aria) b.setAttribute('aria-label', opts.aria);
 				b.addEventListener('click', () => {
 					state.page = page;
-					render(true);
+					render({ push: true, scroll: true });
 				});
 				return b;
 			};
@@ -231,7 +249,7 @@ const schema = blogSchema(
 			chip.addEventListener('click', () => {
 				state.category = chip.dataset.category ?? 'alle';
 				state.page = 1;
-				render();
+				render({ push: true });
 			}),
 		);
 
@@ -241,7 +259,7 @@ const schema = blogSchema(
 			search.addEventListener('input', () => {
 				clearTimeout(timer);
 				timer = setTimeout(() => {
-					state.query = search.value.trim().toLowerCase();
+					state.query = search.value.trim();
 					state.page = 1;
 					render();
 				}, 180);
@@ -249,10 +267,15 @@ const schema = blogSchema(
 		}
 
 		reset?.addEventListener('click', () => {
-			state.category = 'alle';
-			state.query = '';
-			state.page = 1;
+			state = { category: 'alle', query: '', page: 1 };
 			if (search) search.value = '';
+			render({ push: true });
+		});
+
+		// Terug- en vooruitknop van de browser laten werken op filter, zoekterm en pagina.
+		window.addEventListener('popstate', () => {
+			state = stateFromUrl();
+			if (search) search.value = state.query;
 			render();
 		});
 

@@ -4,7 +4,8 @@ import { getImage, Image } from 'astro:assets';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import ContactSection from '../../components/site/ContactSection.astro';
 import RelatedPosts from '../../components/site/service/RelatedPosts.astro';
-import { formatDateNL } from '../../utils/formatDate';
+import { formatDateNL, isoDate } from '../../utils/formatDate';
+import { business } from '../../data/business';
 import { absoluteUrl } from '../../utils/seo';
 import { blogPostingSchema, breadcrumbSchema, faqSchema } from '../../lib/schema';
 import landscape from '../../assets/images/site/landscape-buitengebied.jpg';
@@ -25,8 +26,7 @@ const { data } = post;
 const { Content } = await render(post);
 
 const path = `/blog/${post.id}/`;
-const ogImage = await getImage({ src: data.image, width: 1200 });
-const isoDate = (d: Date) => d.toISOString().slice(0, 10);
+const ogImage = await getImage({ src: data.image, width: 1200, height: 630, fit: 'cover' });
 const showUpdated = data.updatedDate.getTime() !== data.publishedDate.getTime();
 
 const breadcrumbs = [
@@ -78,7 +78,7 @@ const ctaHref = data.ctaButtonHref === '/#contact' ? '#contact' : data.ctaButton
 					<p class="m-text-2 bp-hero__kind">{data.categoryLabel}</p>
 					<h1 class="m-text-3 bp-hero__title" data-8b-motion="brake">{data.title}</h1>
 					<p class="m-text-2 bp-hero__meta">
-						<span>Donkers Advies</span>
+						<span>{business.ownerName}</span>
 						<span aria-hidden="true">·</span>
 						<span>Gepubliceerd <time datetime={isoDate(data.publishedDate)}>{formatDateNL(data.publishedDate)}</time></span>
 						{showUpdated && (
@@ -128,12 +128,13 @@ const ctaHref = data.ctaButtonHref === '/#contact' ? '#contact' : data.ctaButton
 					</div>
 
 					<aside class="bp-author" aria-label="Over de auteur">
-						<span class="bp-author__mark" aria-hidden="true">DA</span>
+						<span class="bp-author__mark" aria-hidden="true">BD</span>
 						<div class="bp-author__body">
-							<p class="m-text-5">Donkers Advies</p>
+							<p class="m-text-5">{business.ownerName}</p>
 							<p>
-								Ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet. Donkers Advies begeleidt particulieren, ondernemers en
-								projectontwikkelaars bij principeverzoeken, OPA, BOPA en wijzigingen van het omgevingsplan.
+								{business.ownerJobTitle} en eigenaar van {business.name}, gespecialiseerd in de Omgevingswet. Ik begeleid
+								particulieren, ondernemers en projectontwikkelaars bij principeverzoeken, OPA, BOPA en wijzigingen van het
+								omgevingsplan.
 							</p>
 							<a class="m-link" href="/over-ons/">Meer over Donkers Advies</a>
 						</div>

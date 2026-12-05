@@ -1,6 +1,7 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import ContactSection from '../components/site/ContactSection.astro';
+import WerkgebiedSection from '../components/site/WerkgebiedSection.astro';
 import ServiceHero from '../components/site/service/ServiceHero.astro';
 import ServiceSituations from '../components/site/service/ServiceSituations.astro';
 import ServiceExplainer from '../components/site/service/ServiceExplainer.astro';
@@ -22,7 +23,7 @@ import imgDorp from '../assets/images/blog/principeverzoek-afgewezen-header.jpg'
 import landscape from '../assets/images/site/landscape-buitengebied.jpg';
 
 const path = '/principeverzoek/';
-const title = 'Principeverzoek laten opstellen en indienen | Donkers Advies';
+const title = 'Principeverzoek laten opstellen door een adviseur';
 const description =
 	'Weet vooraf of de gemeente meewerkt aan uw plan. Donkers Advies stelt uw principeverzoek op, dient het in en begeleidt het tot de reactie van de gemeente.';
 
@@ -169,6 +170,8 @@ const faq = [
 	title={title}
 	description={description}
 	path={path}
+	ogImage="/open-graph/principeverzoek.png"
+	ogImageAlt="Principeverzoek opstellen en indienen bij de gemeente, Donkers Advies"
 	contactHref="#contact"
 	jsonLd={[
 		serviceSchema({
@@ -225,7 +228,7 @@ const faq = [
 
 	<ServicePlanning
 		id="kosten"
-		title="Wat kost het en hoe lang duurt het?"
+		title="Hoe lang duurt een principeverzoek en wat kost het?"
 		intro="Een principeverzoek kost een fractie van een volledige aanvraag. Een indicatie voor uw plan krijgt u vooraf."
 		timeTitle="Hoe lang duurt de reactie?"
 		bars={[
@@ -250,6 +253,8 @@ const faq = [
 	<ServiceFaq title="Veelgestelde vragen over het principeverzoek" intro="Staat uw vraag er niet bij? Neem gerust contact op." items={faq} />
 
 	<RelatedPosts slugs={['principeverzoek-indienen', 'principeverzoek-afgewezen', 'wat-is-een-bopa']} />
+
+	<WerkgebiedSection />
 
 	<ContactSection image={landscape} position="50% 55%" />
 </SiteLayout>

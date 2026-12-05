@@ -1,7 +1,7 @@
 ---
-metaTitle: "Wat is een BOPA? Procedure, kosten en wanneer nodig"
+metaTitle: "BOPA-procedure: wat het is, kosten en doorlooptijd"
 title: "Wat is een BOPA? Uitleg, procedure, kosten en wanneer u er een nodig heeft"
-description: "Wat is een BOPA, wanneer heeft u er een nodig en hoe verloopt de procedure? Uitleg over termijnen, kosten en het adviesrecht van de raad door een Omgevingswet-adviseur."
+description: "Een BOPA is de vergunning voor een plan dat afwijkt van het omgevingsplan. Dit legt de procedure, termijnen, kosten en het adviesrecht van de raad uit."
 cardExcerpt: "Wat is een BOPA, wanneer heeft u er een nodig en hoe verloopt de procedure?"
 lead: "Wilt u een woning bouwen buiten het bouwvlak, een leegstaande stal een woonfunctie geven of een bedrijf uitbreiden op een plek die daar niet voor bedoeld is? Dan past uw plan niet binnen het omgevingsplan, en heeft u in de meeste gevallen een BOPA nodig: een omgevingsvergunning voor een buitenplanse omgevingsplanactiviteit. Sinds de Omgevingswet is dit de gangbare route om af te wijken van het omgevingsplan voor een individueel initiatief."
 toc:
@@ -25,13 +25,13 @@ publishedDate: 2026-06-02
 updatedDate: 2026-07-24
 readingTimeMinutes: 13
 wordCount: 2875
-relatedSlugs: ["ruimtelijke-onderbouwing-bopa", "principeverzoek-indienen", "omgevingsplan-wijzigen"]
+relatedSlugs: ["ruimtelijke-onderbouwing-bopa", "principeverzoek-indienen", "bestemmingsplan-wijzigen-omgevingswet"]
 breadcrumbLabel: "Wat is een BOPA?"
 ctaTitle: "Uw BOPA laten voorbereiden"
 ctaDescription: "Donkers Advies beoordeelt uw initiatief, stelt de ruimtelijke onderbouwing op en begeleidt de volledige procedure, van principeverzoek tot vergunning, in Noord-Brabant, Gelderland en Limburg. Dankzij ervaring binnen de gemeentelijke praktijk weet u vroeg waar uw plan sterk staat, of het onder het adviesrecht van de raad valt, en welke route het snelst tot een vergunning leidt."
-ctaButtonLabel: "Neem vrijblijvend contact op"
+ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de afzonderlijke onderdelen: <a href="/blog/ruimtelijke-onderbouwing-bopa/">een ruimtelijke onderbouwing opstellen</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>, <a href="/blog/opa-aanvragen/">een OPA aanvragen</a> en <a href="/blog/omgevingsplan-wijzigen/">het omgevingsplan wijzigen</a>.'
+ctaExtra: 'Meer over de afzonderlijke onderdelen: <a href="/blog/ruimtelijke-onderbouwing-bopa/">een ruimtelijke onderbouwing opstellen</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>, <a href="/blog/opa-aanvragen/">een OPA aanvragen</a> en <a href="/blog/bestemmingsplan-wijzigen-omgevingswet/">het omgevingsplan wijzigen</a>.'
 faq:
   - question: "Wat is het verschil tussen een BOPA en een OPA?"
     answer: "\"OPA\" (omgevingsplanactiviteit) is het overkoepelende begrip en omvat twee varianten. Bij een binnenplanse omgevingsplanactiviteit past uw plan binnen de regels van het omgevingsplan, maar is er een vergunning nodig. Bij een buitenplanse omgevingsplanactiviteit, de BOPA, wijkt uw plan af van het omgevingsplan. Een BOPA is dus een specifieke, zwaardere vorm van een OPA."
@@ -59,7 +59,7 @@ Wettelijke stand: 24 juli 2026.
 
 Een buitenplanse omgevingsplanactiviteit, afgekort BOPA, is een omgevingsvergunning voor een activiteit die in strijd is met het geldende omgevingsplan. Het begrip komt uit de Omgevingswet en is per 1 januari 2024 in de plaats gekomen van de manieren waarop onder de oude Wabo van het bestemmingsplan kon worden afgeweken.
 
-De kern in één zin: omdat uw plan niet binnen de regels van het omgevingsplan past, mag de gemeente de vergunning alleen verlenen als zij kan motiveren dat het toestaan van deze activiteit op deze locatie leidt tot een evenwichtige toedeling van functies aan locaties. Dat is het toetsingscriterium dat "een goede ruimtelijke ordening" heeft vervangen, en het is breder: het omvat naast ruimtelijke effecten ook gezondheid, veiligheid, milieukwaliteit en omgevingskwaliteit.
+De kern in één zin: omdat uw plan niet binnen de regels van het omgevingsplan past, mag de gemeente de vergunning alleen verlenen als zij kan motiveren dat het toestaan van deze activiteit op deze locatie leidt tot een evenwichtige toedeling van functies aan locaties. Dat is het toetsingscriterium (meer daarover in het artikel over [wat ETFAL betekent en hoe u het onderbouwt](/blog/etfal-onderbouwing/)) dat "een goede ruimtelijke ordening" heeft vervangen, en het is breder: het omvat naast ruimtelijke effecten ook gezondheid, veiligheid, milieukwaliteit en omgevingskwaliteit.
 
 Een precisiepunt dat vaak fout gaat, ook op andere adviessites: de grondslag voor de beoordeling van de BOPA is artikel 8.0a lid 2 van het Besluit kwaliteit leefomgeving, aangevuld met de beoordelingsregels in de artikelen 8.0b tot en met 8.0e Bkl. Het criterium wordt ook in artikel 4.2 van de Omgevingswet genoemd, maar dat artikel richt zich tot de gemeente bij het opstellen van het omgevingsplan zelf, niet tot de beoordeling van uw vergunningaanvraag. Voor uw aanvraag is 8.0a lid 2 Bkl de juiste verwijzing.
 
@@ -100,14 +100,14 @@ Voordat u van een BOPA uitgaat, is het de moeite waard om de route te toetsen. E
 <tbody>
 <tr><td>Plan past binnen het omgevingsplan, vergunning vereist</td><td><a href="/blog/opa-aanvragen/">Binnenplanse OPA</a></td><td>Lichte toets, alleen aan de planregels</td></tr>
 <tr><td>Plan wijkt af, individueel initiatief</td><td><strong>BOPA</strong></td><td>Volledige onderbouwing, beleidsruimte college</td></tr>
-<tr><td>Plan is grootschalig, gebiedsgericht of structureel</td><td><a href="/blog/omgevingsplan-wijzigen/">Wijziging omgevingsplan</a></td><td>Vaststelling door de gemeenteraad</td></tr>
+<tr><td>Plan is grootschalig, gebiedsgericht of structureel</td><td><a href="/blog/bestemmingsplan-wijzigen-omgevingswet/">Wijziging omgevingsplan</a></td><td>Vaststelling door de gemeenteraad</td></tr>
 </tbody>
 </table>
 </div>
 
 Twijfelt u welke route op uw situatie van toepassing is? Een [principeverzoek](/blog/principeverzoek-indienen/) geeft daar vooraf duidelijkheid over, zonder dat u meteen de formele procedure hoeft te starten. Het scheelt bovendien onderzoekskosten: pas na de gemeentelijke reactie weet u welke onderzoeken werkelijk nodig zijn.
 
-Let op het tijdelijke deel van het omgevingsplan. Sinds 1 januari 2024 bevat elk omgevingsplan de van rechtswege omgezette bestemmingsplannen en de bruidsschat. Uw plan kan binnen die overgangsregels of binnen een binnenplanse afwijkmogelijkheid passen, ook al lijkt het op het eerste gezicht in strijd met het oude bestemmingsplan. Ga daarom altijd uit van de actuele regels in het Omgevingsloket.
+Let op het tijdelijke deel van het omgevingsplan. Sinds 1 januari 2024 bevat elk omgevingsplan de van rechtswege omgezette bestemmingsplannen en de bruidsschat. Wat er precies met [het bestemmingsplan is gebeurd](/blog/bestemmingsplan-wijzigen-omgevingswet/) en waar de regels voor uw perceel nu staan, leest u apart. Uw plan kan binnen die overgangsregels of binnen een binnenplanse afwijkmogelijkheid passen, ook al lijkt het op het eerste gezicht in strijd met het oude bestemmingsplan. Ga daarom altijd uit van de actuele regels in het Omgevingsloket.
 
 <h2 id="procedures">De twee procedures: regulier en uitgebreid</h2>
 

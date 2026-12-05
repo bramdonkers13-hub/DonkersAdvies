@@ -6,6 +6,6 @@ export function absoluteUrl(path: string, site: URL | undefined): string {
 	return new URL(path, base).toString();
 }
 
-/** Deelafbeelding (1200 × 630) voor pagina's zonder eigen afbeelding. */
-export const defaultOgImage = '/og-image.jpg';
-export const defaultOgImageAlt = 'Logo van Donkers Advies op een luchtfoto van het buitengebied';
+/** 1200×630 fallback OG-afbeelding, gegenereerd door src/pages/open-graph/[...route].ts. */
+export const defaultOgImage = '/open-graph/default.png';
+export const defaultOgImageAlt = 'Donkers Advies, ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet';

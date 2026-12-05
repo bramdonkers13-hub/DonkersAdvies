@@ -1,7 +1,7 @@
 ---
 metaTitle: "BOPA en principeverzoek in Gelderland: de regels"
 title: "BOPA en principeverzoek in Gelderland"
-description: "Bouwplan in Gelderland dat niet past in het omgevingsplan? Lees welke provinciale regels doorwerken, wat de Groene Ontwikkelingszone van u vraagt en welke route past."
+description: "Voor een bouwplan in Gelderland dat afwijkt van het omgevingsplan gelden provinciale regels, zoals de Groene Ontwikkelingszone. Dit legt de route uit."
 cardExcerpt: "Welke provinciale regels gelden voor een BOPA of principeverzoek in Gelderland, en welke route past bij uw plan?"
 lead: "Heeft u een bouwplan of functiewijziging in Gelderland dat niet binnen het omgevingsplan past? Dan heeft u te maken met twee lagen: het beleid van uw gemeente en de instructieregels van de provincie. Donkers Advies begeleidt ruimtelijke initiatieven in heel Gelderland, van eerste haalbaarheidstoets tot vergunning."
 toc:
@@ -29,7 +29,7 @@ ctaTitle: "Uw plan in Gelderland laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, toetst het aan het gemeentelijke én het provinciale spoor, stelt het principeverzoek en de ruimtelijke onderbouwing op en begeleidt de procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg waar uw plan sterk staat en waar het risico zit."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
 faq:
   - question: "Kan de provincie mijn bouwplan tegenhouden?"
     answer: "Indirect wel. De Omgevingsverordening Gelderland bevat instructieregels die op grond van de beoordelingsregels in de artikelen 8.0b tot en met 8.0e van het Besluit kwaliteit leefomgeving doorwerken in de beoordeling van uw aanvraag. Uw gemeente is daaraan gebonden. Een gemeentelijk ja is dus niet altijd voldoende: als een provinciale regel uw plan uitsluit, kan de gemeente geen vergunning verlenen."

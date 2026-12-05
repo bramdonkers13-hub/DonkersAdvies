@@ -6,7 +6,7 @@ import '../styles/status.css';
 
 /** De vijf basisgidsen uit de blog (zelfde selectie als "Begin bij de basis" op /blog/). */
 const guides = await Promise.all(
-	['principeverzoek-indienen', 'opa-aanvragen', 'wat-is-een-bopa', 'omgevingsplan-wijzigen', 'ruimtelijke-onderbouwing-bopa'].map(async (slug) => {
+	['principeverzoek-indienen', 'opa-aanvragen', 'wat-is-een-bopa', 'bestemmingsplan-wijzigen-omgevingswet', 'ruimtelijke-onderbouwing-bopa'].map(async (slug) => {
 		const post = await getEntry('blog', slug);
 		if (!post) throw new Error(`bedankt: onbekend blogartikel "${slug}"`);
 		return { label: post.data.title, href: `/blog/${post.id}/` };

@@ -1,7 +1,7 @@
 ---
-metaTitle: "Woning bouwen buiten het bouwvlak: kan dat? | Brabant"
+metaTitle: "Woning bouwen buiten het bouwvlak: kan dat?"
 title: "Een woning bouwen buiten het bouwvlak: kan dat, en hoe?"
-description: "Kunt u een woning bouwen buiten het bouwvlak? Lees wanneer het vergunningvrij is, wanneer u een BOPA nodig heeft en welke Brabantse regels gelden in het buitengebied."
+description: "Een woning bouwen buiten het bouwvlak kan soms vergunningvrij, anders is een BOPA nodig. Dit legt de geldende Brabantse regels voor het buitengebied uit."
 cardExcerpt: "Kunt u een woning bouwen buiten het bouwvlak? Wanneer het vergunningvrij is en wanneer u een BOPA nodig heeft."
 lead: "U heeft een stuk grond, of een ruim perceel bij uw woning, en u wilt er een woning bouwen. Op de plek waar u die woning wilt neerzetten, staat in het omgevingsplan geen bouwvlak. En zonder bouwvlak, zo hoort u van de gemeente, mag u niet bouwen. Betekent dat het einde van uw plan?"
 toc:
@@ -27,13 +27,13 @@ publishedDate: 2026-07-26
 updatedDate: 2026-07-26
 readingTimeMinutes: 18
 wordCount: 3895
-relatedSlugs: ["wat-is-een-bopa", "agrarische-bestemming-wijzigen-naar-wonen", "omgevingsplan-wijzigen"]
+relatedSlugs: ["wat-is-een-bopa", "agrarische-bestemming-wijzigen-naar-wonen", "bestemmingsplan-wijzigen-omgevingswet"]
 breadcrumbLabel: "Woning bouwen buiten bouwvlak"
 ctaTitle: "Uw bouwplan laten toetsen"
 ctaDescription: "Donkers Advies beoordeelt bouwplannen buiten het bouwvlak, stelt de ruimtelijke onderbouwing op en begeleidt de procedure, in Noord-Brabant, Gelderland en Limburg. Dankzij ervaring binnen de gemeentelijke praktijk weet u vroeg of uw plan kansrijk is, of het binnen een provinciaal spoor past, en welke route het snelst tot een vergunning leidt."
-ctaButtonLabel: "Neem vrijblijvend contact op"
+ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Of laat ons een <a href="/blog/principeverzoek-indienen/">principeverzoek</a> voor u opstellen. Meer over de procedures en het Brabantse beleid: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/omgevingsplan-wijzigen/">het omgevingsplan wijzigen</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a> en <a href="/blog/maatwerkregeling-omgevingskwaliteit/">de maatwerkregeling omgevingskwaliteit</a>.'
+ctaExtra: 'Of laat mij een <a href="/blog/principeverzoek-indienen/">principeverzoek</a> voor u opstellen. Meer over de procedures en het Brabantse beleid: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/bestemmingsplan-wijzigen-omgevingswet/">het omgevingsplan wijzigen</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a> en <a href="/blog/maatwerkregeling-omgevingskwaliteit/">de maatwerkregeling omgevingskwaliteit</a>.'
 faq:
   - question: "Mag ik zomaar een woning bouwen buiten het bouwvlak?"
     answer: "Nee. Buiten het bouwvlak is een hoofdgebouw, zoals een woning, in beginsel niet toegestaan. U heeft een omgevingsvergunning nodig om af te wijken van het omgevingsplan, via een BOPA, of een wijziging van het omgevingsplan. Met een goede onderbouwing en, in het buitengebied, binnen een provinciaal spoor is het vaak wel mogelijk."
@@ -116,7 +116,7 @@ Zodra u een nieuwe woning wilt bouwen op een plek zonder bouwvlak, wijkt uw plan
 
 Een [buitenplanse omgevingsplanactiviteit (BOPA)](/blog/wat-is-een-bopa/) is een omgevingsvergunning waarmee het college afwijking van het omgevingsplan toestaat voor een individueel initiatief. De grondslag voor de beoordeling is artikel 8.0a lid 2 van het Besluit kwaliteit leefomgeving: de vergunning wordt alleen verleend met het oog op een evenwichtige toedeling van functies aan locaties.
 
-Een [wijziging van het omgevingsplan](/blog/omgevingsplan-wijzigen/) verandert het plan zelf, waarbij de gemeenteraad een nieuw of vergroot bouwvlak vaststelt. Deze route is zwaarder en trager, maar bij grotere of gebiedsgerichte ontwikkelingen vaak de aangewezen weg.
+Een [wijziging van het omgevingsplan](/blog/bestemmingsplan-wijzigen-omgevingswet/) verandert het plan zelf, waarbij de gemeenteraad een nieuw of vergroot bouwvlak vaststelt. Deze route is zwaarder en trager, maar bij grotere of gebiedsgerichte ontwikkelingen vaak de aangewezen weg.
 
 <div class="table-wrap">
 <table>

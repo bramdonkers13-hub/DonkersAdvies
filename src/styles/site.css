@@ -68,6 +68,10 @@
 
 /* ─── base ─── */
 @layer base {
+  /* Skiplink voor toetsenbordgebruikers: onzichtbaar tot hij focus krijgt. */
+  .skip-link { position: fixed; top: -100px; left: 16px; z-index: 1000; padding: 12px 18px; border-radius: var(--radius-2); background: var(--color-3); color: var(--color-6); font-size: 15px; text-decoration: none; }
+  .skip-link:focus { top: 16px; }
+  main:focus { outline: none; }
   @font-face { font-family: "Geist Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 104.5%; ascent-override: 96.7%; descent-override: 28.7%; line-gap-override: 0%; }
   @font-face { font-family: "Geist Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 98.2%; ascent-override: 102.8%; descent-override: 30.5%; line-gap-override: 0%; }
   @font-face { font-family: "TikTok Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 105.6%; ascent-override: 94.7%; descent-override: 28.4%; line-gap-override: 0%; }
@@ -244,6 +248,22 @@ select.m-field__input { appearance: none; cursor: pointer; padding-right: 28px; 
     #contact .ct-pair { grid-template-columns: 1fr; }
     #contact .ct-photo { min-height: 420px; }
   }
+}
+
+/* ─── section:werkgebied ─── */
+@layer sections {
+  .wg { padding: var(--space-2) var(--space-1) 0; }
+  .wg__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(32px, 6vw, 96px); align-items: end; margin-bottom: clamp(32px, 4vw, 56px); }
+  .wg__head .m-text { max-width: 52ch; color: var(--color-4); }
+  .wg__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 32px); }
+  .wg__col { display: grid; align-content: start; gap: 12px; padding-top: 18px; border-top: 1px solid var(--color-3); }
+  .wg__province { color: var(--color-5); }
+  .wg__col h3 { font-size: 20px; line-height: 1.25; max-width: 26ch; }
+  .wg__col h3 a { text-decoration: none; }
+  @media (hover: hover) { .wg__col h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; } }
+  .wg__list { display: grid; gap: 8px; margin: 4px 0 0; padding: 0; list-style: none; font-size: 15px; }
+  @media (max-width: 900px) { .wg__head { grid-template-columns: 1fr; } .wg__grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .wg__grid { grid-template-columns: 1fr; } }
 }
 
 /* ─── section:consent ─── */

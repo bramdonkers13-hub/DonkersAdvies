@@ -17,7 +17,7 @@ you are editing).
 | :--- | :--- |
 | `npm install` | Install dependencies (Node >= 22.12.0) |
 | `npm run dev` | Dev server on `localhost:4321` |
-| `npm run build` | Static build to `./dist/` (currently 33 pages) |
+| `npm run build` | Static build to `./dist/` (currently 41 pages), then the SEO length check |
 | `npm run preview` | Preview the production build |
 | `npm run check:content` | Content integrity checks the build does not perform (see below) |
 
@@ -31,7 +31,9 @@ Manage it with `npx astro dev stop`, `npx astro dev status`, and `npx astro dev 
 
 `npm run build` is the real check for this repo — it type-checks `.astro` frontmatter, validates
 every blog post against the content-collection schema, and fails on broken image imports or an
-unknown blog slug in `RelatedPosts` / the blog "basics" list. Run it before committing.
+unknown blog slug in `RelatedPosts` / the blog "basics" list. After the Astro build it runs
+`scripts/check-seo-lengths.mjs`, which fails when a page title is over 60 or a meta description
+over 158 characters. Run it before committing.
 (`astro check` is not wired up; `@astrojs/check` is not a dependency.)
 
 `npm run check:content` (`scripts/check-content.mjs`) covers the relationships the Zod schema
@@ -154,9 +156,15 @@ Every page renders through `SiteLayout` and passes its own metadata:
 ```
 
 `jsonLd` is an array of plain objects built by the helpers in `src/lib/schema.ts`
-(`organizationSchema`, `professionalServiceSchema`, `websiteSchema`, `breadcrumbSchema`,
-`faqSchema`, `serviceSchema`, `blogSchema`, `blogPostingSchema`). Never hand-write JSON-LD in a
-page — add or extend a builder so business details stay sourced from `data/business.ts`.
+(`organizationSchema`, `websiteSchema`, `breadcrumbSchema`, `faqSchema`, `serviceSchema`,
+`blogSchema`, `blogPostingSchema`). `organizationSchema` covers both the `Organization` and
+`ProfessionalService` aspects of the business as one node (`@type: ['ProfessionalService',
+'Organization']`) under the stable id `ORGANIZATION_ID` exported from that module; `serviceSchema`,
+`blogSchema` and `blogPostingSchema` reference that same id on their `provider`/`publisher`/`author`
+field so every page describes the same organisation entity. SiteLayout serialises the array into a
+single `<script type="application/ld+json">`, wrapped as `{ "@context": ..., "@graph": [...] }`
+whenever a page passes more than one schema. Never hand-write JSON-LD in a page — add or extend
+a builder so business details stay sourced from `data/business.ts`.
 
 Some components emit their own JSON-LD from the props they receive: `PageHeader` and
 `ServiceHero` render `BreadcrumbList`, `ServiceFaq` renders `FAQPage`. A page using those
@@ -172,8 +180,10 @@ Edit these instead of hard-coding values in pages:
   Formspree endpoint. Used by the layout, footer, contact section and every JSON-LD builder.
 - **`src/data/navigation.ts`** — `siteNav` (main menu; the "Diensten" item opens the dropdown),
   `siteServices` (the five service pages: dropdown, mobile menu, 404 page and the OfferCatalog in
-  `professionalServiceSchema`), `siteFooterNav` and `siteFooterMore` (the two footer columns).
+  `organizationSchema`), `siteFooterNav` and `siteFooterMore` (the two footer columns).
   Adding a service means adding it to `siteServices` and creating its page in `src/pages/`.
+- **`src/data/werkgebied.ts`** — provinces and municipalities with their blog pages, rendered by
+  `WerkgebiedSection` on the homepage and the five service pages.
 
 ## Component catalogue
 
@@ -187,6 +197,7 @@ Edit these instead of hard-coding values in pages:
 | `service/ServiceBlock`, `ServiceSteps`, `ServiceInsight`, `LegalBasis` | Content blocks on service pages |
 | `service/RouteCompare` | OPA / BOPA / omgevingsplan wijzigen side by side; one source of this text, `current` marks the page's own route |
 | `service/ServiceFaq` | FAQ as native `<details>` + `FAQPage` JSON-LD |
+| `WerkgebiedSection` | Werkgebied block (`id="werkgebied"`): per province the hub article and the municipality articles from `data/werkgebied.ts` |
 | `service/RelatedPosts` | "Verder lezen": text cards for the given blog slugs (service pages and blog posts) |
 
 Components take typed props via an `interface Props`; rich text is passed as HTML strings and
@@ -221,8 +232,11 @@ markdown-in-props.
 - Content images go in `src/assets/images/` and are **imported**, so Astro optimises and hashes
   them (`<Image>` from `astro:assets` with an explicit `width` and `widths`/`sizes`, or
   `getImage()` when a URL string is needed for OG tags).
-- Only truly static files (favicons, `brand_assets/`, fonts, `robots.txt`, OG images) live in
-  `public/` and are referenced by absolute path.
+- Only truly static files (favicons, `brand_assets/`, `robots.txt`) live in `public/` and are referenced by
+  absolute path. OG images (including the blog overview's) go through `src/assets/images/` and
+  `getImage()` so they can be forced to the 1200×630 og:image size — see
+  `src/pages/open-graph/[...route].ts` for the generated brand cards and `blog/index.astro` /
+  `blog/[slug].astro` for the photo-based ones.
 
 ## Analytics and consent
 

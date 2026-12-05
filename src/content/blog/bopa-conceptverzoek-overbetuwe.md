@@ -1,7 +1,7 @@
 ---
 metaTitle: "Omgevingsvergunning en conceptverzoek gemeente Overbetuwe"
 title: "Omgevingsvergunning en conceptverzoek in gemeente Overbetuwe"
-description: "Bouwplan in Elst, Zetten of Heteren dat niet past in het omgevingsplan? Lees wat een conceptverzoek kost, waarom elk rapport apart geld kost en welke route past."
+description: "Voor een bouwplan in Elst, Zetten of Heteren dat afwijkt van het omgevingsplan is een conceptverzoek de eerste, verstandige stap. Dit legt de kosten uit."
 cardExcerpt: "Waarom in Overbetuwe elk onderzoeksrapport apart geld kost, en welke route bij uw bouwplan past."
 lead: "Heeft u een bouwplan of functiewijziging in Elst, Zetten, Heteren, Driel of een van de andere kernen dat niet binnen het omgevingsplan past? Dan begint dat met een conceptverzoek, en met een kostenstructuur die u vooraf moet kennen. Donkers Advies begeleidt dat traject van eerste toets tot vergunning."
 toc:
@@ -30,7 +30,7 @@ ctaTitle: "Uw plan in Overbetuwe laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, bepaalt welke onderzoeken werkelijk nodig zijn, stelt het conceptverzoek op en begeleidt de procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg wat uw plan gaat kosten en waar u onnodige uitgaven kunt voorkomen."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
 faq:
   - question: "Waar dien ik een conceptverzoek in?"
     answer: "Via het Omgevingsloket, hetzelfde loket als voor de definitieve aanvraag. U doorloopt de aanvraag en kiest aan het eind voor een conceptverzoek in plaats van een definitieve indiening."

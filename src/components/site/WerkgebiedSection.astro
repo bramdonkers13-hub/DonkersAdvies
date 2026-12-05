@@ -1,0 +1,33 @@
+---
+/**
+ * Werkgebied: per provincie de overzichtspagina en de gemeentepagina's op de blog (bron: src/data/werkgebied.ts).
+ * Interne links naar de lokale artikelen; staat op de homepage en de dienstpagina's.
+ */
+import { werkgebied } from '../../data/werkgebied';
+---
+
+<section id="werkgebied" class="wg" aria-labelledby="werkgebied-title">
+	<div class="wrap">
+		<div class="wg__head">
+			<h2 id="werkgebied-title" class="m-text-3" data-8b-motion="brake">Werkgebied: provincies en gemeenten</h2>
+			<p class="m-text">Elke provincie heeft eigen instructieregels en elke gemeente een eigen werkwijze. Voor deze provincies en gemeenten heb ik de regels die uw plan bepalen op een rij gezet. Staat uw gemeente er niet bij? Ook dan help ik u graag.</p>
+		</div>
+		<div class="wg__grid">
+			{werkgebied.map((provincie) => (
+				<div class="wg__col">
+					<p class="m-text-2 wg__province">{provincie.name}</p>
+					{provincie.hub ? (
+						<h3 class="m-text-5"><a href={provincie.hub.path}>{provincie.hub.label}</a></h3>
+					) : (
+						<h3 class="m-text-5">Gemeenten in {provincie.name}</h3>
+					)}
+					<ul class="wg__list">
+						{provincie.gemeenten.map((gemeente) => (
+							<li><a class="m-link" href={gemeente.path}>Gemeente {gemeente.name}</a></li>
+						))}
+					</ul>
+				</div>
+			))}
+		</div>
+	</div>
+</section>

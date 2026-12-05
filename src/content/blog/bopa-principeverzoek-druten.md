@@ -1,7 +1,7 @@
 ---
 metaTitle: "Omgevingsvergunning en principeverzoek gemeente Druten"
 title: "Omgevingsvergunning en principeverzoek in gemeente Druten"
-description: "Bouwplan in Druten of Afferden dat niet past in het omgevingsplan? Lees welke drie vragen de gemeente stelt, wat een principeverzoek kost en hoe lang het duurt."
+description: "Voor een bouwplan in Druten of Afferden dat afwijkt van het omgevingsplan stelt de gemeente drie vragen. Dit legt de kosten en de doorlooptijd uit."
 cardExcerpt: "Welke drie vragen de gemeente Druten stelt bij een principeverzoek, en hoe u ze overtuigend beantwoordt."
 lead: "Heeft u een bouwplan of functiewijziging in Druten, Afferden, Deest, Horssen of Puiflijk dat niet binnen het omgevingsplan past? Dan dient u een principeverzoek in. Donkers Advies begeleidt dat traject van eerste toets tot vergunning."
 toc:
@@ -31,7 +31,7 @@ ctaTitle: "Uw plan in Druten laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, werkt de drie vragen uit die de gemeente stelt, stelt het principeverzoek op en begeleidt de procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg waar uw plan sterk staat en hoe u een vragenronde voorkomt."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
 faq:
   - question: "Wat vraagt Druten in een principeverzoek?"
     answer: "Drie dingen: wat u van plan bent en waarom, wat de omgeving daarvan gaat merken, en wat de toegevoegde waarde is. Daarnaast moet duidelijk zijn waarom uw plan niet binnen het omgevingsplan past, en levert u een inrichtingsschets van de huidige en toekomstige situatie aan, inclusief parkeren en ontsluiting, op minimaal schaal 1:1000. Heeft u informatie over eerder verleende vergunningen op de locatie, dan hoort die er ook bij."

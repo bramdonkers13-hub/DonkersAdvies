@@ -1,7 +1,7 @@
 ---
 metaTitle: "Omgevingsvergunning en vooroverleg gemeente Heumen"
 title: "Omgevingsvergunning en vooroverleg in gemeente Heumen"
-description: "Bouwplan in Malden, Overasselt of Nederasselt dat niet past in het omgevingsplan? De verkenning bij de gemeente is gratis. Lees hoe het traject in Heumen verloopt."
+description: "Voor een bouwplan in Malden, Overasselt of Nederasselt dat afwijkt van het omgevingsplan is gratis vooroverleg mogelijk bij de gemeente Heumen zelf."
 cardExcerpt: "Hoe de gratis verkenning bij het loket Bouwen en het vooroverleg in Heumen werken, en waar u op moet letten."
 lead: "Heeft u een bouwplan of functiewijziging in Malden, Overasselt, Nederasselt, Heumen of het Heumense deel van Molenhoek dat niet binnen het omgevingsplan past? Dan begint dat met een verkenning bij de gemeente en daarna een vooroverleg via de omgevingsdienst. Donkers Advies begeleidt dat traject van eerste toets tot vergunning."
 toc:
@@ -30,7 +30,7 @@ ctaTitle: "Uw plan in Heumen laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, bereidt de verkenning en het vooroverleg voor en begeleidt de formele procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg waar uw plan sterk staat en welke onderzoeken u werkelijk nodig heeft."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
 faq:
   - question: "Is het overleg met de gemeente Heumen gratis?"
     answer: "Het verkennen van uw plan bij het loket Bouwen is kosteloos. Vraagt u daarna een vooroverleg of een vergunning aan, dan betaalt u wel kosten volgens de legesverordening. Die gratis eerste stap is het benutten waard: u hoort of uw conclusie over de vergunningplicht klopt en welke stappen en kosten volgen."

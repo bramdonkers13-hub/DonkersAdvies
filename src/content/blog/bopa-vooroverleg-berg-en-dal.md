@@ -1,7 +1,7 @@
 ---
 metaTitle: "Omgevingsvergunning en vooroverleg gemeente Berg en Dal"
 title: "Omgevingsvergunning en vooroverleg in gemeente Berg en Dal"
-description: "Bouwplan in Groesbeek, Ooij of Millingen dat niet past in het omgevingsplan? Zo werkt het vooroverleg via de ODGM, en wat de sloopverplichting voor u betekent."
+description: "Voor een bouwplan in Groesbeek, Ooij of Millingen dat afwijkt van het omgevingsplan verloopt vooroverleg via de ODGM. Dit legt de sloopverplichting uit."
 cardExcerpt: "Hoe het vooroverleg via de ODGM werkt in Berg en Dal, en wat de sloopverplichting van 750 m² voor uw bouwplan betekent."
 lead: "Heeft u een bouwplan of functiewijziging in Groesbeek, Beek, Ooij, Millingen aan de Rijn of een van de andere dorpen dat niet binnen het omgevingsplan past? In Berg en Dal begint dat met een vooroverleg via de omgevingsdienst, en verloopt de beoordeling in stappen met kosten per stap. Donkers Advies begeleidt dat traject van eerste toets tot vergunning."
 toc:
@@ -30,7 +30,7 @@ ctaTitle: "Uw plan in Berg en Dal laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, stelt het conceptverzoek op en begeleidt de formele procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg of de sloopopgave haalbaar is, hoe uw plan zich tot de beschermde vergezichten verhoudt en welke stappen u kunt overslaan."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
 faq:
   - question: "Waar dien ik mijn conceptverzoek in Berg en Dal in?"
     answer: "Bij de Omgevingsdienst Groene Metropool (ODGM), niet rechtstreeks bij de gemeente. De ODGM toetst eerst of uw verzoek duidelijk en compleet is en of het plan binnen de regels past. Past het niet, dan vraagt de ODGM namens u advies aan de gemeente. Dat hoeft u dus niet zelf te doen."

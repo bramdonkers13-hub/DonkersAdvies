@@ -1,5 +1,5 @@
 ---
-metaTitle: "Maatwerkregeling omgevingskwaliteit Noord-Brabant | Donkers Advies"
+metaTitle: "Maatwerkregeling omgevingskwaliteit Noord-Brabant"
 title: "Maatwerkwoning bouwen in het Brabantse buitengebied: zo werkt de Maatwerkregeling omgevingskwaliteit"
 description: "Een maatwerkwoning bouwen in het Brabantse buitengebied? Zo werkt de Maatwerkregeling omgevingskwaliteit: voorwaarden, bedragen en de BOPA-procedure."
 cardExcerpt: "Voorwaarden, bedragen en de BOPA-procedure van de Maatwerkregeling omgevingskwaliteit, uitgelegd door Donkers Advies."
@@ -23,11 +23,11 @@ publishedDate: 2026-07-19
 updatedDate: 2026-07-19
 readingTimeMinutes: 10
 wordCount: 2030
-relatedSlugs: ["wat-is-een-bopa", "ruimtelijke-onderbouwing-bopa", "omgevingsplan-wijzigen"]
+relatedSlugs: ["wat-is-een-bopa", "ruimtelijke-onderbouwing-bopa", "bestemmingsplan-wijzigen-omgevingswet"]
 breadcrumbLabel: "Maatwerkregeling omgevingskwaliteit"
 ctaTitle: "Vrijblijvend haalbaarheidsgesprek"
-ctaDescription: "Overweegt u een maatwerkwoning in het buitengebied van Noord-Brabant? De eerste vraag is altijd of uw locatie en uw tegenprestatie kansrijk zijn. Die vraag beantwoorden wij graag voordat u kosten maakt. U ontvangt een heldere eerste inschatting van de kansen, de benodigde tegenprestatie en het te verwachten traject."
-ctaButtonLabel: "Vraag een vrijblijvend haalbaarheidsgesprek aan"
+ctaDescription: "Overweegt u een maatwerkwoning in het buitengebied van Noord-Brabant? De eerste vraag is altijd of uw locatie en uw tegenprestatie kansrijk zijn. Die vraag beantwoordt Donkers Advies graag voordat u kosten maakt. U ontvangt een heldere eerste inschatting van de kansen, de benodigde tegenprestatie en het te verwachten traject."
+ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
 ctaExtra: "Donkers Advies werkt in heel Noord-Brabant, van de Peel tot West-Brabant en van de Kempen tot het Land van Heusden en Altena."
 faq:
@@ -42,10 +42,10 @@ faq:
   - question: "Hoe lang duurt zo'n traject?"
     answer: "Reken op een vooroverleg van enkele maanden, gevolgd door de formele procedure. Een BOPA kent in beginsel een reguliere procedure van acht weken, een omgevingsplanwijziging duurt aanzienlijk langer. De doorlooptijd wordt in de praktijk vooral bepaald door de kwaliteit van de voorbereiding."
   - question: "Wat kost begeleiding door een adviesbureau?"
-    answer: "Dat hangt af van de omvang en complexiteit. Advieskosten en leges tellen niet mee als fysieke tegenprestatie, dus reken ze apart in uw businesscase. In een haalbaarheidsgesprek geven wij een realistische indicatie."
+    answer: "Dat hangt af van de omvang en complexiteit. Advieskosten en leges tellen niet mee als fysieke tegenprestatie, dus reken ze apart in uw businesscase. In een haalbaarheidsgesprek geef ik een realistische indicatie."
 ---
 
-Die route is kansrijk, maar ook technisch. U krijgt te maken met artikel 5.14 van de Omgevingsverordening, met paragraaf 7.1 van de Beleidsregel omgevingsrecht, met een provinciale rekenmodule en met een gemeentelijke procedure die meestal via <a href="/buitenplanse-omgevingsplanactiviteit/">een BOPA-aanvraag</a> (buitenplanse omgevingsplanactiviteit) of een [wijziging van het omgevingsplan](/blog/omgevingsplan-wijzigen/) loopt. In dit artikel leest u precies hoe de regeling in elkaar zit, welke bedragen gelden en waar plannen in de praktijk op stuklopen.
+Die route is kansrijk, maar ook technisch. U krijgt te maken met artikel 5.14 van de Omgevingsverordening, met paragraaf 7.1 van de Beleidsregel omgevingsrecht, met een provinciale rekenmodule en met een gemeentelijke procedure die meestal via <a href="/buitenplanse-omgevingsplanactiviteit/">een BOPA-aanvraag</a> (buitenplanse omgevingsplanactiviteit) of een [wijziging van het omgevingsplan](/blog/bestemmingsplan-wijzigen-omgevingswet/) loopt. In dit artikel leest u precies hoe de regeling in elkaar zit, welke bedragen gelden en waar plannen in de praktijk op stuklopen.
 
 Donkers Advies begeleidt initiatiefnemers, agrariërs en ontwikkelaars in heel Noord-Brabant bij deze aanvragen. [Vraag een vrijblijvend haalbaarheidsgesprek aan](/#contact) en u weet binnen een week of uw locatie kansrijk is.
 
@@ -196,11 +196,11 @@ Zoekt u een [adviesbureau voor een BOPA](/buitenplanse-omgevingsplanactiviteit/)
 
 Een maatwerkaanvraag is geen invuloefening. Het is een samenspel tussen provinciaal beleid, gemeentelijk maatwerk, milieuonderzoek en onderhandeling. Donkers Advies begeleidt het hele traject:
 
-1. Haalbaarheidstoets. Wij beoordelen of uw locatie kwalificeert als passende locatie, welke bebouwing en voorzieningen kunnen worden ingezet en of er uitsluitingsgronden spelen. U weet snel of doorgaan zinvol is, en desgewenst [toetst u de haalbaarheid met een principeverzoek](/blog/principeverzoek-indienen/) bij de gemeente.
-2. Rekenmodule en tegenprestatie. Wij vullen de provinciale rekenmodule in, optimaliseren de mix van maatregelen en zorgen dat de tegenprestatie aantoonbaar voldoende is voor het gewenste woningtype.
-3. Vooroverleg met gemeente en provincie. Vroegtijdig overleg is volgens de beleidsregel altijd nodig. Wij voeren dat gesprek, kennen de vraagstelling van de provincie en voorkomen dat uw plan halverwege spaak loopt.
-4. Ruimtelijke onderbouwing en milieuonderzoek. Wij stellen de [ruimtelijke onderbouwing](/blog/ruimtelijke-onderbouwing-bopa/) op voor de BOPA of de omgevingsplanwijziging, inclusief de milieuparagrafen en de afstemming met bijlagen zoals AERIUS-berekeningen.
-5. Juridische borging. Sloop, herbestemming, perceelsverkleining en instandhouding van landschapselementen moeten juridisch geborgd worden. Wij regelen de anterieure overeenkomst, kettingbedingen en planregels.
+1. Haalbaarheidstoets. Ik beoordeel of uw locatie kwalificeert als passende locatie, welke bebouwing en voorzieningen kunnen worden ingezet en of er uitsluitingsgronden spelen. U weet snel of doorgaan zinvol is, en desgewenst [toetst u de haalbaarheid met een principeverzoek](/blog/principeverzoek-indienen/) bij de gemeente.
+2. Rekenmodule en tegenprestatie. Ik vul de provinciale rekenmodule in, optimaliseer de mix van maatregelen en zorg dat de tegenprestatie aantoonbaar voldoende is voor het gewenste woningtype.
+3. Vooroverleg met gemeente en provincie. Vroegtijdig overleg is volgens de beleidsregel altijd nodig. Ik voer dat gesprek, ken de vraagstelling van de provincie en voorkom dat uw plan halverwege spaak loopt.
+4. Ruimtelijke onderbouwing en milieuonderzoek. Ik stel de [ruimtelijke onderbouwing](/blog/ruimtelijke-onderbouwing-bopa/) op voor de BOPA of de omgevingsplanwijziging, inclusief de milieuparagrafen en de afstemming met bijlagen zoals AERIUS-berekeningen.
+5. Juridische borging. Sloop, herbestemming, perceelsverkleining en instandhouding van landschapselementen moeten juridisch geborgd worden. Ik regel de anterieure overeenkomst, kettingbedingen en planregels.
 6. Begeleiding tot en met het besluit. Van indiening tot besluit, inclusief reactie op zienswijzen en aanvullende vragen van het bevoegd gezag. Meestal loopt dat via <a href="/buitenplanse-omgevingsplanactiviteit/">een BOPA-aanvraag</a>; wijkt uw plan verder af, dan via <a href="/wijziging-omgevingsplan/">een wijziging van het omgevingsplan</a>.
 
 <h2 id="faq">Veelgestelde vragen</h2>
@@ -227,6 +227,6 @@ Reken op een vooroverleg van enkele maanden, gevolgd door de formele procedure. 
 
 ### Wat kost begeleiding door een adviesbureau?
 
-Dat hangt af van de omvang en complexiteit. Let op: advieskosten en leges tellen niet mee als fysieke tegenprestatie, dus reken ze apart in uw businesscase. In een haalbaarheidsgesprek geven wij een realistische indicatie.
+Dat hangt af van de omvang en complexiteit. Let op: advieskosten en leges tellen niet mee als fysieke tegenprestatie, dus reken ze apart in uw businesscase. In een haalbaarheidsgesprek geef ik een realistische indicatie.
 
 <p class="post-disclaimer">Deze blog is met zorg samengesteld op basis van de op het moment van publicatie geldende regelgeving. Aan de inhoud kunnen geen rechten worden ontleend. Voor uw specifieke situatie is altijd een individuele beoordeling nodig.</p>

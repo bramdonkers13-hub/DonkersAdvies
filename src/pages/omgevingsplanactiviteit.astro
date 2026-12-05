@@ -1,6 +1,7 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import ContactSection from '../components/site/ContactSection.astro';
+import WerkgebiedSection from '../components/site/WerkgebiedSection.astro';
 import ServiceHero from '../components/site/service/ServiceHero.astro';
 import ServiceBlock from '../components/site/service/ServiceBlock.astro';
 import ServiceSituations from '../components/site/service/ServiceSituations.astro';
@@ -24,9 +25,9 @@ import imgAanleg from '../assets/images/site/hero-buitengebied.jpg';
 import landscape from '../assets/images/site/landscape-buitengebied.jpg';
 
 const path = '/omgevingsplanactiviteit/';
-const title = 'OPA-vergunning aanvragen met begeleiding | Donkers Advies';
+const title = 'Omgevingsplanactiviteit (OPA) laten aanvragen';
 const description =
-	'Past uw plan binnen het omgevingsplan, maar is er een vergunning nodig? Donkers Advies stelt uw OPA-aanvraag op en begeleidt de procedure tot de vergunning er ligt.';
+	'Past uw plan binnen het omgevingsplan maar is er een vergunning nodig? Ik stel uw OPA-aanvraag op en begeleid de procedure tot de vergunning er ligt.';
 
 const facts = [
 	{ label: 'Besluit van de gemeente', value: 'Binnen 8 weken, soms 14' },
@@ -172,6 +173,8 @@ const legal: [string, string][] = [
 	title={title}
 	description={description}
 	path={path}
+	ogImage="/open-graph/omgevingsplanactiviteit.png"
+	ogImageAlt="OPA aanvragen, omgevingsvergunning en begeleiding, Donkers Advies"
 	contactHref="#contact"
 	jsonLd={[
 		serviceSchema({
@@ -255,6 +258,8 @@ const legal: [string, string][] = [
 	<ServiceBlock id="grondslagen" title="De juridische grondslagen" intro="Voor wie het wil nazoeken.">
 		<LegalBasis rows={legal} />
 	</ServiceBlock>
+
+	<WerkgebiedSection />
 
 	<ContactSection image={landscape} position="50% 55%" />
 </SiteLayout>

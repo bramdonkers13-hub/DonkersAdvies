@@ -1,7 +1,7 @@
 /**
  * Eén bron voor de menu's van de site: het hoofdmenu (SiteNav), het uitklapmenu
  * "Diensten" en de twee footerkolommen (SiteFooter). siteServices voedt ook de
- * OfferCatalog in professionalServiceSchema (lib/schema.ts).
+ * OfferCatalog in organizationSchema (lib/schema.ts).
  */
 type NavLink = { label: string; href: string; /** Opent het dienstenpaneel in plaats van te linken. */ dropdown?: boolean };
 
@@ -29,6 +29,7 @@ export const siteFooterNav: NavLink[] = [
 	{ label: 'Diensten', href: '/#diensten' },
 	{ label: 'Werkwijze', href: '/#werkwijze' },
 	{ label: 'Over ons', href: '/over-ons/' },
+	{ label: 'Werkgebied', href: '/#werkgebied' },
 	{ label: 'Veelgestelde vragen', href: '/#faq' },
 	{ label: 'Contact', href: '/#contact' },
 ];

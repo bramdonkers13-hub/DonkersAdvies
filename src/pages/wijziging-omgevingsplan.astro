@@ -1,6 +1,7 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import ContactSection from '../components/site/ContactSection.astro';
+import WerkgebiedSection from '../components/site/WerkgebiedSection.astro';
 import ServiceHero from '../components/site/service/ServiceHero.astro';
 import ServiceBlock from '../components/site/service/ServiceBlock.astro';
 import ServiceSituations from '../components/site/service/ServiceSituations.astro';
@@ -23,9 +24,9 @@ import imgLeegstand from '../assets/images/site/leegstaand-vastgoed.jpg';
 import landscape from '../assets/images/site/landscape-buitengebied.jpg';
 
 const path = '/wijziging-omgevingsplan/';
-const title = 'Bestemmingsplan of omgevingsplan wijzigen | Donkers Advies';
+const title = 'Bestemmingsplan of omgevingsplan wijzigen laten regelen';
 const description =
-	'Moet het omgevingsplan (voorheen bestemmingsplan) worden gewijzigd voor uw plan? Donkers Advies verzorgt onderbouwing, planregels en afstemming tot de vaststelling.';
+	'Moet het bestemmingsplan, nu het omgevingsplan, worden gewijzigd voor uw plan? Ik verzorg de motivering, de planregels en de afstemming tot de vaststelling.';
 
 const facts = [
 	{ label: 'Doorlooptijd', value: 'Reken op 1 tot 2 jaar' },
@@ -182,6 +183,8 @@ const legal: [string, string][] = [
 	title={title}
 	description={description}
 	path={path}
+	ogImage="/open-graph/wijziging-omgevingsplan.png"
+	ogImageAlt="Omgevingsplan wijzigen, procedure en begeleiding, Donkers Advies"
 	contactHref="#contact"
 	jsonLd={[
 		serviceSchema({
@@ -218,7 +221,7 @@ const legal: [string, string][] = [
 		title="Wat is een wijziging van het omgevingsplan?"
 		intro="Bij een vergunning maakt de gemeente een uitzondering voor uw plan. Bij een wijziging van het omgevingsplan veranderen de regels zelf. In vier stappen uitgelegd:"
 		steps={explainer}
-		note='Meer over procedure, doorlooptijd en kosten leest u in <a href="/blog/omgevingsplan-wijzigen/">het artikel over het wijzigen van het omgevingsplan</a>.'
+		note='Meer over procedure, doorlooptijd en kosten leest u in <a href="/blog/bestemmingsplan-wijzigen-omgevingswet/">het artikel over het wijzigen van het omgevingsplan</a>.'
 	>
 		<WopDrawing />
 	</ServiceExplainer>
@@ -269,15 +272,21 @@ const legal: [string, string][] = [
 		ctaLabel="Vraag een indicatie van kosten en doorlooptijd"
 	/>
 
-	<RouteCompare current="wop" title="Of past een andere route beter?" />
+	<RouteCompare
+		current="wop"
+		title="Bestemmingsplan wijzigen: welke route past?"
+		intro="Wie zoekt naar het wijzigen van een bestemmingsplan, bedoelt onder de Omgevingswet meestal een van drie routes. Een OPA als uw plan binnen de regels past maar een vergunning vereist, een BOPA als uw plan afwijkt maar het omgevingsplan zelf niet hoeft te veranderen, of een wijziging van het omgevingsplan als de regels zelf structureel moeten worden aangepast."
+	/>
 
 	<ServiceFaq title="Veelgestelde vragen over het wijzigen van het omgevingsplan" intro="Staat uw vraag er niet bij? Neem gerust contact op." items={faq} />
 
-	<RelatedPosts slugs={['omgevingsplan-wijzigen', 'wat-is-een-bopa', 'principeverzoek-indienen']} />
+	<RelatedPosts slugs={['bestemmingsplan-wijzigen-omgevingswet', 'wat-is-een-bopa', 'principeverzoek-indienen']} />
 
 	<ServiceBlock id="grondslagen" title="De juridische grondslagen" intro="Voor wie het wil nazoeken.">
 		<LegalBasis rows={legal} />
 	</ServiceBlock>
+
+	<WerkgebiedSection />
 
 	<ContactSection image={landscape} position="50% 55%" />
 </SiteLayout>

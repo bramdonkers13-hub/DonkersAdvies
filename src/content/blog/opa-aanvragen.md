@@ -1,7 +1,7 @@
 ---
 metaTitle: "OPA aanvragen: procedure, kosten en verschil met BOPA"
 title: "Binnenplanse omgevingsplanactiviteit (OPA) aanvragen: procedure, kosten en het verschil met een BOPA"
-description: "Wat is een binnenplanse omgevingsplanactiviteit (OPA), wanneer heeft u er een nodig en wat is het verschil met een BOPA? Uitgelegd door een Omgevingswet-adviseur."
+description: "Een OPA is nodig als uw plan past binnen het omgevingsplan maar wel een vergunning vereist. Dit legt de procedure, kosten en het verschil met een BOPA uit."
 cardExcerpt: "Wat is een binnenplanse omgevingsplanactiviteit (OPA), wanneer heeft u er een nodig en wat is het verschil met een BOPA?"
 lead: "Past uw bouwplan of functiewijziging binnen het omgevingsplan, maar vraagt de gemeente er tóch een vergunning voor? Dan gaat het om een binnenplanse omgevingsplanactiviteit, in de praktijk kortweg OPA genoemd. Dat is de lichtste en snelste route onder de Omgevingswet, en de route waar de meeste initiatiefnemers ten onrechte een BOPA voor vrezen."
 toc:
@@ -28,10 +28,10 @@ wordCount: 2811
 relatedSlugs: ["wat-is-een-bopa", "principeverzoek-indienen", "ruimtelijke-onderbouwing-bopa"]
 breadcrumbLabel: "OPA aanvragen"
 ctaTitle: "Uw aanvraag laten opstellen"
-ctaDescription: "Donkers Advies stelt aanvragen voor omgevingsplanactiviteiten compleet op en begeleidt de vergunningprocedure van begin tot eind, in Noord-Brabant, Gelderland en Limburg. Wij toetsen eerst welke route op uw plan van toepassing is, zodat u niet de zware procedure inslaat waar de lichte volstaat, en zodat uw aanvraag in één keer compleet de deur uit gaat."
-ctaButtonLabel: "Neem vrijblijvend contact op"
+ctaDescription: "Donkers Advies stelt aanvragen voor omgevingsplanactiviteiten compleet op en begeleidt de vergunningprocedure van begin tot eind, in Noord-Brabant, Gelderland en Limburg. Ik toets eerst welke route op uw plan van toepassing is, zodat u niet de zware procedure inslaat waar de lichte volstaat, en zodat uw aanvraag in één keer compleet de deur uit gaat."
+ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de aangrenzende procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">een ruimtelijke onderbouwing opstellen</a> en <a href="/blog/omgevingsplan-wijzigen/">het omgevingsplan wijzigen</a>.'
+ctaExtra: 'Meer over de aangrenzende procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>, <a href="/blog/ruimtelijke-onderbouwing-bopa/">een ruimtelijke onderbouwing opstellen</a> en <a href="/blog/bestemmingsplan-wijzigen-omgevingswet/">het omgevingsplan wijzigen</a>.'
 faq:
   - question: "Wat is het verschil tussen een OPA en een BOPA?"
     answer: "\"OPA\" (omgevingsplanactiviteit) is het overkoepelende begrip; de BOPA is daarvan de buitenplanse variant. In de praktijk staat \"OPA\" meestal voor de binnenplanse variant: uw plan past binnen de regels van het omgevingsplan, maar er is een vergunning nodig. Bij een BOPA wijkt uw plan af van het plan en is een volledige ruimtelijke onderbouwing vereist. Kort gezegd: binnen de regels is het een binnenplanse OPA, erbuiten een BOPA."
@@ -115,7 +115,7 @@ Precies daarom loont het om vóór alles uit te zoeken welke route werkelijk van
 
 ### Let op het tijdelijke deel van het omgevingsplan
 
-Sinds 1 januari 2024 bestaat elk omgevingsplan uit een nieuw deel en een tijdelijk deel. Dat tijdelijke deel bevat de van rechtswege omgezette bestemmingsplannen en de bruidsschat: de regels die het Rijk aan gemeenten heeft overgedragen. De vergunningplicht voor het bouwen valt in veel gevallen nog onder dat tijdelijke deel, met de beoordelingsregel in artikel 22.281 van de bruidsschat.
+Sinds 1 januari 2024 bestaat elk omgevingsplan uit een nieuw deel en een tijdelijk deel. Dat tijdelijke deel bevat de van rechtswege omgezette bestemmingsplannen en de bruidsschat: de regels die het Rijk aan gemeenten heeft overgedragen. Zie voor de opbouw van die twee delen de uitleg over [het verschil tussen het omgevingsplan en het bestemmingsplan](/blog/bestemmingsplan-wijzigen-omgevingswet/). De vergunningplicht voor het bouwen valt in veel gevallen nog onder dat tijdelijke deel, met de beoordelingsregel in artikel 22.281 van de bruidsschat.
 
 Voor uw praktijk betekent dit dat u niet mag uitgaan van het oude bestemmingsplan zoals u dat kende, en ook niet van een op het eerste gezicht strijdige planverbeelding. Ga altijd uit van de actuele regels zoals die in het Omgevingsloket staan. Een plan dat op papier lijkt af te wijken, kan binnen de overgangsregels of binnen een binnenplanse afwijkmogelijkheid alsnog binnenplans vergunbaar zijn.
 

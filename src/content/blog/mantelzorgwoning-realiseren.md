@@ -1,7 +1,7 @@
 ---
-metaTitle: "Mantelzorgwoning: vergunningvrij of niet? | Brabant"
+metaTitle: "Mantelzorgwoning: vergunningvrij of niet?"
 title: "Een mantelzorgwoning realiseren: wanneer mag het vergunningvrij en wanneer niet?"
-description: "Mag u een mantelzorgwoning vergunningvrij plaatsen? Lees wanneer het wel en niet mag, wat een pré-mantelzorgwoning anders maakt, en wat er geldt in het buitengebied."
+description: "Een mantelzorgwoning plaatsen kan vergunningvrij, mits u aan de voorwaarden voldoet. Dit legt uit wat een pré-mantelzorgwoning juridisch anders maakt."
 cardExcerpt: "Mag u een mantelzorgwoning vergunningvrij plaatsen, en wat maakt een pré-mantelzorgwoning anders?"
 lead: "U wilt een ouder of een kind met een zorgbehoefte dichtbij hebben, in een aparte wooneenheid bij uw huis of in de tuin. Een mantelzorgwoning maakt dat mogelijk, en in veel gevallen mag u die zelfs zonder vergunning plaatsen. Maar niet altijd, en juist op dat punt gaat het vaak mis: mensen bestellen een unit, plaatsen die, en horen achteraf dat het toch vergunningplichtig was."
 toc:
@@ -19,16 +19,16 @@ searchTags: ["mantelzorgwoning", "mantelzorgwoning vergunningvrij", "pré-mantel
 image: "../../assets/images/blog/mantelzorgwoning-realiseren-header.jpg"
 imageAlt: "Vrijstaand houten bijgebouw met rode luiken in een bosrijke tuin, als voorbeeld van een losse wooneenheid"
 publishedDate: 2026-07-26
-updatedDate: 2026-07-26
+updatedDate: 2026-12-02
 readingTimeMinutes: 11
 wordCount: 2383
-relatedSlugs: ["opa-aanvragen", "wat-is-een-bopa", "principeverzoek-indienen"]
+relatedSlugs: ["familiewoning-mantelzorgwoning-vergunningvrij-2027", "opa-aanvragen", "wat-is-een-bopa"]
 breadcrumbLabel: "Mantelzorgwoning realiseren"
 ctaTitle: "Uw mantelzorgwoning laten toetsen"
 ctaDescription: "Donkers Advies beoordeelt of uw mantelzorgwoning vergunningvrij kan of dat een vergunning nodig is, en begeleidt zo nodig de aanvraag, in Noord-Brabant, Gelderland en Limburg. Dankzij ervaring binnen de gemeentelijke praktijk weet u snel welke route past, zeker bij een pré-mantelzorgwoning of een locatie in het buitengebied."
-ctaButtonLabel: "Neem vrijblijvend contact op"
+ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de aangrenzende procedures: <a href="/blog/opa-aanvragen/">een OPA aanvragen</a>, <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a> en <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>.'
+ctaExtra: 'Meer over de aangrenzende procedures: <a href="/blog/opa-aanvragen/">een OPA aanvragen</a>, <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a> en <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a>.'
 faq:
   - question: "Mag ik zonder vergunning een mantelzorgwoning plaatsen?"
     answer: "Vaak wel, als er een aantoonbare zorgrelatie is, de woning in het achtererfgebied staat en zij binnen de oppervlakte- en hoogteregels voor bijbehorende bouwwerken past. U moet de zorgbehoefte kunnen aantonen met een verklaring van bijvoorbeeld een huisarts of het CIZ. Veel gemeenten vragen daarnaast om een melding."
@@ -67,6 +67,8 @@ Twee dingen vallen daaraan op. De woning is er voor maximaal twee personen, en e
 Er zijn verschillende manieren om er een te realiseren: een losse, verplaatsbare unit in de tuin, een aanbouw aan de woning, een verbouwing van een bestaand bijgebouw zoals een garage, of het afsplitsen van een deel van de bestaande woning. Welke vorm u kiest, bepaalt mede welke regels gelden.
 
 <h2 id="vergunningvrij">Wanneer mag u vergunningvrij bouwen?</h2>
+
+Deze regels gelden tot de inwerkingtreding van het Besluit versterking regie volkshuisvesting, naar verwachting op 1 januari 2027. Daarna wordt de mantelzorgwoning landelijk geregeld, vervalt de mantelzorgverklaring en komt er een vergunningvrije familiewoning voor eerstegraads familie, ook zonder zorgvraag. Wat er precies verandert, leest u in het artikel over [de familiewoning en mantelzorgwoning vanaf 2027](/blog/familiewoning-mantelzorgwoning-vergunningvrij-2027/).
 
 Voor een bestaande mantelzorgsituatie is een mantelzorgwoning in veel gevallen vergunningvrij. Zij wordt dan behandeld als een bijbehorend bouwwerk, met een aantal soepeler regels omdat het om mantelzorg gaat. De kernvoorwaarden:
 
@@ -111,6 +113,8 @@ Boven de vergunningvrije maatvoering. Wilt u groter bouwen dan de regels toestaa
 Bij bepaalde locaties. Bij een bedrijfswoning, een agrarische woning of een locatie in het buitengebied kan een aanvullende toets nodig zijn, bijvoorbeeld omdat de mantelzorgwoning een naburig bedrijf niet mag belemmeren of omdat er voldoende afstand tot omliggende bebouwing moet zijn.
 
 In deze gevallen dient u de aanvraag in via het Omgevingsloket. Past de mantelzorgwoning binnen de regels van het omgevingsplan, dan gaat het om een binnenplanse [omgevingsplanactiviteit (OPA)](/blog/opa-aanvragen/). Wijkt zij daarvan af, dan is een [buitenplanse omgevingsplanactiviteit (BOPA)](/blog/wat-is-een-bopa/) nodig, met een ruimtelijke onderbouwing. Twijfelt u of uw plan haalbaar is, dan geeft een [principeverzoek](/blog/principeverzoek-indienen/) vooraf duidelijkheid.
+
+Staat de vergunning, of is duidelijk dat het vergunningvrij kan? Dan is de volgende stap de woning zelf. Wie een mantelzorgwoning wil kopen, kan kiezen uit kant-en-klare modellen of een woning op maat. Villea bouwt modulaire houten mantelzorgwoningen en plaatst ze compleet op het erf. Meer daarover leest u bij <a href="https://villea.nl/mantelzorgwoning-kopen/">mantelzorgwoning kopen</a>.
 
 <h2 id="einde-zorg">Wat gebeurt er als de mantelzorg eindigt?</h2>
 

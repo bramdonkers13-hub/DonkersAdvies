@@ -1,4 +1,23 @@
 {
+	"$schema": "https://openapi.vercel.sh/vercel.json",
+	"trailingSlash": true,
+	"cleanUrls": true,
+	"headers": [
+		{
+			"source": "/(.*)",
+			"headers": [
+				{ "key": "X-Content-Type-Options", "value": "nosniff" },
+				{ "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+				{ "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+				{ "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()" },
+				{ "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
+				{
+					"key": "Content-Security-Policy",
+					"value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self' https://formspree.io https://vitals.vercel-insights.com https://va.vercel-scripts.com; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+				}
+			]
+		}
+	],
 	"redirects": [
 		{ "source": "/index.html", "destination": "/", "permanent": true },
 		{ "source": "/principeverzoek.html", "destination": "/principeverzoek/", "permanent": true },
@@ -14,7 +33,7 @@
 		{ "source": "/bedankt.html", "destination": "/bedankt/", "permanent": true },
 		{ "source": "/blog/index.html", "destination": "/blog/", "permanent": true },
 		{ "source": "/blog/principeverzoek-indienen.html", "destination": "/blog/principeverzoek-indienen/", "permanent": true },
-		{ "source": "/blog/omgevingsplan-wijzigen.html", "destination": "/blog/omgevingsplan-wijzigen/", "permanent": true },
+		{ "source": "/blog/omgevingsplan-wijzigen.html", "destination": "/blog/bestemmingsplan-wijzigen-omgevingswet/", "permanent": true },
 		{ "source": "/blog/opa-aanvragen.html", "destination": "/blog/opa-aanvragen/", "permanent": true },
 		{ "source": "/blog/wat-is-een-bopa.html", "destination": "/blog/wat-is-een-bopa/", "permanent": true },
 		{
@@ -34,7 +53,7 @@
 		},
 		{
 			"source": "/blog/omgevingsplan-wijzigen-stappenplan.html",
-			"destination": "/blog/omgevingsplan-wijzigen/",
+			"destination": "/blog/bestemmingsplan-wijzigen-omgevingswet/",
 			"permanent": true
 		},
 		{
@@ -46,6 +65,19 @@
 			"source": "/blog/omgevingsvergunning-opa-aanvragen.html",
 			"destination": "/blog/opa-aanvragen/",
 			"permanent": true
-		}
+		},
+		{ "source": "/blog/omgevingsplan-wijzigen/", "destination": "/blog/bestemmingsplan-wijzigen-omgevingswet/", "permanent": true },
+		{ "source": "/blog/wat-is-egy-bopa/", "destination": "/blog/wat-is-een-bopa/", "permanent": true },
+		{ "source": "/blog/wat-is-en-bopa/", "destination": "/blog/wat-is-een-bopa/", "permanent": true },
+		{ "source": "/blog/wat-is-ena-bopa/", "destination": "/blog/wat-is-een-bopa/", "permanent": true },
+		{ "source": "/blog/wat-is-een-enbopa/", "destination": "/blog/wat-is-een-bopa/", "permanent": true },
+		{ "source": "/blog/wat-is-a-bopa.html", "destination": "/blog/wat-is-een-bopa/", "permanent": true },
+		{ "source": "/blog/wat-is-a-bopa/", "destination": "/blog/wat-is-een-bopa/", "permanent": true },
+		{
+			"source": "/blog/wat-is-een-bopa-procedure-termijnen-en-kosten-uitgelegd/",
+			"destination": "/blog/wat-is-een-bopa/",
+			"permanent": true
+		},
+		{ "source": "/sitemap.xml", "destination": "/sitemap-index.xml", "permanent": true }
 	]
 }

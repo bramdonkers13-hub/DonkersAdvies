@@ -30,7 +30,7 @@ ctaTitle: "Uw plan in Wijchen laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, zet het plan tegen het toetsingskader, stelt het principeverzoek op en begeleidt de formele procedure tot en met de vergunning. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg of uw plan voldoende scoort en of het financieel uitkomt."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>.'
 faq:
   - question: "Wat is het kleinschalig woningbouwinitiatief in Wijchen?"
     answer: "Dat is het toetsingskader voor plannen waarbij één woning wordt toegevoegd, waaronder ook VAB-locaties vallen. Uw plan wordt beoordeeld op vier thema's: ruimtelijke kwaliteit, duurzaam ruimtegebruik, passende ontwikkeling en behoefte. Om aan de minimale kwaliteitseisen te voldoen moet uw initiatief binnen die thema's ten minste vier punten behalen. De gemeente vraagt u die toets vooraf zelf te doen."

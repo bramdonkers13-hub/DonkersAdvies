@@ -31,7 +31,7 @@ ctaTitle: "Uw plan in Lingewaard laten beoordelen"
 ctaDescription: "Donkers Advies beoordeelt of uw initiatief kansrijk is, bereidt het vooroverleg of de intaketafel voor en begeleidt de formele procedure tot en met de vergunning of vaststelling. Dankzij ervaring met de beoordelingspraktijk van gemeenten weet u vroeg of uw plan haalbaar is, wat het gaat kosten en hoe u het in één ronde door de intake krijgt."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">wat is een BOPA</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
+ctaExtra: 'Meer over de procedures: <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>, <a href="/blog/principeverzoek-indienen/">een principeverzoek indienen</a> en <a href="/blog/ruimtelijke-onderbouwing-bopa/">de ruimtelijke onderbouwing</a>. Meer over het provinciale kader: <a href="/blog/bopa-principeverzoek-gelderland/">bouwplannen in Gelderland</a>.'
 faq:
   - question: "Wat kost een intaketafel in Lingewaard?"
     answer: "Voor de intaketafel betaalt u leges van 750 euro per intaketafel. Is een tweede behandeling nodig, bijvoorbeeld omdat uw plan onvoldoende was uitgewerkt, dan betaalt u opnieuw. Een volledige en overtuigende eerste indiening bespaart u dus direct geld. Tarieven worden periodiek aangepast; controleer de actuele legesverordening."
