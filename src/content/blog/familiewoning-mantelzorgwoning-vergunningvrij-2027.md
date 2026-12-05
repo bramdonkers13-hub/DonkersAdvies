@@ -33,7 +33,7 @@ ctaTitle: "Uw familiewoning of mantelzorgwoning laten toetsen"
 ctaDescription: "Past uw plan straks binnen de vergunningvrije regeling, of heeft u toch een vergunning nodig? Ik reken voor uw perceel uit hoeveel ruimte u heeft, beoordeel of de woning in het achtererfgebied past en begeleid zo nodig de aanvraag."
 ctaButtonLabel: "Vraag een vrijblijvend adviesgesprek aan"
 ctaButtonHref: "/#contact"
-ctaExtra: 'Meer lezen: <a href="/blog/mantelzorgwoning-realiseren/">de mantelzorgwoning onder de huidige regels</a>, <a href="/blog/woning-bouwen-buiten-bouwvlak/">een woning bouwen buiten het bouwvlak</a> en <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>.'
+ctaExtra: 'Meer lezen: <a href="/blog/mantelzorgwoning-realiseren/">de mantelzorgwoning onder de huidige regels</a>, <a href="/blog/woning-bouwen-buiten-bouwvlak/">een woning bouwen buiten het bouwvlak</a> en <a href="/blog/wat-is-een-bopa/">de BOPA-procedure</a>. Past uw plan niet vergunningvrij, dan help ik u met <a href="/buitenplanse-omgevingsplanactiviteit/">de BOPA-aanvraag</a>.'
 faq:
   - question: "Is een familiewoning vanaf 2027 vergunningvrij?"
     answer: "Naar verwachting wel, vanaf 1 januari 2027. Het Besluit versterking regie volkshuisvesting maakt een familiewoning in het achtererfgebied van een bestaande woning vergunningvrij, voor eerstegraads familie en hun huishouden. Het besluit was op 2 december 2026 nog niet in het Staatsblad gepubliceerd, dus de datum is een verwachting."

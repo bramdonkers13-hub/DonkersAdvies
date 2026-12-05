@@ -6,34 +6,34 @@ const pages = {
 		description: 'Ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet.',
 	},
 	home: {
-		title: 'Donkers Advies | Ruimtelijk adviesbureau Omgevingswet',
+		title: 'Adviesbureau ruimtelijke ordening',
 		description:
-			'Ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet. Donkers Advies begeleidt principeverzoeken, OPA, BOPA en wijzigingen van het omgevingsplan.',
+			'Past uw plan niet in het omgevingsplan? Ik begeleid uw principeverzoek, OPA, BOPA of bestemmingsplanwijziging, met ervaring uit de gemeentelijke praktijk.',
 	},
 	principeverzoek: {
-		title: 'Principeverzoek opstellen en indienen bij de gemeente',
+		title: 'Principeverzoek opstellen en indienen',
 		description:
-			'Toets of de gemeente meewerkt voordat u investeert in onderzoeken. Ik stel uw principeverzoek op, dien het in en begeleid het tot de reactie van de gemeente.',
+			'Eerst weten of de gemeente meewerkt, voordat u investeert? Ik stel uw principeverzoek op en dien het in. Ik beoordeelde ze zelf in de gemeentelijke praktijk.',
 	},
 	omgevingsplanactiviteit: {
-		title: 'OPA aanvragen: omgevingsvergunning en begeleiding',
+		title: 'OPA-vergunning aanvragen met begeleiding',
 		description:
-			'Past uw plan binnen het omgevingsplan maar is er een vergunning nodig? Ik stel uw OPA-aanvraag op en begeleid de procedure tot de vergunning er ligt.',
+			'Past uw plan binnen het omgevingsplan, maar is een vergunning nodig? Ik stel uw OPA-aanvraag compleet op en begeleid de procedure. Beslistermijn: 8 weken.',
 	},
 	'buitenplanse-omgevingsplanactiviteit': {
-		title: 'BOPA aanvragen: onderbouwing, procedure en kosten',
+		title: 'BOPA aanvragen met begeleiding',
 		description:
-			'Wijkt uw plan af van het omgevingsplan? Ik stel de ruimtelijke onderbouwing op en begeleid uw BOPA-aanvraag tot het besluit, met kennis van de beoordeling.',
+			'Wijkt uw plan af van het omgevingsplan? Ik stel de ruimtelijke onderbouwing op en begeleid uw BOPA tot het besluit. Ik ken de beoordeling van binnenuit.',
 	},
 	'wijziging-omgevingsplan': {
-		title: 'Bestemmingsplan of omgevingsplan wijzigen',
+		title: 'Bestemmingsplan of omgevingsplan laten wijzigen',
 		description:
-			'Moet het omgevingsplan worden gewijzigd voor uw plan? Ik verzorg de motivering, de planregels en de afstemming, en begeleid het traject tot de vaststelling.',
+			'Moeten de regels van het bestemmingsplan, nu omgevingsplan, voor uw plan veranderen? Ik verzorg onderbouwing, planregels en overleg tot de vaststelling.',
 	},
 	'ruimtelijke-onderbouwing': {
 		title: 'Ruimtelijke onderbouwing laten opstellen',
 		description:
-			'Heeft de gemeente gezegd dat u een ruimtelijke onderbouwing nodig heeft? Ik stel het document op, regel de onderzoeken en begeleid uw aanvraag tot het besluit.',
+			'Vraagt de gemeente om een ruimtelijke onderbouwing? Ik stel hem op, regel de onderzoeken en weet hoe de gemeente hem leest: ik heb ze zelf beoordeeld.',
 	},
 };
 

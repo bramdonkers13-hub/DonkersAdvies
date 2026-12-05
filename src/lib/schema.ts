@@ -21,6 +21,13 @@ export function organizationSchema() {
 		email: business.email,
 		telephone: business.phoneIntl,
 		identifier: business.kvk,
+		logo: `${business.url}/brand_assets/favicon-192x192.png`,
+		founder: {
+			'@type': 'Person',
+			name: business.ownerName,
+			jobTitle: business.ownerJobTitle,
+			url: `${business.url}/over-ons/`,
+		},
 		description:
 			'Ruimtelijk adviesbureau gespecialiseerd in de Omgevingswet. Donkers Advies begeleidt particulieren en ondernemers bij principeverzoeken, omgevingsvergunningen (OPA en BOPA) en wijzigingen van het omgevingsplan.',
 		serviceType: 'Ruimtelijke ordening advies',
@@ -165,6 +172,7 @@ export function blogPostingSchema(params: {
 			'@type': 'Person',
 			name: business.ownerName,
 			jobTitle: business.ownerJobTitle,
+			url: `${business.url}/over-ons/`,
 			worksFor: { '@id': ORGANIZATION_ID },
 		},
 		publisher: {
