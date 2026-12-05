@@ -118,6 +118,8 @@ Een veelgehoorde en te absolute stelling is dat een principeverzoek nooit via he
 
 Praktisch advies: noem in uw eigen correspondentie de term die uw gemeente op haar website hanteert. Dat scheelt misverstanden bij de intake en voorkomt dat uw verzoek in de verkeerde werkstroom belandt.
 
+Hoe dat in de praktijk uitpakt, verschilt per gemeente. Zo werkt [Nijmegen](/blog/woning-splitsen-verkameren-nijmegen/) met een conceptverzoek, kennen [Bernheze](/blog/bopa-principeverzoek-bernheze/) en [Oss](/blog/bopa-principeverzoek-oss/) een intaketafel en verloopt het vooroverleg in [Berg en Dal](/blog/bopa-vooroverleg-berg-en-dal/) via de ODGM. De werkwijze per gemeente vindt u in de overzichten voor [Noord-Brabant](/blog/bopa-principeverzoek-noord-brabant/) en [Gelderland](/blog/bopa-principeverzoek-gelderland/), en voor Limburg op de pagina's over [Gennep](/blog/bopa-principeverzoek-gennep/) en [Mook en Middelaar](/blog/bopa-principeverzoek-mook-en-middelaar/).
+
 <h2 id="wanneer-zinvol">Wanneer is een principeverzoek zinvol, en wanneer niet?</h2>
 
 Een principeverzoek is geen standaardstap. Het kost geld en tijd, en er zijn situaties waarin het puur verlies is.

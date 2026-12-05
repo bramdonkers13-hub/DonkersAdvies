@@ -11,6 +11,7 @@ interface Props {
 }
 
 const { image, position = '50% 50%' } = Astro.props;
+import { provinciePagina } from '../../data/werkgebied';
 ---
 
 <!-- Contact: foto met uitnodiging, e-mail en telefoon links, het aanvraagformulier rechts (scene: contact-streak). -->
@@ -21,7 +22,7 @@ const { image, position = '50% 50%' } = Astro.props;
 			<h2 id="contact-title" class="m-text-3 ct-title">Benieuwd of uw plan kan?</h2>
 			<p class="m-text ct-lead">Neem vrijblijvend contact op. U ontvangt binnen één werkdag een reactie.</p>
 			<div class="ct-direct"><a class="m-link ct-mail" href={`mailto:${business.email}`}>{business.email}</a><a class="m-link ct-phone" href={`tel:${business.phoneIntl}`}>{business.phoneDisplay}</a></div>
-			<p class="m-text-2 ct-area">Werkgebied: Noord-Brabant, Gelderland en Limburg</p>
+			<p class="m-text-2 ct-area">Werkgebied: <a class="m-link" href={provinciePagina['Noord-Brabant']}>Noord-Brabant</a>, <a class="m-link" href={provinciePagina['Gelderland']}>Gelderland</a> en Limburg</p>
 		</div>
 		<form class="ct-form" action={business.formspreeEndpoint} method="post">
 			<input type="hidden" name="_subject" value="Nieuwe aanvraag via donkersadvies.nl" />

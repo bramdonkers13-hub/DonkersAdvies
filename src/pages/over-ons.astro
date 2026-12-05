@@ -13,12 +13,13 @@ const description =
 	'Bram Donkers, ruimtelijk adviseur met ervaring in de gemeentelijke praktijk. Vanuit Nijmegen begeleid ik plannen in Noord-Brabant, Gelderland en Limburg.';
 
 /** Vier kerngegevens onder de foto; de translate-waarden horen bij de scene studio-register. */
-const facts = [
+const facts: { label: string; value: string; html?: string; from: string }[] = [
 	{ label: 'Specialisme', value: 'Omgevingsplan, ETFAL-toetsing en procedures', from: '90px' },
 	{ label: 'Achtergrond', value: 'Ervaring binnen de gemeentelijke praktijk', from: '150px' },
 	{ label: 'Aanspreekpunt', value: 'Eén adviseur van begin tot eind', from: '70px' },
-	{ label: 'Werkgebied', value: 'Noord-Brabant, Gelderland en Limburg', from: '130px' },
+	{ label: 'Werkgebied', value: 'Noord-Brabant, Gelderland en Limburg', html: `<a class="m-link" href="${provinciePagina['Noord-Brabant']}">Noord-Brabant</a>, <a class="m-link" href="${provinciePagina['Gelderland']}">Gelderland</a> en Limburg`, from: '130px' },
 ];
+import { provinciePagina } from '../data/werkgebied';
 ---
 
 <SiteLayout
@@ -48,7 +49,7 @@ const facts = [
 			<figure class="st-room"><Image class="st-room__img" src={landscape} alt="Koeien in een weiland onder een blauwe lucht met stapelwolken" widths={[640, 1200, 1800]} sizes="94vw" /></figure>
 			<ul class="st-team" data-8b-items=":scope > .st-person">
 				{facts.map((fact) => (
-					<li class="st-person" style={`--studio-li-st-person-translate-from-2: ${fact.from}`}><p class="m-text-2">{fact.label}</p><p class="m-text-5">{fact.value}</p></li>
+					<li class="st-person" style={`--studio-li-st-person-translate-from-2: ${fact.from}`}><p class="m-text-2">{fact.label}</p>{fact.html ? <p class="m-text-5" set:html={fact.html} /> : <p class="m-text-5">{fact.value}</p>}</li>
 				))}
 			</ul>
 		</div>

@@ -194,6 +194,8 @@ Realistisch: een eenvoudig traject zonder zware onderzoeken loopt van eerste ges
 
 De kosten bestaan uit drie delen: gemeentelijke leges voor de behandeling van de aanvraag, onderzoekskosten die u rechtstreeks aan de onderzoeksbureaus betaalt, en advieskosten voor het opstellen en begeleiden van de aanvraag. De leges verschillen per gemeente en hangen doorgaans af van de bouwsom of het type activiteit. Bij aangewezen bouwactiviteiten komt daar het kostenverhaal bij, en de plankosten die daaronder vallen mogen dan niet ook nog via de leges in rekening worden gebracht.
 
+Hoe het vooroverleg en de behandeling in uw eigen gemeente verlopen, leest u op de gemeentepagina's, bijvoorbeeld voor [Nijmegen](/blog/woning-splitsen-verkameren-nijmegen/), [Wijchen](/blog/bopa-principeverzoek-wijchen/), [Oss](/blog/bopa-principeverzoek-oss/) en [Gennep](/blog/bopa-principeverzoek-gennep/). Een overzicht per provincie staat bij [Noord-Brabant](/blog/bopa-principeverzoek-noord-brabant/) en [Gelderland](/blog/bopa-principeverzoek-gelderland/).
+
 Een principeverzoek vooraf kost tijd en leges, maar voorkomt dat u onderzoekskosten maakt voor een plan dat de gemeente uiteindelijk niet ziet zitten. Dat is doorgaans de grootste besparing die er te halen valt.
 
 <h2 id="voorbeeld">Praktijkvoorbeeld uit Noord-Brabant</h2>

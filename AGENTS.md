@@ -182,8 +182,10 @@ Edit these instead of hard-coding values in pages:
   `siteServices` (the five service pages: dropdown, mobile menu, 404 page and the OfferCatalog in
   `organizationSchema`), `siteFooterNav` and `siteFooterMore` (the two footer columns).
   Adding a service means adding it to `siteServices` and creating its page in `src/pages/`.
-- **`src/data/werkgebied.ts`** — provinces and municipalities with their blog pages (from main);
-  not rendered on the site at the moment.
+- **`src/data/werkgebied.ts`** — provinces and municipalities with their blog pages and, per
+  municipality, its neighbours (`buren`). Feeds the footer column Werkgebied, the province links in
+  `ContactSection` and on Over ons, and the line "Gemeenten in de buurt" under each municipality
+  post. A new municipality post goes here too, with its neighbours (and add it to theirs).
 
 ## Component catalogue
 

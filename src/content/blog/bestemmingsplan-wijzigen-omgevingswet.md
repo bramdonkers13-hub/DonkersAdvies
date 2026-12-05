@@ -168,6 +168,8 @@ Er is nog een reden om voor deze route te kiezen die weinig wordt genoemd. Een B
 
 Twijfelt u tussen deze routes, begin dan niet met de formele aanvraag maar met [een principeverzoek indienen](/blog/principeverzoek-indienen/). U legt uw plan voor aan de gemeente en krijgt een niet-bindende reactie. Dat scheelt onderzoekskosten, want pas na die reactie weet u welke onderzoeken werkelijk nodig zijn. Bij een BOPA is dat vrijwel altijd verstandig.
 
+Hoe uw gemeente met zo'n verzoek omgaat, verschilt. Op de gemeentepagina's leest u de lokale werkwijze, bijvoorbeeld voor [Nijmegen](/blog/woning-splitsen-verkameren-nijmegen/), [Wijchen](/blog/bopa-principeverzoek-wijchen/), [Deurne](/blog/bopa-principeverzoek-deurne/), [Land van Cuijk](/blog/bopa-principeverzoek-land-van-cuijk/) en [Mook en Middelaar](/blog/bopa-principeverzoek-mook-en-middelaar/). Een overzicht per provincie staat bij [Noord-Brabant](/blog/bopa-principeverzoek-noord-brabant/) en [Gelderland](/blog/bopa-principeverzoek-gelderland/).
+
 <h2 id="noord-brabant">Wat betekent dit in Noord-Brabant?</h2>
 
 Een gemeentelijk ja is in Brabant niet altijd genoeg. De Omgevingsverordening Noord-Brabant stelt instructieregels waaraan de gemeente is gebonden, en die werken door in de beoordeling van uw aanvraag. Werkt een provinciale regel tegen uw plan, dan kan de gemeente de vergunning niet verlenen, hoe positief zij zelf ook is.

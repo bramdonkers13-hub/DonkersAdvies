@@ -270,7 +270,8 @@ select.m-field__input { appearance: none; cursor: pointer; padding-right: 28px; 
 /* ─── section:footer ─── */
 @layer sections {
   #footer { background: var(--color-3); color: var(--color-6); padding: clamp(56px, 7vw, 96px) var(--space-1) 0; }
-  #footer .ft-top { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px 24px; align-items: start; }
+  #footer .ft-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px 24px; align-items: start; }
+  #footer .ft-head { opacity: .6; }
   #footer .ft-top > .ft-list:last-child { justify-self: end; }  #footer .ft-top .m-text-7 { max-width: 34ch; }
   #footer .ft-brand { display: grid; gap: 18px; align-content: start; }
   #footer .ft-logo { width: clamp(150px, 14vw, 190px); height: auto; }

@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import logoWit from '../../assets/images/site/logo-wit.png';
 import { business } from '../../data/business';
 import { siteFooterNav, siteFooterMore } from '../../data/navigation';
+import { footerWerkgebied } from '../../data/werkgebied';
 
 const year = new Date().getFullYear();
 ---
@@ -14,6 +15,10 @@ const year = new Date().getFullYear();
 			<div class="ft-brand"><Image class="ft-logo" src={logoWit} alt={business.name} widths={[400, 640]} sizes="190px" /></div>
 			<ul class="ft-list" data-8b-items=":scope > li">
 				{siteFooterNav.map((item) => <li><a class="m-link" href={item.href}>{item.label}</a></li>)}
+			</ul>
+			<ul class="ft-list" aria-label="Werkgebied" data-8b-items=":scope > li">
+				<li><p class="m-text-7 ft-head">Werkgebied</p></li>
+				{footerWerkgebied.map((item) => <li><a class="m-link" href={item.href}>{item.label}</a></li>)}
 			</ul>
 			<ul class="ft-list" data-8b-items=":scope > li">
 				<li><a class="m-link" href={`mailto:${business.email}`}>{business.email}</a></li>

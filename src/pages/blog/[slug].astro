@@ -6,6 +6,7 @@ import ContactSection from '../../components/site/ContactSection.astro';
 import RelatedPosts from '../../components/site/service/RelatedPosts.astro';
 import { formatDateNL, isoDate } from '../../utils/formatDate';
 import { business } from '../../data/business';
+import { gemeenteBijPad } from '../../data/werkgebied';
 import { absoluteUrl } from '../../utils/seo';
 import { blogPostingSchema, breadcrumbSchema, faqSchema } from '../../lib/schema';
 import landscape from '../../assets/images/site/landscape-buitengebied.jpg';
@@ -26,6 +27,7 @@ const { data } = post;
 const { Content } = await render(post);
 
 const path = `/blog/${post.id}/`;
+const gemeente = gemeenteBijPad(`/blog/${post.id}/`);
 const ogImage = await getImage({ src: data.image, width: 1200, height: 630, fit: 'cover' });
 const showUpdated = data.updatedDate.getTime() !== data.publishedDate.getTime();
 
@@ -155,6 +157,17 @@ const ctaHref = data.ctaButtonHref === '/#contact' ? '#contact' : data.ctaButton
 						<svg class="m-btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path></svg>
 					</a>
 					{data.ctaExtra && <p class="bp-next__more" set:html={data.ctaExtra} />}
+					{gemeente && (
+						<p class="bp-next__more">
+							{gemeente.burenLabel ?? 'Gemeenten in de buurt'}:{' '}
+							{gemeente.buren.map((b, i) => (
+								<>
+									<a href={b.path}>{b.name}</a>
+									{i < gemeente.buren.length - 2 ? ', ' : i === gemeente.buren.length - 2 ? ' en ' : '.'}
+								</>
+							))}
+						</p>
+					)}
 				</div>
 			</div>
 		</div>
