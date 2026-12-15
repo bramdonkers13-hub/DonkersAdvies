@@ -47,6 +47,8 @@
   .prose ol { list-style: decimal; padding-left: 1.4em; }
   .prose ol > li::marker { color: var(--color-5); font-weight: 500; }
   .prose .table-wrap { overflow-x: auto; }
+  .prose img { width: 100%; height: auto; border: 1px solid color-mix(in srgb, var(--color-3) 14%, transparent); border-radius: var(--radius-1); }
+  .prose p:has(> img) + p > em:only-child { display: block; font-size: 14px; line-height: 1.5; color: var(--color-7); }
   .prose table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
   .prose th, .prose td { padding: 12px 14px 12px 0; border-bottom: 1px solid color-mix(in srgb, var(--color-3) 14%, transparent); text-align: left; vertical-align: top; }
   .prose th { color: var(--color-3); font-weight: 500; border-bottom-color: var(--color-3); }
