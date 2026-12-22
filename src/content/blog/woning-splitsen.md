@@ -16,7 +16,6 @@ toc:
   - { label: "Zo pakt u het aan", anchor: "stappenplan" }
   - { label: "Kosten en doorlooptijd", anchor: "kosten" }
   - { label: "Veelgemaakte fouten", anchor: "fouten" }
-  - { label: "Voorbeeld", anchor: "voorbeeld" }
   - { label: "Veelgestelde vragen", anchor: "faq" }
   - { label: "Conclusie", anchor: "conclusie" }
   - { label: "Bronnen", anchor: "bronnen" }
@@ -27,8 +26,8 @@ image: "../../assets/images/blog/principeverzoek-afgewezen-header.jpg"
 imageAlt: "Straat met bestaande woningen langs het water"
 publishedDate: 2026-12-22
 updatedDate: 2026-12-22
-readingTimeMinutes: 17
-wordCount: 3667
+readingTimeMinutes: 16
+wordCount: 3499
 relatedSlugs: ["principeverzoek-indienen", "woning-splitsen-verkameren-nijmegen", "wat-is-een-bopa"]
 breadcrumbLabel: "Woning splitsen"
 ctaTitle: "Weten of u uw woning mag splitsen?"
@@ -272,16 +271,6 @@ De wettelijke beslistermijn voor de omgevingsvergunning is in de reguliere proce
 - Een pand kopen om te splitsen zonder ontbindende voorwaarde.
 - In het buitengebied de provincie overslaan, of de veehouderij aan de overkant.
 - Beleid van een andere gemeente als maatstaf nemen. Wat in de ene gemeente mag, is een dorp verderop uitgesloten.
-
-<h2 id="voorbeeld">Voorbeeld: een langgevelboerderij voor twee huishoudens</h2>
-
-Stel, een echtpaar woont in een langgevelboerderij van 320 vierkante meter in het Brabantse buitengebied. Het woonhuis is te groot geworden en het voormalige stalgedeelte, dat al bij de woning hoort, staat grotendeels leeg. Zij willen er een tweede woning in maken en die later verkopen.
-
-Het omgevingsplan staat één woning toe, dus is een BOPA nodig. De boerderij is geen monument, maar wel herkenbaar in het landschap. De onderbouwing moet daarom eerst laten zien waarom het pand beeldbepalend is. Daarna volgt de tegenprestatie: een vervallen schuur wordt gesloopt, de gevelindeling blijft behouden en het erf krijgt weer een haag en een boomgaard. Een geurberekening laat zien of de veehouderij verderop een belemmering vormt.
-
-Met een principeverzoek weet het echtpaar of gemeente en provincie deze lijn volgen, voordat de architect het plan volledig uitwerkt. Zou het alleen gaan om een inwonende ouder, dan was de vergunningvrije familiewoning waarschijnlijk de snellere weg geweest.
-
-*Dit is een fictief voorbeeld ter illustratie van de aanpak.*
 
 <h2 id="faq">Veelgestelde vragen</h2>
 
