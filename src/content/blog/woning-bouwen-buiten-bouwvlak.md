@@ -137,7 +137,7 @@ De gemeente heeft bij deze routekeuze vaak het laatste woord. Daarom begint u ni
 
 <h2 id="noord-brabant">Bouwen in het buitengebied: het Brabantse provinciale spoor</h2>
 
-Ligt uw perceel in het buitengebied, dan komt er een laag bij die buiten Noord-Brabant vaak wordt onderschat en die hier meestal beslissend is. De Omgevingsverordening Noord-Brabant maakt een strikt onderscheid tussen stedelijk en landelijk gebied, en stelt instructieregels die via artikel 8.0c van het Besluit kwaliteit leefomgeving doorwerken in de beoordeling van uw plan.
+Ligt uw perceel in het buitengebied, dan komt er een laag bij die buiten Noord-Brabant vaak wordt onderschat en die hier meestal beslissend is. De Omgevingsverordening Noord-Brabant maakt een strikt onderscheid tussen stedelijk en landelijk gebied, en stelt instructieregels die via artikel 8.0b van het Besluit kwaliteit leefomgeving doorwerken in de beoordeling van uw plan.
 
 Het uitgangspunt van de provincie is streng: nieuwvestiging van burgerwoningen in het landelijk gebied is in beginsel niet toegestaan. De achterliggende gedachte is dat het buitengebied bedoeld is voor functies die daar thuishoren, en dat verstening van het landschap moet worden tegengegaan. Een gemeente die positief tegenover uw plan staat, kan daardoor toch geen medewerking verlenen, simpelweg omdat de provincie een nieuwe woning op die plek niet toelaat.
 
@@ -334,7 +334,7 @@ Begin met <a href="/principeverzoek/">een principeverzoek laten opstellen</a>. H
 <h2 id="bronnen">Bronnen</h2>
 
 - Omgevingswet, artikelen 16.15a, 16.55 en 16.65 (wetten.overheid.nl)
-- Besluit kwaliteit leefomgeving, artikelen 8.0a en 8.0c (wetten.overheid.nl)
+- Besluit kwaliteit leefomgeving, artikelen 8.0a en 8.0b (wetten.overheid.nl)
 - Besluit bouwwerken leefomgeving, artikel 2.29 en verder (wetten.overheid.nl)
 - Bruidsschat, artikelen 22.27 en 22.36 (onderdeel van het tijdelijke deel omgevingsplan)
 - Informatiepunt Leefomgeving: bijbehorende bouwwerken, stappenplan vergunningvrij bouwen (iplo.nl)

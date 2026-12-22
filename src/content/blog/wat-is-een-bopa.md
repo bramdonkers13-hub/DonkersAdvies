@@ -206,7 +206,7 @@ Twee dingen bepaalden het verloop. In de ruimtelijke onderbouwing is bijzondere 
 
 <h2 id="noord-brabant">Noord-Brabant: waarom een gemeentelijk ja niet genoeg is</h2>
 
-In Noord-Brabant is er een extra laag die buiten de provincie vaak wordt onderschat. De Omgevingsverordening Noord-Brabant bevat instructieregels waaraan de gemeente gebonden is, en die op grond van artikel 8.0c Bkl doorwerken in de beoordeling van uw BOPA. Werken die regels tegen uw plan, dan kan het college positief zijn en toch geen vergunning verlenen.
+In Noord-Brabant is er een extra laag die buiten de provincie vaak wordt onderschat. De Omgevingsverordening Noord-Brabant bevat instructieregels waaraan de gemeente gebonden is, en die op grond van artikel 8.0b Bkl doorwerken in de beoordeling van uw BOPA. Werken die regels tegen uw plan, dan kan het college positief zijn en toch geen vergunning verlenen.
 
 De onderwerpen die in het landelijk gebied het vaakst beslissend zijn: de begrenzing van stedelijk en landelijk gebied, de verplichte investering in de kwaliteitsverbetering van het landschap, het Natuur Netwerk Brabant, en de regels voor veehouderijen. Voor woningbouw in het buitengebied bestaan daarnaast specifieke sporen, zoals Ruimte voor Ruimte en de [Maatwerkregeling omgevingskwaliteit](/blog/maatwerkregeling-omgevingskwaliteit/).
 

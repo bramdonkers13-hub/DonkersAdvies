@@ -154,7 +154,7 @@ Heeft uw gemeente geen VAB-beleid, dan betekent dat niet dat het niet kan. Het b
 
 <h2 id="noord-brabant">Noord-Brabant: sloop, kwaliteitsverbetering en het provinciale spoor</h2>
 
-Hier komt de laag die buiten de provincie stelselmatig wordt onderschat, en die in Brabant vaak beslissend is. De Omgevingsverordening Noord-Brabant stelt instructieregels waaraan de gemeente is gebonden, en die via artikel 8.0c van het Besluit kwaliteit leefomgeving doorwerken in de beoordeling van uw plan. De gemeente kan positief zijn en tóch geen medewerking verlenen, simpelweg omdat de provincie dat niet toelaat.
+Hier komt de laag die buiten de provincie stelselmatig wordt onderschat, en die in Brabant vaak beslissend is. De Omgevingsverordening Noord-Brabant stelt instructieregels waaraan de gemeente is gebonden, en die via artikel 8.0b van het Besluit kwaliteit leefomgeving doorwerken in de beoordeling van uw plan. De gemeente kan positief zijn en tóch geen medewerking verlenen, simpelweg omdat de provincie dat niet toelaat.
 
 ### De verplichte investering in kwaliteitsverbetering van het landschap
 
@@ -355,7 +355,7 @@ Begin met <a href="/principeverzoek/">een principeverzoek laten opstellen</a>. H
 <h2 id="bronnen">Bronnen</h2>
 
 - Omgevingswet, artikelen 16.15a, 16.55 en afdeling 13.6 (wetten.overheid.nl)
-- Besluit kwaliteit leefomgeving, artikelen 5.62, 5.85, 5.89e, 5.92, 5.96, 8.0a en 8.0c (wetten.overheid.nl)
+- Besluit kwaliteit leefomgeving, artikelen 5.62, 5.85, 5.89e, 5.92, 5.96, 8.0a en 8.0b (wetten.overheid.nl)
 - Omgevingsbesluit, artikel 8.13 (wetten.overheid.nl)
 - Omgevingsregeling, artikel 7.207b (wetten.overheid.nl)
 - Raad van State, 18 december 2024, ECLI:NL:RVS:2024:4923 (intern salderen)
