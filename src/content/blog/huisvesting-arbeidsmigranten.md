@@ -17,7 +17,6 @@ toc:
   - { label: "Zo pakt u het aan", anchor: "stappenplan" }
   - { label: "Kosten en doorlooptijd", anchor: "kosten" }
   - { label: "Veelgemaakte fouten", anchor: "fouten" }
-  - { label: "Voorbeeld", anchor: "voorbeeld" }
   - { label: "Veelgestelde vragen", anchor: "faq" }
   - { label: "Conclusie", anchor: "conclusie" }
   - { label: "Bronnen", anchor: "bronnen" }
@@ -28,8 +27,8 @@ image: "../../assets/images/site/bedrijf-kassen.jpg"
 imageAlt: "Luchtfoto van een glastuinbouwgebied met kassen en bedrijfsgebouwen"
 publishedDate: 2026-12-22
 updatedDate: 2026-12-22
-readingTimeMinutes: 15
-wordCount: 3320
+readingTimeMinutes: 14
+wordCount: 3160
 relatedSlugs: ["wat-is-een-bopa", "ruimtelijke-onderbouwing-bopa", "bopa-principeverzoek-deurne"]
 breadcrumbLabel: "Huisvesting arbeidsmigranten"
 ctaTitle: "Weten of huisvesting op uw locatie kan?"
@@ -236,16 +235,6 @@ De beslistermijn is in de reguliere procedure acht weken, met een mogelijke verl
 - Uitgaan van het aantal bedden in plaats van een onderbouwde arbeidsbehoefte.
 - De buren pas informeren als de aanvraag al is ingediend.
 - Geen plan hebben voor de stille maanden. Mogen er dan mensen verblijven die ergens anders werken? Leg dat vooraf vast.
-
-<h2 id="voorbeeld">Voorbeeld: units bij een aardbeienteler</h2>
-
-Stel, een aardbeienteler heeft van april tot en met september veertig medewerkers nodig. Nu rijden zij elke dag vanuit drie plaatsen naar het bedrijf. Hij wil op zijn erf units plaatsen, binnen het bouwvlak.
-
-Het omgevingsplan staat bewoning van het erf alleen toe in de bedrijfswoning. In het vooroverleg blijkt dat de gemeente wil meewerken, als het om eigen werknemers gaat en de units buiten het seizoen niet worden gebruikt. De teler onderbouwt zijn arbeidsbehoefte per maand, verplaatst de units naar de kant van het erf waar geen buren slapen en legt een groene afscheiding aan. Omdat er een boomgaard aan het erf grenst, wordt eerst gekeken naar de spuitzone.
-
-Het beheerplan noemt één aanspreekpunt dat op het erf woont. De buren krijgen dat nummer ook. Met die onderdelen gaat het principeverzoek de deur uit, en pas na een positieve reactie bestelt hij de units.
-
-*Dit is een fictief voorbeeld ter illustratie van de aanpak.*
 
 <h2 id="faq">Veelgestelde vragen</h2>
 
