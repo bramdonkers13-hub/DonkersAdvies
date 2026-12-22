@@ -17,7 +17,6 @@ toc:
   - { label: "Zo pakt u het aan", anchor: "stappenplan" }
   - { label: "Kosten en doorlooptijd", anchor: "kosten" }
   - { label: "Veelgemaakte fouten", anchor: "fouten" }
-  - { label: "Voorbeeld", anchor: "voorbeeld" }
   - { label: "Veelgestelde vragen", anchor: "faq" }
   - { label: "Conclusie", anchor: "conclusie" }
   - { label: "Bronnen", anchor: "bronnen" }
@@ -28,8 +27,8 @@ image: "../../assets/images/hero-buitengebied.jpg"
 imageAlt: "Luchtfoto van het buitengebied met akkers, erven, bosranden en een dorp aan de horizon"
 publishedDate: 2026-12-22
 updatedDate: 2026-12-22
-readingTimeMinutes: 14
-wordCount: 3111
+readingTimeMinutes: 13
+wordCount: 2955
 relatedSlugs: ["ruimtelijke-onderbouwing-bopa", "agrarische-bestemming-wijzigen-naar-wonen", "woning-bouwen-buiten-bouwvlak"]
 breadcrumbLabel: "AERIUS-berekening"
 ctaTitle: "Een AERIUS-berekening nodig voor uw plan?"
@@ -210,16 +209,6 @@ Dat geldt ook voor de tijd. De berekening zelf is snel gemaakt zodra de gegevens
 - Een deel van het verkeer weglaten, of niet uitleggen waar het verkeer ophoudt mee te tellen.
 - De pdf meesturen zonder toelichting. Een ambtenaar ziet dan de uitkomst, maar niet waarom die klopt.
 - Het plan aanpassen, bijvoorbeeld met een extra woning of een kelder, en de berekening laten liggen.
-
-<h2 id="voorbeeld">Voorbeeld: twee woningen op een voormalig erf</h2>
-
-Stel, een echtpaar wil op een oud boerenerf een stal slopen en daar twee woningen bouwen. Een stikstofgevoelig natuurgebied ligt op een paar kilometer afstand. Hun eerste idee is om de oude stal van de berekening af te trekken.
-
-Dat mag in deze fase niet meer, dus de twee woningen worden op zichzelf doorgerekend. De gebruiksfase komt uit op 0,00 mol. De bouwfase niet. In de eerste versie is namelijk uitgegaan van oudere machines en van lange dagen sloopwerk.
-
-De aannemer levert daarna zijn werkelijke machinelijst, met bouwjaar, vermogen en draaiuren per week. Zijn graafmachine is veel nieuwer en het puin gaat in minder ritten weg dan gedacht. Met die gegevens komt ook de bouwfase op 0,00 mol uit. De machinelijst gaat als bijlage bij de berekening, en in het contract staat dat de aannemer met dit materieel werkt.
-
-*Dit is een fictief voorbeeld ter illustratie van de aanpak.*
 
 <h2 id="faq">Veelgestelde vragen</h2>
 
