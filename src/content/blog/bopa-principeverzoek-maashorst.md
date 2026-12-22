@@ -148,7 +148,7 @@ Dit is breder dan de landelijke familiewoning die naar verwachting per 1 januari
 
 ### Woning- en perceelsplitsing
 
-Splitsing is permanent en kent daarom strengere voorwaarden.
+Splitsing is permanent en kent daarom strengere voorwaarden. Welke vergunningen daarbij horen, leest u in [de algemene uitleg over een woning splitsen](/blog/woning-splitsen/).
 
 - In het stedelijk gebied toetst de gemeente het volkshuisvestelijke belang: de nieuwe woning moet binnen de betaalbaarheidsgrens van het Rijk vallen, tenzij het gaat om het behoud van een monument of beeldbepalend pand. Daarnaast spelen cultuurhistorie, leefbaarheid, parkeren, stedenbouw en milieu mee.
 - In het landelijk gebied is splitsing alleen mogelijk bij een rijksmonument, een gemeentelijk monument, een beeldbepalend pand of een woning met een karakteristieke of cultuurhistorische aanduiding in het omgevingsplan. Per woning mag maximaal de helft van het achtererfgebied met bijgebouwen worden bebouwd, tot 100 m², en meer bijgebouwen moeten in beginsel worden gesloopt. Een landschappelijke inpassing volgens categorie 2 van de landschapsregeling is verplicht.

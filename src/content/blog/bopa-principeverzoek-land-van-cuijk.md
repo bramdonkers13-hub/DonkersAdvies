@@ -190,7 +190,7 @@ Voor nieuwe functies zijn de kernrandzones het meest kansrijk: de randen rond de
 - <a href="/blog/agrarische-bestemming-wijzigen-naar-wonen/">Een agrarische bestemming wijzigen naar wonen</a>, met de geurtoets vooraf
 - Een niet-agrarisch bedrijf in een vrijkomende stal of loods
 - Een woning toevoegen in een kern of <a href="/blog/woning-bouwen-buiten-bouwvlak/">buiten het bouwvlak</a>
-- Een woning splitsen of kamerbewoning binnen het stedelijk gebied, waarvoor de gemeente in 2026 eigen beleidsregels vaststelde
+- Een [woning splitsen](/blog/woning-splitsen/) of kamerbewoning binnen het stedelijk gebied, waarvoor de gemeente in 2026 eigen beleidsregels vaststelde
 - Een <a href="/blog/mantelzorgwoning-realiseren/">mantelzorgwoning</a> die niet vergunningvrij is
 - Een woonzorginitiatief
 - Recreatie of verblijfsrecreatie in de Maasvallei of de Peelzoom
