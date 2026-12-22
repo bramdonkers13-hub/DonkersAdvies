@@ -124,7 +124,7 @@ Bij een BOPA kan de gemeenteraad gevallen aanwijzen waarin hij een bindend advie
 </thead>
 <tbody>
 <tr><td><strong>Woningen</strong></td><td>14 of meer woningen in bestaand stedelijk gebied, tenzij de raad al een stedenbouwkundig plan heeft vastgesteld</td><td>Toevoegen van één of meer woningen</td></tr>
-<tr><td><strong>Huisvesting arbeidsmigranten en kwetsbare groepen</strong></td><td>Altijd</td><td>Altijd</td></tr>
+<tr><td><strong><a href="/blog/huisvesting-arbeidsmigranten/">Huisvesting arbeidsmigranten</a> en kwetsbare groepen</strong></td><td>Altijd</td><td>Altijd</td></tr>
 <tr><td><strong>Bedrijven in de kom of op een bedrijventerrein</strong></td><td>Vanaf milieucategorie 3.2</td><td>Bedrijven, detailhandel en horeca, ongeacht categorie</td></tr>
 <tr><td><strong>Bedrijven in het buitengebied</strong></td><td>Boven 5.000 m², behalve categorie 1 en 2</td><td>Boven 5.000 m²</td></tr>
 <tr><td><strong>Agrarisch, geen veehouderij</strong></td><td>Nieuwvestiging; bouwvlak groter dan 2,5 hectare; glastuinbouw groter dan 3,5 hectare; overige bedrijven groter dan 1,5 hectare</td><td>Dezelfde drempels</td></tr>
