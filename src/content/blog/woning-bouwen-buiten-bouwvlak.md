@@ -178,7 +178,7 @@ Welke onderzoeken nodig zijn, volgt uit uw plan en uw locatie. Voor een nieuwe w
 <tr><td>Bodem</td><td>Wonen vraagt een geschikte bodemkwaliteit</td><td>Verkennend onderzoek conform NEN 5740, zeker op voormalig agrarisch of bedrijfsmatig terrein</td></tr>
 <tr><td>Geluid</td><td>Nieuw geluidgevoelig gebouw nabij wegen of bedrijven</td><td>Ook geluid van naburige bedrijvigheid telt mee</td></tr>
 <tr><td>Geur</td><td>Nabijheid van veehouderijen, plus de omgekeerde werking</td><td>In het Brabantse buitengebied vaak beslissend. Zie hieronder</td></tr>
-<tr><td>Stikstof</td><td>Bouw- en gebruiksfase kunnen depositie geven</td><td>AERIUS-berekening voor beide fasen</td></tr>
+<tr><td>Stikstof</td><td>Bouw- en gebruiksfase kunnen depositie geven</td><td><a href="/blog/aerius-berekening/">AERIUS-berekening</a> voor beide fasen</td></tr>
 <tr><td>Soortenbescherming</td><td>Bij ingrepen in groen, sloten of bestaande opstallen</td><td>Seizoensgebonden. Onderzoek vóór sloop of kap</td></tr>
 <tr><td>Gebiedsbescherming</td><td>Ligging nabij Natura 2000 of het Natuur Netwerk Brabant</td><td>In het NNB gelden aanvullende provinciale regels en compensatie</td></tr>
 <tr><td>Water</td><td>Nieuwe verharding en invloed op het watersysteem</td><td>Stem vroeg af met het waterschap, berging vaak op eigen terrein</td></tr>
