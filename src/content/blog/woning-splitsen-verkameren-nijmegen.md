@@ -80,7 +80,7 @@ Waar het in de praktijk op neerkomt: voordat u een pand koopt met het oog op spl
 
 <h2 id="twee-vergunningen">Let op: vaak twee vergunningen</h2>
 
-Een tweede punt dat in Nijmegen regelmatig misgaat. Voor verkamering kunt u met twee verschillende vergunningstelsels te maken krijgen, die naast elkaar bestaan.
+Een tweede punt dat in Nijmegen regelmatig misgaat. De landelijke regels staan in [de algemene uitleg over een woning splitsen](/blog/woning-splitsen/). Voor verkamering kunt u met twee verschillende vergunningstelsels te maken krijgen, die naast elkaar bestaan.
 
 De omgevingsvergunning is de ruimtelijke toestemming: past kamerbewoning of splitsing hier, gelet op het woon- en leefklimaat. Daarbij wordt onder meer getoetst aan de insluitingsregels, die voorkomen dat een zelfstandige woning tussen verkamerde panden ingesloten raakt, en aan de vraag of er deugdelijke voorzieningen zijn om overlast te voorkomen, zoals een fietsenstalling en een afvalvoorziening. De behandeling van zowel binnenplanse als buitenplanse omgevingsvergunningen verloopt in Nijmegen via de Omgevingsdienst Groene Metropool (ODGM). Die dienst is per 1 januari 2026 ontstaan uit de samenvoeging van de Omgevingsdienst Regio Nijmegen en de Omgevingsdienst Regio Arnhem; oudere verwijzingen naar ODRN gaan over dezelfde organisatie.
 
