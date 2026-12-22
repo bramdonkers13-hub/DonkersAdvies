@@ -82,7 +82,7 @@ Een BOPA is aan de orde zodra uw initiatief niet rechtstreeks binnen het omgevin
 - herbestemming van vrijkomende agrarische bebouwing
 - [een mantelzorgwoning die niet vergunningvrij is](/blog/mantelzorgwoning-realiseren/), zoals een pré-mantelzorgwoning
 - een bed and breakfast of andere nevenactiviteit in een woon- of agrarische functie
-- tijdelijke huisvesting, bijvoorbeeld van arbeidsmigranten of statushouders
+- tijdelijke huisvesting, bijvoorbeeld [van arbeidsmigranten](/blog/huisvesting-arbeidsmigranten/) of statushouders
 - transformatie van leegstaand vastgoed naar een nieuwe functie
 - een tijdelijke afwijking, zoals een evenemententerrein of een tijdelijke woonvoorziening
 
