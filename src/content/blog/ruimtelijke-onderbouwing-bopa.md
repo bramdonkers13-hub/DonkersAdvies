@@ -195,7 +195,7 @@ Er bestaat geen standaardlijst. Wat nodig is, volgt uit uw plan en uw locatie. D
 <tr><td><strong>Geluid</strong></td><td>Nieuwe geluidgevoelige gebouwen bij een weg, spoor, bedrijf of horeca</td><td>De term is geluidgevoelig gebouw, niet geluidsgevoelige bestemming. Een rapport dat de oude term gebruikt, is vaak een oud sjabloon</td></tr>
 <tr><td><strong>Geur</strong></td><td>Woningen in of bij het buitengebied, nabij een veehouderij</td><td>Zie de omgekeerde werking hieronder</td></tr>
 <tr><td><strong>Natuur, soorten</strong></td><td>Sloop, verbouwing of het kappen van bomen</td><td>Zie het seizoen hieronder</td></tr>
-<tr><td><strong>Natuur, gebieden en stikstof</strong></td><td>Nabij een Natura 2000-gebied</td><td>Een AERIUS-berekening die uitgaat van verouderde uitgangspunten moet over</td></tr>
+<tr><td><strong>Natuur, gebieden en stikstof</strong></td><td>Nabij een Natura 2000-gebied</td><td>Een <a href="/blog/aerius-berekening/">AERIUS-berekening</a> die uitgaat van verouderde uitgangspunten moet over</td></tr>
 <tr><td><strong>Water</strong></td><td>Toename van verhard oppervlak of invloed op het watersysteem</td><td>Het waterschap te laat betrekken</td></tr>
 <tr><td><strong>Archeologie</strong></td><td>Bodemingrepen in gebieden met verwachtingswaarde</td><td>Booronderzoek plannen zonder rekening te houden met de doorlooptijd</td></tr>
 <tr><td><strong>Externe veiligheid</strong></td><td>Nabij een risicobron, buisleiding of transportroute</td><td>Verouderde terminologie uit de tijd van het Bevi</td></tr>

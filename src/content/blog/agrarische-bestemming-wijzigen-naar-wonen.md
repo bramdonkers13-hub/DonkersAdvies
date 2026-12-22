@@ -154,7 +154,7 @@ Heeft uw gemeente geen VAB-beleid, dan betekent dat niet dat het niet kan. Het b
 
 <h2 id="noord-brabant">Noord-Brabant: sloop, kwaliteitsverbetering en het provinciale spoor</h2>
 
-Hier komt de laag die buiten de provincie stelselmatig wordt onderschat, en die in Brabant vaak beslissend is. De Omgevingsverordening Noord-Brabant stelt instructieregels waaraan de gemeente is gebonden, en die via artikel 8.0c van het Besluit kwaliteit leefomgeving doorwerken in de beoordeling van uw plan. De gemeente kan positief zijn en tóch geen medewerking verlenen, simpelweg omdat de provincie dat niet toelaat.
+Hier komt de laag die buiten de provincie stelselmatig wordt onderschat, en die in Brabant vaak beslissend is. De Omgevingsverordening Noord-Brabant stelt instructieregels waaraan de gemeente is gebonden, en die via artikel 8.0b van het Besluit kwaliteit leefomgeving doorwerken in de beoordeling van uw plan. De gemeente kan positief zijn en tóch geen medewerking verlenen, simpelweg omdat de provincie dat niet toelaat.
 
 ### De verplichte investering in kwaliteitsverbetering van het landschap
 
@@ -187,7 +187,7 @@ Welke onderzoeken nodig zijn, volgt uit uw plan en uw locatie. Voor een functiew
 <tr><td>Bodem</td><td>Wonen is een gevoeliger gebruik dan agrarisch</td><td>Verkennend onderzoek conform NEN 5740. Let op erfverharding en voormalige opslag</td></tr>
 <tr><td>Geur</td><td>Veehouderijen in de omgeving, en de omgekeerde werking</td><td>In het Brabantse buitengebied vrijwel altijd het beslissende aspect. Zie hieronder</td></tr>
 <tr><td>Geluid</td><td>Wegverkeer en naburige bedrijvigheid</td><td>Beoordeling voor een geluidgevoelig gebouw</td></tr>
-<tr><td>Stikstof</td><td>Zelfs een functiewijziging kan depositie-effecten hebben</td><td>AERIUS-berekening. Een woonfunctie kan per saldo juist minder uitstoten dan een veehouderij</td></tr>
+<tr><td>Stikstof</td><td>De verbouwing en het verkeer kunnen stikstof op beschermde natuur brengen</td><td><a href="/blog/aerius-berekening/">AERIUS-berekening</a> van het nieuwe plan op zichzelf. De uitstoot van de oude veehouderij mag u niet aftrekken om een vergunning te vermijden</td></tr>
 <tr><td>Soortenbescherming</td><td>Sloop en verbouwing van stallen en woning</td><td>De grootste tijdvalkuil. Onderzoek vóór sloop. Zie hieronder</td></tr>
 <tr><td>Gebiedsbescherming</td><td>Ligging nabij Natura 2000 of het Natuur Netwerk Brabant</td><td>In het NNB gelden aanvullende provinciale regels</td></tr>
 <tr><td>Water</td><td>Sloop en herinrichting veranderen de verharding</td><td>Stem af met het waterschap</td></tr>
@@ -355,9 +355,10 @@ Begin met <a href="/principeverzoek/">een principeverzoek laten opstellen</a>. H
 <h2 id="bronnen">Bronnen</h2>
 
 - Omgevingswet, artikelen 16.15a, 16.55 en afdeling 13.6 (wetten.overheid.nl)
-- Besluit kwaliteit leefomgeving, artikelen 5.62, 5.85, 5.89e, 5.92, 5.96, 8.0a en 8.0c (wetten.overheid.nl)
+- Besluit kwaliteit leefomgeving, artikelen 5.62, 5.85, 5.89e, 5.92, 5.96, 8.0a en 8.0b (wetten.overheid.nl)
 - Omgevingsbesluit, artikel 8.13 (wetten.overheid.nl)
 - Omgevingsregeling, artikel 7.207b (wetten.overheid.nl)
+- Raad van State, 18 december 2024, ECLI:NL:RVS:2024:4923 (intern salderen)
 - Informatiepunt Leefomgeving: voormalige bedrijfswoning, beoordeling omgevingsplanactiviteit (iplo.nl)
 - Omgevingsverordening Noord-Brabant, regels kwaliteitsverbetering landschap en Ruimte voor Ruimte (brabant.nl)
 

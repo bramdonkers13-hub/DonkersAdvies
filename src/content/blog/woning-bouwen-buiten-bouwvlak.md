@@ -137,7 +137,7 @@ De gemeente heeft bij deze routekeuze vaak het laatste woord. Daarom begint u ni
 
 <h2 id="noord-brabant">Bouwen in het buitengebied: het Brabantse provinciale spoor</h2>
 
-Ligt uw perceel in het buitengebied, dan komt er een laag bij die buiten Noord-Brabant vaak wordt onderschat en die hier meestal beslissend is. De Omgevingsverordening Noord-Brabant maakt een strikt onderscheid tussen stedelijk en landelijk gebied, en stelt instructieregels die via artikel 8.0c van het Besluit kwaliteit leefomgeving doorwerken in de beoordeling van uw plan.
+Ligt uw perceel in het buitengebied, dan komt er een laag bij die buiten Noord-Brabant vaak wordt onderschat en die hier meestal beslissend is. De Omgevingsverordening Noord-Brabant maakt een strikt onderscheid tussen stedelijk en landelijk gebied, en stelt instructieregels die via artikel 8.0b van het Besluit kwaliteit leefomgeving doorwerken in de beoordeling van uw plan.
 
 Het uitgangspunt van de provincie is streng: nieuwvestiging van burgerwoningen in het landelijk gebied is in beginsel niet toegestaan. De achterliggende gedachte is dat het buitengebied bedoeld is voor functies die daar thuishoren, en dat verstening van het landschap moet worden tegengegaan. Een gemeente die positief tegenover uw plan staat, kan daardoor toch geen medewerking verlenen, simpelweg omdat de provincie een nieuwe woning op die plek niet toelaat.
 
@@ -178,7 +178,7 @@ Welke onderzoeken nodig zijn, volgt uit uw plan en uw locatie. Voor een nieuwe w
 <tr><td>Bodem</td><td>Wonen vraagt een geschikte bodemkwaliteit</td><td>Verkennend onderzoek conform NEN 5740, zeker op voormalig agrarisch of bedrijfsmatig terrein</td></tr>
 <tr><td>Geluid</td><td>Nieuw geluidgevoelig gebouw nabij wegen of bedrijven</td><td>Ook geluid van naburige bedrijvigheid telt mee</td></tr>
 <tr><td>Geur</td><td>Nabijheid van veehouderijen, plus de omgekeerde werking</td><td>In het Brabantse buitengebied vaak beslissend. Zie hieronder</td></tr>
-<tr><td>Stikstof</td><td>Bouw- en gebruiksfase kunnen depositie geven</td><td>AERIUS-berekening voor beide fasen</td></tr>
+<tr><td>Stikstof</td><td>Bouw- en gebruiksfase kunnen depositie geven</td><td><a href="/blog/aerius-berekening/">AERIUS-berekening</a> voor beide fasen</td></tr>
 <tr><td>Soortenbescherming</td><td>Bij ingrepen in groen, sloten of bestaande opstallen</td><td>Seizoensgebonden. Onderzoek vóór sloop of kap</td></tr>
 <tr><td>Gebiedsbescherming</td><td>Ligging nabij Natura 2000 of het Natuur Netwerk Brabant</td><td>In het NNB gelden aanvullende provinciale regels en compensatie</td></tr>
 <tr><td>Water</td><td>Nieuwe verharding en invloed op het watersysteem</td><td>Stem vroeg af met het waterschap, berging vaak op eigen terrein</td></tr>
@@ -334,7 +334,7 @@ Begin met <a href="/principeverzoek/">een principeverzoek laten opstellen</a>. H
 <h2 id="bronnen">Bronnen</h2>
 
 - Omgevingswet, artikelen 16.15a, 16.55 en 16.65 (wetten.overheid.nl)
-- Besluit kwaliteit leefomgeving, artikelen 8.0a en 8.0c (wetten.overheid.nl)
+- Besluit kwaliteit leefomgeving, artikelen 8.0a en 8.0b (wetten.overheid.nl)
 - Besluit bouwwerken leefomgeving, artikel 2.29 en verder (wetten.overheid.nl)
 - Bruidsschat, artikelen 22.27 en 22.36 (onderdeel van het tijdelijke deel omgevingsplan)
 - Informatiepunt Leefomgeving: bijbehorende bouwwerken, stappenplan vergunningvrij bouwen (iplo.nl)
