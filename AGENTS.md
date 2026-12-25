@@ -74,6 +74,7 @@ src/
 ├── scripts/                   # analytics.js (GA4 with consent), motion-kit.js (8B motion), inlined by SiteLayout
 ├── assets/images/             # Images processed by Astro (site/ for pages, blog/ for posts)
 └── styles/                    # site.css (tokens, atoms, nav, contact, footer) + one file per page type
+huisstijl/                     # Corporate identity (guide, logo files, Office/LinkedIn templates); not part of the site build
 public/                        # Copied verbatim: favicons, brand_assets/, fonts/, robots.txt, og images
 astro.config.mjs               # site URL, trailingSlash: 'always', sitemap integration
 vercel.json                    # 301 redirects from the previous .html-based site
